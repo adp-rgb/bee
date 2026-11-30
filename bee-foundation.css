@@ -19,3 +19,17 @@
 @container (max-width: 420px) { #view-study .card > .flex { flex-wrap: wrap; } }
 @media (max-width: 480px) { header nav button { padding-inline: .5rem; } #division-panel .training-stats { grid-template-columns: repeat(auto-fit,minmax(min(100%, 8rem),1fr)); } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+
+/* V2.0.1: compact landing layout and sticky-header-safe anchors. */
+:root { --bee-header-offset: 7rem; }
+#bee-main, #division-panel, #division-setup, #division-panel #division-practice, #bee-library, #quiz, #results, #settings { scroll-margin-top: var(--bee-header-offset); }
+.bee-shell .bee-hero { padding: clamp(1.25rem, 3vw, 2.25rem); }
+.bee-shell .bee-hero h2 { font-size: clamp(1.9rem, 4.5vw, 3rem); margin-block: .4rem .65rem; }
+.bee-shell .bee-primary { margin-top: .85rem; }
+.bee-shell .bee-mode-grid a { min-height: 76px; padding: .8rem 1rem; }
+.bee-shell .bee-secondary-link { margin-top: .25rem; }
+header nav button { white-space: nowrap; flex-shrink: 0; }
+header button[data-act="settings"] .bee-icon { margin-inline-end: .4rem; }
+.bee-resource-card summary .bee-icon { margin-inline-end: .4rem; }
+@media (min-width: 640px) { .bee-shell > :not([hidden]) ~ :not([hidden]) { margin-top: 1rem; } }
+@media (max-width: 639px) { :root { --bee-header-offset: 10rem; } }
