@@ -152,6 +152,21 @@ a.underline .bee-icon { width:1rem; height:1rem; margin-inline-start:.35rem; }
 }
 .bee-resource-card summary { min-height:44px; display:list-item; align-content:center; }
 </style>
+<style>
+#division-panel .bee-question-number { font-size:.875rem; font-weight:700; color:var(--student-mint); }
+#division-panel #division-topic { font-size:1rem; color:var(--student-muted); }
+#division-panel #division-prompt { font-size:clamp(1.25rem,4vw,1.75rem); line-height:1.45; font-weight:650; }
+#division-panel #division-options button { min-height:54px; padding:.75rem 1rem; overflow-wrap:anywhere; }
+#division-panel .bee-answer-footer { display:grid; gap:.65rem; margin-block:.85rem; }
+#division-panel .bee-answer-footer:has(#division-feedback:empty) { display:none; }
+#division-panel .bee-answer-footer #division-feedback { margin:0; }
+#division-panel .bee-answer-footer p { display:flex; flex-wrap:wrap; gap:.5rem; }
+#division-panel .bee-answer-footer #division-next-question { background:var(--student-mint); color:#082921; font-weight:750; }
+#division-panel #division-references { overflow-wrap:anywhere; }
+@media (max-width:480px) {
+  #division-panel .bee-answer-footer button { width:100%; }
+}
+</style>
 </head>
 <body class="bg-slate-900 text-slate-100 min-h-screen font-sans antialiased">
 
@@ -227,7 +242,8 @@ a.underline .bee-icon { width:1rem; height:1rem; margin-inline-start:.35rem; }
     </form>
     <p id="division-status" role="status"></p>
     <section id="division-practice" aria-labelledby="division-topic" hidden>
-      <h2 id="division-topic" tabindex="-1"></h2>
+      <p id="division-question-number" class="bee-question-number"></p>
+      <h2 id="division-topic" tabindex="-1" aria-describedby="division-question-number"></h2>
       <progress id="division-session-bar" max="1" value="0" aria-label="Questions completed"></progress>
       <p id="division-prompt" aria-live="polite"></p>
       <p id="division-session-score" class="secondary" aria-live="polite"></p>
@@ -242,8 +258,10 @@ a.underline .bee-icon { width:1rem; height:1rem; margin-inline-start:.35rem; }
         <label>Your answer<input id="division-answer" autocomplete="off"></label>
         <button id="division-submit-answer" type="button">Check answer</button>
       </div>
+      <div class="bee-answer-footer">
       <div id="division-feedback" tabindex="-1" aria-live="polite"></div>
       <p><button id="division-next-question" type="button" hidden>Next question</button> <button id="division-next-format" type="button" hidden>Try the other format</button></p>
+      </div>
       <div id="division-sources" hidden><h3>Source evidence</h3><ul id="division-references"></ul></div>
     </section>
   </details>
@@ -2236,8 +2254,8 @@ document.addEventListener('DOMContentLoaded', load);
     buzzClue = null;
     buzzSeconds = null;
     questionStarted = performance.now();
-    get('topic').textContent = queue.length > 1
-      ? `${active.topic} · ${questionIndex + 1} of ${queue.length}` : active.topic;
+    get('question-number').textContent = `Question ${questionIndex + 1} of ${queue.length}`;
+    get('topic').textContent = active.topic;
     get('feedback').textContent = '';
     get('options').replaceChildren();
     get('references').replaceChildren();
