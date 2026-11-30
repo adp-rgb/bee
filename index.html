@@ -94,7 +94,7 @@ header button:has(> .bee-icon), a.underline:has(> .bee-icon) {
   align-items:center; gap:.5rem;
 }
 #division-panel button:has(> .bee-icon), header nav button:has(> .bee-icon) { display:inline-flex; justify-content:center; }
-header button[data-act="settings"] .bee-icon, summary .bee-icon { margin-inline-end:.4rem; }
+header button[data-act="settings" aria-controls="settings" aria-expanded="false"] .bee-icon, summary .bee-icon { margin-inline-end:.4rem; }
 header button:has(> .bee-icon) { min-height:44px; }
 #division-panel #division-setup > button { margin-inline-end:.3rem; }
 #division-panel #division-start { font-weight:750; padding-inline:1.1rem; }
@@ -173,9 +173,11 @@ a.underline .bee-icon { width:1rem; height:1rem; margin-inline-start:.35rem; }
 #division-panel #division-summary-score { margin:.35rem 0 .75rem; }
 #division-panel #division-summary-action { background:var(--student-mint); color:#082921; font-weight:750; }
 </style>
+<link rel="stylesheet" href="bee-foundation.css">
 </head>
 <body class="bg-slate-900 text-slate-100 min-h-screen font-sans antialiased">
 
+<a class="bee-skip" href="#bee-main">Skip to main content</a>
 <header class="border-b border-slate-800 bg-slate-950/90 sticky top-0 z-40 backdrop-blur-md">
   <div class="max-w-6xl mx-auto px-4 py-3 flex flex-col gap-3 sm:flex-row sm:justify-between sm:items-center">
     <div class="flex items-center justify-between">
@@ -186,7 +188,7 @@ a.underline .bee-icon { width:1rem; height:1rem; margin-inline-start:.35rem; }
           <p class="text-xs text-slate-400">Science &amp; Geography Training</p>
         </div>
       </div>
-      <button data-act="settings" aria-label="Settings" class="sm:hidden btn !py-1.5"><svg class="bee-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M3.95631 10.5829L3.03254 9.07084C2.74505 8.60024 2.7389 8.00978 3.01652 7.5333L3.63533 6.47124C3.90953 6.00064 4.41721 5.71571 4.96162 5.7269L6.69131 5.76245C6.92616 5.76728 7.15379 5.68727 7.34333 5.54846C7.79531 5.21745 8.28334 4.93276 8.80042 4.70139C9.01191 4.60675 9.19222 4.45165 9.30469 4.24903L10.1203 2.77965C10.3847 2.30328 10.8865 2.00781 11.4312 2.00781H12.6937C13.2384 2.00781 13.7403 2.30329 14.0047 2.77966L14.8202 4.24902C14.9327 4.45165 15.113 4.60675 15.3245 4.70139C15.8416 4.93274 16.3296 5.2174 16.7815 5.54838C16.9711 5.68718 17.1987 5.76718 17.4336 5.76235L19.1634 5.72676C19.7078 5.71557 20.2155 6.00049 20.4897 6.47111L21.1085 7.53314C21.3862 8.00963 21.38 8.60009 21.0925 9.07068L20.1687 10.5828C20.0481 10.7803 20.002 11.0134 20.0235 11.2439C20.0707 11.7486 20.0707 12.267 20.0235 12.7717C20.002 13.0022 20.0481 13.2353 20.1687 13.4329L21.0924 14.9448C21.3799 15.4154 21.3861 16.0058 21.1084 16.4823L20.4896 17.5444C20.2154 18.015 19.7077 18.2999 19.1633 18.2887L17.4338 18.2531C17.1989 18.2483 16.9713 18.3283 16.7817 18.4671C16.3297 18.7982 15.8416 19.0829 15.3245 19.3142C15.113 19.4089 14.9327 19.564 14.8202 19.7666L14.0047 21.236C13.7403 21.7123 13.2384 22.0078 12.6937 22.0078H11.4312C10.8866 22.0078 10.3847 21.7123 10.1203 21.236L9.30468 19.7665C9.19222 19.5639 9.01191 19.4088 8.80042 19.3142C8.28329 19.0828 7.79519 18.798 7.34316 18.467C7.15362 18.3282 6.92597 18.2482 6.69111 18.253L4.96175 18.2886C4.41733 18.2998 3.90963 18.0148 3.63543 17.5442L3.01663 16.4822C2.739 16.0057 2.74515 15.4152 3.03264 14.9446L3.95631 13.4327C4.07699 13.2351 4.12309 13.002 4.10154 12.7715C4.05437 12.267 4.05438 11.7486 4.10154 11.244C4.12308 11.0135 4.07699 10.7805 3.95631 10.5829Z" stroke="currentColor" stroke-width="1.5"/><circle cx="12.0625" cy="12.0078" r="3.5" stroke="currentColor" stroke-width="1.5"/></svg></button>
+      <button data-act="settings" aria-controls="settings" aria-expanded="false" aria-label="Settings" class="sm:hidden btn !py-1.5"><svg class="bee-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M3.95631 10.5829L3.03254 9.07084C2.74505 8.60024 2.7389 8.00978 3.01652 7.5333L3.63533 6.47124C3.90953 6.00064 4.41721 5.71571 4.96162 5.7269L6.69131 5.76245C6.92616 5.76728 7.15379 5.68727 7.34333 5.54846C7.79531 5.21745 8.28334 4.93276 8.80042 4.70139C9.01191 4.60675 9.19222 4.45165 9.30469 4.24903L10.1203 2.77965C10.3847 2.30328 10.8865 2.00781 11.4312 2.00781H12.6937C13.2384 2.00781 13.7403 2.30329 14.0047 2.77966L14.8202 4.24902C14.9327 4.45165 15.113 4.60675 15.3245 4.70139C15.8416 4.93274 16.3296 5.2174 16.7815 5.54838C16.9711 5.68718 17.1987 5.76718 17.4336 5.76235L19.1634 5.72676C19.7078 5.71557 20.2155 6.00049 20.4897 6.47111L21.1085 7.53314C21.3862 8.00963 21.38 8.60009 21.0925 9.07068L20.1687 10.5828C20.0481 10.7803 20.002 11.0134 20.0235 11.2439C20.0707 11.7486 20.0707 12.267 20.0235 12.7717C20.002 13.0022 20.0481 13.2353 20.1687 13.4329L21.0924 14.9448C21.3799 15.4154 21.3861 16.0058 21.1084 16.4823L20.4896 17.5444C20.2154 18.015 19.7077 18.2999 19.1633 18.2887L17.4338 18.2531C17.1989 18.2483 16.9713 18.3283 16.7817 18.4671C16.3297 18.7982 15.8416 19.0829 15.3245 19.3142C15.113 19.4089 14.9327 19.564 14.8202 19.7666L14.0047 21.236C13.7403 21.7123 13.2384 22.0078 12.6937 22.0078H11.4312C10.8866 22.0078 10.3847 21.7123 10.1203 21.236L9.30468 19.7665C9.19222 19.5639 9.01191 19.4088 8.80042 19.3142C8.28329 19.0828 7.79519 18.798 7.34316 18.467C7.15362 18.3282 6.92597 18.2482 6.69111 18.253L4.96175 18.2886C4.41733 18.2998 3.90963 18.0148 3.63543 17.5442L3.01663 16.4822C2.739 16.0057 2.74515 15.4152 3.03264 14.9446L3.95631 13.4327C4.07699 13.2351 4.12309 13.002 4.10154 12.7715C4.05437 12.267 4.05438 11.7486 4.10154 11.244C4.12308 11.0135 4.07699 10.7805 3.95631 10.5829Z" stroke="currentColor" stroke-width="1.5"/><circle cx="12.0625" cy="12.0078" r="3.5" stroke="currentColor" stroke-width="1.5"/></svg></button>
     </div>
     <div class="flex items-center gap-2">
       <nav class="flex bg-slate-900 p-1 rounded-xl border border-slate-800 text-xs font-semibold w-full sm:w-auto" aria-label="Sections">
@@ -198,7 +200,7 @@ a.underline .bee-icon { width:1rem; height:1rem; margin-inline-start:.35rem; }
   </div>
 </header>
 
-<main class="bee-shell mx-auto px-3 sm:px-4 py-6 space-y-6">
+<main id="bee-main" tabindex="-1" class="bee-shell mx-auto px-3 sm:px-4 py-6 space-y-6">
   <section class="bee-hero" aria-labelledby="bee-hero-title">
     <p class="season">2026–27 IAC Asia · Science &amp; Geography</p>
     <h2 id="bee-hero-title">Practise for your next Bee</h2>
@@ -296,9 +298,9 @@ a.underline .bee-icon { width:1rem; height:1rem; margin-inline-start:.35rem; }
         <div class="flex items-center gap-2 flex-wrap"><span id="mode-tag" class="tag">MODE</span><span id="counter" class="text-xs text-slate-400" aria-live="polite"></span></div>
         <button data-act="close" class="text-slate-400 hover:text-white text-sm shrink-0">✕ Close</button>
       </div>
-      <div class="h-1 bg-slate-700 rounded mb-6 overflow-hidden"><div id="bar" class="h-full bg-amber-500 transition-all" style="width:0"></div></div>
+      <div id="bee-progress-meter" role="progressbar" aria-label="Question position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" class="h-1 bg-slate-700 rounded mb-6 overflow-hidden"><div id="bar" class="h-full bg-amber-500 transition-all" style="width:0"></div></div>
       <div class="flex justify-between items-center mb-2"><span class="lbl !mb-0">Pyramidal Tossup Question</span><span class="flex items-center gap-3"><span id="clue-tag" class="text-xs text-amber-400"></span><button id="speak" data-act="speak" class="pill !text-xs">🔊 Read aloud</button></span></div>
-      <div id="q-text" class="bg-slate-900 border border-slate-800 p-5 rounded-xl text-slate-200 leading-relaxed text-base sm:text-lg max-h-72 overflow-y-auto sb mb-3"></div>
+      <div id="q-text" aria-live="polite" tabindex="-1" class="bg-slate-900 border border-slate-800 p-5 rounded-xl text-slate-200 leading-relaxed text-base sm:text-lg max-h-72 overflow-y-auto sb mb-3"></div>
       <div id="reveal-wrap" class="mb-4"></div>
       <div id="options" class="grid grid-cols-1 md:grid-cols-2 gap-3 mb-6"></div>
       <div id="explain" class="hidden bg-slate-900 border border-slate-700 p-5 rounded-xl mb-6" role="status">
@@ -400,7 +402,7 @@ async function load() {
 
 function renderLevels() {
   const levels = ['Elementary', 'Intermediate', 'Middle School', 'Junior Varsity', 'Varsity'].filter(l => ALL.some(q => q.level === l));
-  $('levels').innerHTML = levels.length ? ['', ...levels].map(l => `<button class="pill !text-xs !px-3 !py-1.5 ${l === LEVEL ? 'on' : ''}" data-act="level" data-level="${l}">${l || 'All levels'}</button>`).join('') : '';
+  $('levels').innerHTML = levels.length ? ['', ...levels].map(l => `<button class="pill !text-xs !px-3 !py-1.5 ${l === LEVEL ? 'on' : ''}" data-act="level" data-level="${esc(l)}" aria-pressed="${l === LEVEL}">${esc(l) || 'All levels'}</button>`).join('') : '';
 }
 
 function renderHome() {
@@ -443,7 +445,7 @@ function start(qs, label, mode) {
   });
   S = { qs: items, i: 0, label: label.toUpperCase(), mode, score: 0, right: 0 };
   $('results').classList.add('hidden'); $('quiz').classList.remove('hidden');
-  renderQ(); $('quiz').scrollIntoView({ behavior: 'smooth' });
+  renderQ(); $('q-text').focus({preventScroll:true}); $('quiz').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
 }
 
 function renderQ() {
@@ -453,7 +455,7 @@ function renderQ() {
   const done = q.picked != null || q.rated != null, last = S.i === S.qs.length - 1;
   $('mode-tag').textContent = S.label;
   $('counter').textContent = `Question ${S.i + 1} of ${S.qs.length}` + (tossup ? ` · Score ${S.score} · ${S.right}/6 correct` : '');
-  $('bar').style.width = ((S.i + 1) / S.qs.length * 100) + '%';
+  $('bar').style.width = ((S.i + 1) / S.qs.length * 100) + '%'; $('bee-progress-meter').setAttribute('aria-valuenow', String(Math.round((S.i + 1) / S.qs.length * 100)));
   $('q-text').textContent = q.clues.slice(0, q.shown).join(' ');
   $('clue-tag').textContent = tossup ? `Clue ${q.shown} of ${q.clues.length}` : '';
   $('reveal-wrap').innerHTML = tossup && !done && q.shown < q.clues.length
@@ -464,7 +466,7 @@ function renderQ() {
     g.innerHTML = !q.flip ? '<button data-act="flip" class="md:col-span-2 w-full bg-slate-700/50 border border-dashed border-slate-600 hover:border-amber-400 text-slate-300 p-6 rounded-xl text-sm">🔍 Tap to reveal answer (R)</button>'
       : ans + (q.rated == null ? '<button class="btn btn-pri" data-act="rate" data-v="1">✅ Got it</button><button class="btn" data-act="rate" data-v="0">❌ Missed it</button>' : '');
   } else {
-    g.innerHTML = q.opts.map((o, i) => `<button class="opt ${done ? (i === q.ans ? 'ok' : (i === q.picked || w.includes(i)) ? 'bad' : 'dim') : (w.includes(i) ? 'bad' : '')}" data-act="pick" data-i="${i}" ${done || w.includes(i) ? 'disabled' : ''}><span class="key">${String.fromCharCode(65 + i)}</span><span>${esc(o)}</span></button>`).join('');
+    g.innerHTML = q.opts.map((o, i) => `<button class="opt ${done ? (i === q.ans ? 'ok' : (i === q.picked || w.includes(i)) ? 'bad' : 'dim') : (w.includes(i) ? 'bad' : '')}" data-act="pick" data-i="${i}" ${done || w.includes(i) ? 'disabled' : ''}><span class="key">${String.fromCharCode(65 + i)}</span><span>${esc(o)}${done && i === q.ans ? ' <strong>✓ Correct answer</strong>' : (w.includes(i) || (done && i === q.picked)) ? ' <strong>✕ Incorrect</strong>' : ''}</span></button>`).join('');
   }
   const show = fc ? q.flip : done, ok = fc ? q.rated === true : q.picked === q.ans;
   $('explain').classList.toggle('hidden', !show);
@@ -521,7 +523,7 @@ function renderStudy() {
   const f = $('study-q').value.trim().toLowerCase();
   const topics = [...new Set(ALL.map(q => q.topic))].sort().filter(t => t.toLowerCase().includes(f));
   $('topic-count').textContent = `${topics.length} Topics`;
-  $('topic-cloud').innerHTML = topics.map(t => `<button class="pill !text-xs !px-3 !py-1.5 ${t === studyTopic ? 'on' : ''}" data-act="study" data-topic="${esc(t)}">${esc(t)}</button>`).join('') || '<span class="text-xs text-slate-500">No matching topics</span>';
+  $('topic-cloud').innerHTML = topics.map(t => `<button class="pill !text-xs !px-3 !py-1.5 ${t === studyTopic ? 'on' : ''}" data-act="study" data-topic="${esc(t)}" aria-pressed="${t === studyTopic}">${esc(t)}</button>`).join('') || '<span class="text-xs text-slate-500">No matching topics</span>';
 }
 function showStudy(t) {
   studyTopic = t; renderStudy();
@@ -555,13 +557,13 @@ const ACT = {
   retry: () => start(S.missed, S.label + ' • RETRY', S.mode),
   review: () => { const m = new Set(store.get().missed || []); start(uniq(ALL.filter(q => m.has(q.hk))), 'Review • missed', 'quiz'); },
   study: d => showStudy(d.topic),
-  settings: () => $('settings').classList.toggle('hidden'),
+  settings: () => { const hidden = $('settings').classList.toggle('hidden'); document.querySelectorAll('[data-act="settings"]').forEach(b => b.setAttribute('aria-expanded', String(!hidden))); },
   reset: () => { if (confirm('Reset all saved progress on this device?')) { store.set({}); renderProgress(); } }
 };
 document.addEventListener('click', e => { const b = e.target.closest('[data-act]'); if (b && !b.disabled) ACT[b.dataset.act]?.(b.dataset); });
 $('study-q').addEventListener('input', renderStudy);
 document.addEventListener('keydown', e => {
-  if ($('division-panel').contains(e.target) || e.target.matches('select, textarea, [contenteditable]')) return;
+  if (e.defaultPrevented || e.isComposing || e.repeat || $('division-panel').contains(e.target) || e.target.closest('select, textarea, input, [contenteditable]')) return;
   if (!S || $('quiz').classList.contains('hidden') || e.target.matches('input') || e.metaKey || e.ctrlKey || e.altKey) return;
   const k = e.key.toLowerCase();
   if (/^[1-4]$/.test(k)) pick(+k - 1);
@@ -2371,8 +2373,8 @@ document.addEventListener('DOMContentLoaded', load);
     speech.speak(utterance);
   });
   document.addEventListener('keydown', event => {
-    if (event.key.toLowerCase() !== 'b' || event.repeat || event.ctrlKey || event.metaKey
-      || event.altKey || event.target.matches('input, textarea, select, [contenteditable]')
+    if (event.defaultPrevented || event.isComposing || event.key.toLowerCase() !== 'b' || event.repeat || event.ctrlKey || event.metaKey
+      || event.altKey || event.target.closest('input, textarea, select, [contenteditable]')
       || !document.getElementById('division-panel').open || get('practice').hidden || get('clue-controls').hidden) return;
     event.preventDefault();
     get('buzz').click();
@@ -2389,7 +2391,7 @@ document.addEventListener('DOMContentLoaded', load);
   get('skip').addEventListener('click', () => finish('', true));
   get('submit-answer').addEventListener('click', checkAnswer);
   get('answer').addEventListener('keydown', event => {
-    if (event.key === 'Enter') checkAnswer();
+    if (event.key === 'Enter' && !event.isComposing && !event.repeat) { event.preventDefault(); checkAnswer(); }
   });
 
   function load() {
