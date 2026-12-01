@@ -48,11 +48,14 @@ def generate_300_topics_db():
             "mode": assigned_mode,
             "definition": item.get("explanation", "Study guide explanation."),
             "key_facts": [item.get("question")],
-            "related_topics": [item.get("topic", "General")]
+            "related_topics": [item.get("topic", "General")],
+            **{k: item[k] for k in ("sources", "source_locator", "provenance") if k in item}
         })
 
-    with open("topics.json", "w", encoding="utf-8") as f:
+    with open("topics.json.tmp", "w", encoding="utf-8") as f:
         json.dump(topics_db, f, indent=2, ensure_ascii=False)
+
+    Path("topics.json.tmp").replace("topics.json")
 
     sci_count = len(topics_db.get("Science", []))
     geo_count = len(topics_db.get("Geography", []))

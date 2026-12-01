@@ -40,6 +40,8 @@ RETRY_CODES = {429, 500, 502, 503, 504}
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
 
 RESOURCES = [
+    "https://iacompetitionsasia.com/science-bee-resources/",
+    "https://iacompetitionsasia.com/geography-bee-practice-materials/",
     "https://iacompetitionsasia.com/resources/",
     "https://www.internationalgeographybee.com/asia/resources/",
     "https://www.iacompetitions.com/resources/",
@@ -261,6 +263,8 @@ def build_item(raw: dict, subject: str, mode: str, topics: list[str], seen_q: se
     topic = next((t for t in topics if norm(t) == norm(raw.get("topic", ""))), None)
     question = " ".join(clues)
     level = next((l for l in LEVELS if norm(l) == norm(raw.get("level", ""))), None)
+    if not sources or not raw.get("explanation", "").strip():
+        return None, "missing source or explanation"
     if topic is None:
         return None, "topic not in taxonomy"
     if level is None:
@@ -286,25 +290,26 @@ def build_item(raw: dict, subject: str, mode: str, topics: list[str], seen_q: se
 
 
 def load_existing() -> list[dict]:
-    """Keep valid entries and drop exact-duplicate questions."""
+    """Validate and retain existing entries including legacy IDs and repetitions."""
     if not QUIZ_PATH.exists():
         return []
     data = json.loads(QUIZ_PATH.read_text(encoding="utf-8"))
     items = data.get("quizzes", []) if isinstance(data, dict) else data
-    out, seen = [], set()
-    for q in items:
-        k = norm(q.get("question", ""))
-        ok = isinstance(q.get("answer"), int) and len(q.get("options", [])) == 4 and 0 <= q["answer"] < 4
-        if k and k not in seen and ok:
-            seen.add(k)
-            out.append(q)
-    return out
+    from validate_bank import validate
+    validate(items)
+    return items
 
 
 def save(quizzes: list[dict], rules: dict, models: list[str]) -> None:
     """Atomic write, so a crash mid-run never corrupts quizzes.json."""
-    for i, q in enumerate(quizzes, 1):
-        q["id"] = i
+    from validate_bank import validate
+    next_id = max((q.get("id", 0) for q in quizzes), default=0) + 1
+    for q in quizzes:
+        if "id" not in q:
+            q["id"] = next_id
+            next_id += 1
+    validate(quizzes)
+    rules = dict(rules, total_questions=len(quizzes))
     payload = {
         "rules_summary": rules,
         "quizzes": quizzes,
@@ -334,7 +339,10 @@ def run(args) -> int:
         download_pdfs()
     col = build_index(args.rebuild_index)
 
-    quizzes = [] if args.fresh else load_existing()
+    if (args.fresh or args.drop_unleveled) and QUIZ_PATH.exists():
+        log.error("Destructive regeneration disabled for existing student question IDs.")
+        return 2
+    quizzes = load_existing()
     if args.drop_unleveled:
         quizzes = [q for q in quizzes if q.get("level")]
     seen_q = {norm(q["question"]) for q in quizzes}
@@ -364,6 +372,8 @@ def run(args) -> int:
                     continue
                 rejects = Counter()
                 for raw in items:
+                    if have >= args.per_mode:
+                        break
                     item, why = build_item(raw, subject, mode, pool, seen_q, seen_a, sources, rng)
                     if item is None:
                         rejects[why] += 1
@@ -373,9 +383,8 @@ def run(args) -> int:
                     seen_a.add((subject, norm(item["options"][item["answer"]])))
                     have += 1
                 log.info("  batch ok: +%d kept, rejected %s", len(items) - sum(rejects.values()), dict(rejects) or "none")
-                save(quizzes, rules, models)  # checkpoint after every batch
+                # Do not publish partial batches.
 
-    save(quizzes, rules, models)
     short = {f"{s}/{m}": args.per_mode - sum(1 for q in quizzes if q["category"] == s and q["mode"] == m)
              for s in args.subjects for m in args.modes}
     short = {k: v for k, v in short.items() if v > 0}
@@ -383,6 +392,7 @@ def run(args) -> int:
     if short:
         log.warning("Still short (run again to retry): %s", short)
         return 1
+    save(quizzes, rules, models)
     return 0
 
 
@@ -394,7 +404,7 @@ def main() -> int:
     p.add_argument("--batch-size", type=int, default=5)
     p.add_argument("--max-attempts", type=int, default=12, help="API batches per subject/mode before giving up")
     p.add_argument("--model", default=os.getenv("BEE_MODEL", "gemini-3.5-flash-lite"))
-    p.add_argument("--fallback-model", default=os.getenv("BEE_FALLBACK_MODEL", "gemini-3.1-pro-preview"))
+    p.add_argument("--fallback-model", default=os.getenv("BEE_FALLBACK_MODEL", ""))
     p.add_argument("--topics", help="optional topics.json; default is the built-in taxonomy")
     p.add_argument("--no-scrape", action="store_true", help="skip downloading PDFs")
     p.add_argument("--rebuild-index", action="store_true")

@@ -1,6 +1,6 @@
 {
   "rules_summary": {
-    "total_questions": 190,
+    "total_questions": 300,
     "max_correct_per_player": 6,
     "early_penalty": -1,
     "bonus_table": [
@@ -2939,6 +2939,2316 @@
       "answer": 2,
       "explanation": "Acceleration is the vector quantity representing the rate at which an object changes its velocity, measured standardly in m/s².",
       "id": 190
+    },
+    {
+      "id": 191,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Earth Science",
+      "question": "Which fossil fuel includes anthracite and lignite varieties?",
+      "options": [
+        "Uranium ore",
+        "Petroleum",
+        "Natural gas",
+        "Coal"
+      ],
+      "answer": 3,
+      "explanation": "Coal is the correct choice. Review the referenced science concept in the IAC study guide (fact 81).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 81",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 192,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Biology",
+      "question": "What is a functional unit of inherited information?",
+      "options": [
+        "Organelle",
+        "Mineral",
+        "Gene",
+        "Lipid"
+      ],
+      "answer": 2,
+      "explanation": "Gene is the correct choice. Review the referenced science concept in the IAC study guide (fact 22).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 22",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 193,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Biology",
+      "question": "Which base normally replaces thymine in RNA?",
+      "options": [
+        "Adenine",
+        "Uracil",
+        "Guanine",
+        "Cytosine"
+      ],
+      "answer": 1,
+      "explanation": "Uracil is the correct choice. Review the referenced science concept in the IAC study guide (fact 26).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 26",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 194,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Physics",
+      "question": "What phase transition changes a solid into a liquid?",
+      "options": [
+        "Condensation",
+        "Sublimation",
+        "Freezing",
+        "Melting"
+      ],
+      "answer": 3,
+      "explanation": "Melting is the correct choice. Review the referenced science concept in the IAC study guide (fact 90).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 90",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 195,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Chemistry",
+      "question": "Which element has the symbol P and occurs in phosphate minerals?",
+      "options": [
+        "Lead",
+        "Phosphorus",
+        "Platinum",
+        "Potassium"
+      ],
+      "answer": 1,
+      "explanation": "Phosphorus is the correct choice. Review the referenced science concept in the IAC study guide (fact 78).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 78",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 196,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Biology",
+      "question": "Which scientist investigated inheritance using garden peas?",
+      "options": [
+        "Gregor Mendel",
+        "Dmitri Mendeleev",
+        "Robert Hooke",
+        "Isaac Newton"
+      ],
+      "answer": 0,
+      "explanation": "Gregor Mendel is the correct choice. Review the referenced science concept in the IAC study guide (fact 23).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 23",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 197,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Earth Science",
+      "question": "What process carries one lithospheric plate beneath another?",
+      "options": [
+        "Weathering",
+        "Subduction",
+        "Seafloor spreading",
+        "Deposition"
+      ],
+      "answer": 1,
+      "explanation": "Subduction is the correct choice. Review the referenced science concept in the IAC study guide (fact 132).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 132",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 198,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Earth Science",
+      "question": "Which seismic wave arrives first and travels through liquids as well as solids?",
+      "options": [
+        "Rayleigh wave",
+        "P wave",
+        "Love wave",
+        "S wave"
+      ],
+      "answer": 1,
+      "explanation": "P wave is the correct choice. Review the referenced science concept in the IAC study guide (fact 134).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 134",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 199,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Earth Science",
+      "question": "Which dating method uses predictable radioactive decay?",
+      "options": [
+        "Scratch testing",
+        "Radiometric dating",
+        "Seismic imaging",
+        "Magnetic surveying"
+      ],
+      "answer": 1,
+      "explanation": "Radiometric dating is the correct choice. Review the referenced science concept in the IAC study guide (fact 113).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 113",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 200,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Chemistry",
+      "question": "Which positively charged particle occurs in atomic nuclei?",
+      "options": [
+        "Electron",
+        "Proton",
+        "Neutron",
+        "Photon"
+      ],
+      "answer": 1,
+      "explanation": "Proton is the correct choice. Review the referenced science concept in the IAC study guide (fact 55).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 55",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 201,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Chemistry",
+      "question": "What describes a reaction that releases heat to its surroundings?",
+      "options": [
+        "Isothermal",
+        "Endothermic",
+        "Exothermic",
+        "Adiabatic"
+      ],
+      "answer": 2,
+      "explanation": "Exothermic is the correct choice. Review the referenced science concept in the IAC study guide (fact 88).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 88",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 202,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Chemistry",
+      "question": "Which nuclear particle has no net electric charge?",
+      "options": [
+        "Positron",
+        "Neutron",
+        "Proton",
+        "Electron"
+      ],
+      "answer": 1,
+      "explanation": "Neutron is the correct choice. Review the referenced science concept in the IAC study guide (fact 56).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 56",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 203,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Chemistry",
+      "question": "Which gas law relates volume to amount of gas at constant temperature and pressure?",
+      "options": [
+        "Boyle's law",
+        "Hooke's law",
+        "Charles's law",
+        "Avogadro's law"
+      ],
+      "answer": 3,
+      "explanation": "Avogadro's law is the correct choice. Review the referenced science concept in the IAC study guide (fact 96).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 96",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 204,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Biology",
+      "question": "Which organ filters blood and forms urine?",
+      "options": [
+        "Kidney",
+        "Lung",
+        "Spleen",
+        "Thyroid"
+      ],
+      "answer": 0,
+      "explanation": "Kidney is the correct choice. Review the referenced science concept in the IAC study guide (fact 51).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 51",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 205,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Biology",
+      "question": "Which typical plant organ is the main site of light capture?",
+      "options": [
+        "Seed coat",
+        "Leaf",
+        "Root",
+        "Anther"
+      ],
+      "answer": 1,
+      "explanation": "Leaf is the correct choice. Review the referenced science concept in the IAC study guide (fact 38).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 38",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 206,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Biology",
+      "question": "Which tube transports swallowed food toward the stomach?",
+      "options": [
+        "Esophagus",
+        "Aorta",
+        "Trachea",
+        "Ureter"
+      ],
+      "answer": 0,
+      "explanation": "Esophagus is the correct choice. Review the referenced science concept in the IAC study guide (fact 44).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 44",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 207,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Biology",
+      "question": "Which seed plants produce seeds not enclosed within fruits?",
+      "options": [
+        "Gymnosperms",
+        "Mosses",
+        "Angiosperms",
+        "Liverworts"
+      ],
+      "answer": 0,
+      "explanation": "Gymnosperms is the correct choice. Review the referenced science concept in the IAC study guide (fact 36).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 36",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 208,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Chemistry",
+      "question": "Which element is widely used as a semiconductor in integrated circuits?",
+      "options": [
+        "Silicon",
+        "Sodium",
+        "Neon",
+        "Chlorine"
+      ],
+      "answer": 0,
+      "explanation": "Silicon is the correct choice. Review the referenced science concept in the IAC study guide (fact 77).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 77",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 209,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Biology",
+      "question": "Which structure joins the brain to form the central nervous system?",
+      "options": [
+        "Heart",
+        "Liver",
+        "Pancreas",
+        "Spinal cord"
+      ],
+      "answer": 3,
+      "explanation": "Spinal cord is the correct choice. Review the referenced science concept in the IAC study guide (fact 47).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 47",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 210,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Earth Science",
+      "question": "At which plate boundary do plates move toward one another?",
+      "options": [
+        "Divergent boundary",
+        "Convergent boundary",
+        "Mid-ocean ridge",
+        "Transform boundary"
+      ],
+      "answer": 1,
+      "explanation": "Convergent boundary is the correct choice. Review the referenced science concept in the IAC study guide (fact 128).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 128",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 211,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Biology",
+      "question": "Which sugar is a component of DNA nucleotides?",
+      "options": [
+        "Fructose",
+        "Deoxyribose",
+        "Ribose",
+        "Sucrose"
+      ],
+      "answer": 1,
+      "explanation": "Deoxyribose is the correct choice. Review the referenced science concept in the IAC study guide (fact 24).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 24",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 212,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Biology",
+      "question": "On which ship did Darwin travel during his famous research voyage?",
+      "options": [
+        "HMS Victory",
+        "HMS Beagle",
+        "Mayflower",
+        "Endeavour"
+      ],
+      "answer": 1,
+      "explanation": "HMS Beagle is the correct choice. Review the referenced science concept in the IAC study guide (fact 29).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 29",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 213,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Biology",
+      "question": "Which process extracts usable chemical energy from nutrients?",
+      "options": [
+        "Cellular respiration",
+        "Photosynthesis",
+        "Osmosis",
+        "Transpiration"
+      ],
+      "answer": 0,
+      "explanation": "Cellular respiration is the correct choice. Review the referenced science concept in the IAC study guide (fact 9).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 9",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 214,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Chemistry",
+      "question": "Which negatively charged particle occupies atomic orbitals?",
+      "options": [
+        "Proton",
+        "Neutron",
+        "Electron",
+        "Alpha particle"
+      ],
+      "answer": 2,
+      "explanation": "Electron is the correct choice. Review the referenced science concept in the IAC study guide (fact 57).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 57",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 215,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Earth Science",
+      "question": "What term denotes ground that remains frozen for at least two consecutive years?",
+      "options": [
+        "Permafrost",
+        "Topsoil",
+        "Magma",
+        "Aquifer"
+      ],
+      "answer": 0,
+      "explanation": "Permafrost is the correct choice. Review the referenced science concept in the IAC study guide (fact 18).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 18",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 216,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Biology",
+      "question": "Who discovered penicillin in 1928?",
+      "options": [
+        "Charles Darwin",
+        "Gregor Mendel",
+        "Alexander Fleming",
+        "Louis Pasteur"
+      ],
+      "answer": 2,
+      "explanation": "Alexander Fleming is the correct choice. Review the referenced science concept in the IAC study guide (fact 14).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 14",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 217,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Earth Science",
+      "question": "Which major Earth layer lies between crust and core?",
+      "options": [
+        "Atmosphere",
+        "Mantle",
+        "Hydrosphere",
+        "Inner core"
+      ],
+      "answer": 1,
+      "explanation": "Mantle is the correct choice. Review the referenced science concept in the IAC study guide (fact 125).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 125",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 218,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Physics",
+      "question": "Which transition produces liquid droplets from vapor?",
+      "options": [
+        "Condensation",
+        "Sublimation",
+        "Melting",
+        "Evaporation"
+      ],
+      "answer": 0,
+      "explanation": "Condensation is the correct choice. Review the referenced science concept in the IAC study guide (fact 92).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 92",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 219,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Biology",
+      "question": "Which organ produces bile?",
+      "options": [
+        "Liver",
+        "Kidney",
+        "Gallbladder",
+        "Pancreas"
+      ],
+      "answer": 0,
+      "explanation": "Liver is the correct choice. Review the referenced science concept in the IAC study guide (fact 50).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 50",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 220,
+      "category": "Science",
+      "mode": "high-frequency",
+      "topic": "Biology",
+      "question": "Which cell type lacks a membrane-bound nucleus?",
+      "options": [
+        "Neuron",
+        "Oocyte",
+        "Eukaryote",
+        "Prokaryote"
+      ],
+      "answer": 3,
+      "explanation": "Prokaryote is the correct choice. Review the referenced science concept in the IAC study guide (fact 1).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 1",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 221,
+      "category": "Science",
+      "mode": "flashcards",
+      "topic": "Biology",
+      "question": "Which photosynthetic pathway incorporates carbon dioxide into organic molecules?",
+      "options": [
+        "Glycolysis",
+        "Calvin cycle",
+        "Mitosis",
+        "Krebs cycle"
+      ],
+      "answer": 1,
+      "explanation": "Calvin cycle is the correct choice. Review the referenced science concept in the IAC study guide (fact 11).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 11",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 222,
+      "category": "Science",
+      "mode": "flashcards",
+      "topic": "Chemistry",
+      "question": "Which element has the symbol Au?",
+      "options": [
+        "Silver",
+        "Argon",
+        "Gold",
+        "Aluminum"
+      ],
+      "answer": 2,
+      "explanation": "Gold is the correct choice. Review the referenced science concept in the IAC study guide (fact 73).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 73",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 223,
+      "category": "Science",
+      "mode": "flashcards",
+      "topic": "Chemistry",
+      "question": "Which alkali metal gives its name to a common rechargeable battery technology?",
+      "options": [
+        "Potassium",
+        "Rubidium",
+        "Lithium",
+        "Sodium"
+      ],
+      "answer": 2,
+      "explanation": "Lithium is the correct choice. Review the referenced science concept in the IAC study guide (fact 72).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 72",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 224,
+      "category": "Science",
+      "mode": "flashcards",
+      "topic": "Earth Science",
+      "question": "Which volcanic glass forms when lava cools without substantial crystal growth?",
+      "options": [
+        "Marble",
+        "Sandstone",
+        "Obsidian",
+        "Granite"
+      ],
+      "answer": 2,
+      "explanation": "Obsidian is the correct choice. Review the referenced science concept in the IAC study guide (fact 109).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 109",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 225,
+      "category": "Science",
+      "mode": "flashcards",
+      "topic": "Earth Science",
+      "question": "Which rigid outer Earth layer includes crust and uppermost mantle?",
+      "options": [
+        "Lithosphere",
+        "Asthenosphere",
+        "Inner core",
+        "Outer core"
+      ],
+      "answer": 0,
+      "explanation": "Lithosphere is the correct choice. Review the referenced science concept in the IAC study guide (fact 124).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 124",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 226,
+      "category": "Science",
+      "mode": "flashcards",
+      "topic": "Earth Science",
+      "question": "At which boundary do plates primarily slide horizontally past one another?",
+      "options": [
+        "Subduction zone",
+        "Transform boundary",
+        "Convergent boundary",
+        "Divergent boundary"
+      ],
+      "answer": 1,
+      "explanation": "Transform boundary is the correct choice. Review the referenced science concept in the IAC study guide (fact 129).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 129",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 227,
+      "category": "Science",
+      "mode": "flashcards",
+      "topic": "Biology",
+      "question": "Which broad biome is dominated by northern coniferous forests?",
+      "options": [
+        "Chaparral",
+        "Taiga",
+        "Savanna",
+        "Tundra"
+      ],
+      "answer": 1,
+      "explanation": "Taiga is the correct choice. Review the referenced science concept in the IAC study guide (fact 21).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 21",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 228,
+      "category": "Science",
+      "mode": "flashcards",
+      "topic": "Chemistry",
+      "question": "Which element forms the principal metallic component of steel?",
+      "options": [
+        "Iron",
+        "Copper",
+        "Zinc",
+        "Tin"
+      ],
+      "answer": 0,
+      "explanation": "Iron is the correct choice. Review the referenced science concept in the IAC study guide (fact 70).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 70",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 229,
+      "category": "Science",
+      "mode": "flashcards",
+      "topic": "Biology",
+      "question": "Which animal phylum is characterized by a notochord at some developmental stage?",
+      "options": [
+        "Cnidaria",
+        "Porifera",
+        "Arthropoda",
+        "Chordata"
+      ],
+      "answer": 3,
+      "explanation": "Chordata is the correct choice. Review the referenced science concept in the IAC study guide (fact 33).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 33",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 230,
+      "category": "Science",
+      "mode": "flashcards",
+      "topic": "Chemistry",
+      "question": "What type of solid has a repeating ordered atomic arrangement?",
+      "options": [
+        "Amorphous glass",
+        "Liquid",
+        "Gas",
+        "Crystal"
+      ],
+      "answer": 3,
+      "explanation": "Crystal is the correct choice. Review the referenced science concept in the IAC study guide (fact 106).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 106",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 231,
+      "category": "Science",
+      "mode": "flashcards",
+      "topic": "Biology",
+      "question": "Which muscular organ pumps blood around the body?",
+      "options": [
+        "Lung",
+        "Heart",
+        "Kidney",
+        "Spleen"
+      ],
+      "answer": 1,
+      "explanation": "Heart is the correct choice. Review the referenced science concept in the IAC study guide (fact 48).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 48",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 232,
+      "category": "Science",
+      "mode": "flashcards",
+      "topic": "Biology",
+      "question": "Which organ includes the epidermis and dermis?",
+      "options": [
+        "Brain",
+        "Stomach",
+        "Liver",
+        "Skin"
+      ],
+      "answer": 3,
+      "explanation": "Skin is the correct choice. Review the referenced science concept in the IAC study guide (fact 49).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 49",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 233,
+      "category": "Science",
+      "mode": "flashcards",
+      "topic": "Chemistry",
+      "question": "Which element occurs in both diamond and graphite?",
+      "options": [
+        "Silicon",
+        "Sulfur",
+        "Carbon",
+        "Phosphorus"
+      ],
+      "answer": 2,
+      "explanation": "Carbon is the correct choice. Review the referenced science concept in the IAC study guide (fact 71).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 71",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 234,
+      "category": "Science",
+      "mode": "flashcards",
+      "topic": "Biology",
+      "question": "Which biome near the equator typically supports exceptionally high tree diversity?",
+      "options": [
+        "Steppe",
+        "Desert",
+        "Tropical rainforest",
+        "Tundra"
+      ],
+      "answer": 2,
+      "explanation": "Tropical rainforest is the correct choice. Review the referenced science concept in the IAC study guide (fact 20).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 20",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 235,
+      "category": "Science",
+      "mode": "flashcards",
+      "topic": "Physics",
+      "question": "What interval is needed for half of a large radioactive sample's nuclei to decay?",
+      "options": [
+        "Frequency",
+        "Half-life",
+        "Wavelength",
+        "Period of rotation"
+      ],
+      "answer": 1,
+      "explanation": "Half-life is the correct choice. Review the referenced science concept in the IAC study guide (fact 114).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 114",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 236,
+      "category": "Science",
+      "mode": "flashcards",
+      "topic": "Chemistry",
+      "question": "Which element forms ozone as one of its allotropes?",
+      "options": [
+        "Nitrogen",
+        "Oxygen",
+        "Sulfur",
+        "Carbon"
+      ],
+      "answer": 1,
+      "explanation": "Oxygen is the correct choice. Review the referenced science concept in the IAC study guide (fact 66).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 66",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 237,
+      "category": "Science",
+      "mode": "flashcards",
+      "topic": "Earth Science",
+      "question": "What underwater mountain system forms where oceanic plates separate?",
+      "options": [
+        "Mid-ocean ridge",
+        "Ocean trench",
+        "Abyssal plain",
+        "Continental shelf"
+      ],
+      "answer": 0,
+      "explanation": "Mid-ocean ridge is the correct choice. Review the referenced science concept in the IAC study guide (fact 122).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 122",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 238,
+      "category": "Science",
+      "mode": "flashcards",
+      "topic": "Biology",
+      "question": "Where is most nuclear DNA housed in a plant cell?",
+      "options": [
+        "Ribosome",
+        "Cell wall",
+        "Golgi apparatus",
+        "Nucleus"
+      ],
+      "answer": 3,
+      "explanation": "Nucleus is the correct choice. Review the referenced science concept in the IAC study guide (fact 3).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 3",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 239,
+      "category": "Science",
+      "mode": "flashcards",
+      "topic": "Earth Science",
+      "question": "Which rock class forms when molten rock solidifies?",
+      "options": [
+        "Metamorphic rock",
+        "Sedimentary rock",
+        "Peat",
+        "Igneous rock"
+      ],
+      "answer": 3,
+      "explanation": "Igneous rock is the correct choice. Review the referenced science concept in the IAC study guide (fact 108).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 108",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 240,
+      "category": "Science",
+      "mode": "flashcards",
+      "topic": "Chemistry",
+      "question": "Which element is most abundant in Earth's atmosphere by volume?",
+      "options": [
+        "Argon",
+        "Hydrogen",
+        "Nitrogen",
+        "Oxygen"
+      ],
+      "answer": 2,
+      "explanation": "Nitrogen is the correct choice. Review the referenced science concept in the IAC study guide (fact 67).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 67",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 241,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Earth Science",
+      "question": "Which process creates new oceanic crust at divergent boundaries?",
+      "options": [
+        "Compaction",
+        "Subduction",
+        "Seafloor spreading",
+        "Erosion"
+      ],
+      "answer": 2,
+      "explanation": "Seafloor spreading is the correct choice. Review the referenced science concept in the IAC study guide (fact 123).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 123",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 242,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Chemistry",
+      "question": "What quantity determines an element's identity by counting its protons?",
+      "options": [
+        "Mass number",
+        "Valence",
+        "Density",
+        "Atomic number"
+      ],
+      "answer": 3,
+      "explanation": "Atomic number is the correct choice. Review the referenced science concept in the IAC study guide (fact 58).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 58",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 243,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Chemistry",
+      "question": "Which ordinary un-ionized state expands to fill its container?",
+      "options": [
+        "Gas",
+        "Solid",
+        "Liquid",
+        "Crystal"
+      ],
+      "answer": 0,
+      "explanation": "Gas is the correct choice. Review the referenced science concept in the IAC study guide (fact 85).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 85",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 244,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Chemistry",
+      "question": "What general term describes a metallic mixture such as bronze?",
+      "options": [
+        "Alloy",
+        "Polymer",
+        "Electrolyte",
+        "Isotope"
+      ],
+      "answer": 0,
+      "explanation": "Alloy is the correct choice. Review the referenced science concept in the IAC study guide (fact 82).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 82",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 245,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Physics",
+      "question": "Which thermodynamic law expresses conservation of energy?",
+      "options": [
+        "First law of thermodynamics",
+        "Zeroth law",
+        "Second law",
+        "Third law"
+      ],
+      "answer": 0,
+      "explanation": "First law of thermodynamics is the correct choice. Review the referenced science concept in the IAC study guide (fact 102).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 102",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 246,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Biology",
+      "question": "What mechanism favors inherited traits associated with greater reproductive success?",
+      "options": [
+        "Weathering",
+        "Natural selection",
+        "Osmosis",
+        "Fermentation"
+      ],
+      "answer": 1,
+      "explanation": "Natural selection is the correct choice. Review the referenced science concept in the IAC study guide (fact 30).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 30",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 247,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Earth Science",
+      "question": "Which metamorphic rock commonly develops from shale?",
+      "options": [
+        "Pumice",
+        "Obsidian",
+        "Slate",
+        "Basalt"
+      ],
+      "answer": 2,
+      "explanation": "Slate is the correct choice. Review the referenced science concept in the IAC study guide (fact 112).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 112",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 248,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Biology",
+      "question": "Which organ system exchanges oxygen and carbon dioxide with the environment?",
+      "options": [
+        "Respiratory system",
+        "Skeletal system",
+        "Digestive system",
+        "Urinary system"
+      ],
+      "answer": 0,
+      "explanation": "Respiratory system is the correct choice. Review the referenced science concept in the IAC study guide (fact 46).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 46",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 249,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Chemistry",
+      "question": "Which bond arises from electrostatic attraction between oppositely charged ions?",
+      "options": [
+        "Covalent bond",
+        "Ionic bond",
+        "Peptide bond",
+        "Hydrogen bond"
+      ],
+      "answer": 1,
+      "explanation": "Ionic bond is the correct choice. Review the referenced science concept in the IAC study guide (fact 61).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 61",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 250,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Physics",
+      "question": "Which state contains freely moving ions and electrons?",
+      "options": [
+        "Solid",
+        "Molecular gas",
+        "Liquid",
+        "Plasma"
+      ],
+      "answer": 3,
+      "explanation": "Plasma is the correct choice. Review the referenced science concept in the IAC study guide (fact 86).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 86",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 251,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Earth Science",
+      "question": "Who proposed continental drift in the early twentieth century?",
+      "options": [
+        "Alfred Wegener",
+        "Charles Lyell",
+        "Gregor Mendel",
+        "James Hutton"
+      ],
+      "answer": 0,
+      "explanation": "Alfred Wegener is the correct choice. Review the referenced science concept in the IAC study guide (fact 121).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 121",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 252,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Chemistry",
+      "question": "What substance speeds a reaction without being consumed overall?",
+      "options": [
+        "Solvent",
+        "Precipitate",
+        "Product",
+        "Catalyst"
+      ],
+      "answer": 3,
+      "explanation": "Catalyst is the correct choice. Review the referenced science concept in the IAC study guide (fact 100).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 100",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 253,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Biology",
+      "question": "Which organelle sorts proteins for delivery in vesicles?",
+      "options": [
+        "Chloroplast",
+        "Centrosome",
+        "Nucleolus",
+        "Golgi apparatus"
+      ],
+      "answer": 3,
+      "explanation": "Golgi apparatus is the correct choice. Review the referenced science concept in the IAC study guide (fact 5).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 5",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 254,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Biology",
+      "question": "To which kingdom do mushrooms belong?",
+      "options": [
+        "Fungi",
+        "Plantae",
+        "Bacteria",
+        "Animalia"
+      ],
+      "answer": 0,
+      "explanation": "Fungi is the correct choice. Review the referenced science concept in the IAC study guide (fact 32).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 32",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 255,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Biology",
+      "question": "Which of these plants lacks true vascular tissue?",
+      "options": [
+        "Pine",
+        "Moss",
+        "Oak",
+        "Fern"
+      ],
+      "answer": 1,
+      "explanation": "Moss is the correct choice. Review the referenced science concept in the IAC study guide (fact 34).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 34",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 256,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Biology",
+      "question": "What molecular building blocks join to form proteins?",
+      "options": [
+        "Amino acids",
+        "Fatty acids",
+        "Nucleotides",
+        "Monosaccharides"
+      ],
+      "answer": 0,
+      "explanation": "Amino acids is the correct choice. Review the referenced science concept in the IAC study guide (fact 25).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 25",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 257,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Earth Science",
+      "question": "At which plate boundary do plates move apart?",
+      "options": [
+        "Subduction trench",
+        "Convergent boundary",
+        "Transform boundary",
+        "Divergent boundary"
+      ],
+      "answer": 3,
+      "explanation": "Divergent boundary is the correct choice. Review the referenced science concept in the IAC study guide (fact 127).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 127",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 258,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Biology",
+      "question": "Which plant organelle captures light for sugar production?",
+      "options": [
+        "Nucleus",
+        "Lysosome",
+        "Ribosome",
+        "Chloroplast"
+      ],
+      "answer": 3,
+      "explanation": "Chloroplast is the correct choice. Review the referenced science concept in the IAC study guide (fact 6).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 6",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 259,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Biology",
+      "question": "Which unit is commonly used for energy in nutrition labels?",
+      "options": [
+        "Kilocalorie",
+        "Hertz",
+        "Pascal",
+        "Tesla"
+      ],
+      "answer": 0,
+      "explanation": "Kilocalorie is the correct choice. Review the referenced science concept in the IAC study guide (fact 45).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 45",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 260,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Chemistry",
+      "question": "Which scale expresses acidity using hydrogen ion activity?",
+      "options": [
+        "Mohs scale",
+        "Kelvin scale",
+        "Richter scale",
+        "pH"
+      ],
+      "answer": 3,
+      "explanation": "pH is the correct choice. Review the referenced science concept in the IAC study guide (fact 99).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 99",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 261,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Chemistry",
+      "question": "Which bond involves atoms sharing electron pairs?",
+      "options": [
+        "Ionic bond",
+        "Metallic bond",
+        "Hydrogen bond",
+        "Covalent bond"
+      ],
+      "answer": 3,
+      "explanation": "Covalent bond is the correct choice. Review the referenced science concept in the IAC study guide (fact 60).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 60",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 262,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Chemistry",
+      "question": "Which formula represents water?",
+      "options": [
+        "H2O2",
+        "O2",
+        "H2O",
+        "CO2"
+      ],
+      "answer": 2,
+      "explanation": "H2O is the correct choice. Review the referenced science concept in the IAC study guide (fact 79).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 79",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 263,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Biology",
+      "question": "Which mollusk tissue secretes shell material?",
+      "options": [
+        "Foot",
+        "Mantle",
+        "Radula",
+        "Gill"
+      ],
+      "answer": 1,
+      "explanation": "Mantle is the correct choice. Review the referenced science concept in the IAC study guide (fact 41).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 41",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 264,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Earth Science",
+      "question": "Which mineral group contains silicon-oxygen structural units?",
+      "options": [
+        "Silicates",
+        "Sulfides",
+        "Native metals",
+        "Halides"
+      ],
+      "answer": 0,
+      "explanation": "Silicates is the correct choice. Review the referenced science concept in the IAC study guide (fact 104).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 104",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 265,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Physics",
+      "question": "Which physical quantity equals normal force divided by area?",
+      "options": [
+        "Energy",
+        "Momentum",
+        "Power",
+        "Pressure"
+      ],
+      "answer": 3,
+      "explanation": "Pressure is the correct choice. Review the referenced science concept in the IAC study guide (fact 95).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 95",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 266,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Chemistry",
+      "question": "Who developed a periodic table that predicted undiscovered elements?",
+      "options": [
+        "Niels Bohr",
+        "Dmitri Mendeleev",
+        "Ernest Rutherford",
+        "Marie Curie"
+      ],
+      "answer": 1,
+      "explanation": "Dmitri Mendeleev is the correct choice. Review the referenced science concept in the IAC study guide (fact 63).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 63",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 267,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Chemistry",
+      "question": "Which gas with formula CO2 is released during complete combustion of carbon?",
+      "options": [
+        "Carbon dioxide",
+        "Methane",
+        "Nitrogen",
+        "Oxygen"
+      ],
+      "answer": 0,
+      "explanation": "Carbon dioxide is the correct choice. Review the referenced science concept in the IAC study guide (fact 80).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 80",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 268,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Biology",
+      "question": "Which chromosome abnormality is most commonly associated with Down syndrome?",
+      "options": [
+        "Monosomy X",
+        "Trisomy 13",
+        "Trisomy 21",
+        "Trisomy 18"
+      ],
+      "answer": 2,
+      "explanation": "Trisomy 21 is the correct choice. Review the referenced science concept in the IAC study guide (fact 27).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 27",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 269,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Physics",
+      "question": "What phase transition changes a liquid into a solid?",
+      "options": [
+        "Boiling",
+        "Melting",
+        "Sublimation",
+        "Freezing"
+      ],
+      "answer": 3,
+      "explanation": "Freezing is the correct choice. Review the referenced science concept in the IAC study guide (fact 91).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 91",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 270,
+      "category": "Science",
+      "mode": "good-to-know",
+      "topic": "Biology",
+      "question": "Which division reduces chromosome number for sexual reproduction?",
+      "options": [
+        "Binary fission",
+        "Mitosis",
+        "Meiosis",
+        "Transcription"
+      ],
+      "answer": 2,
+      "explanation": "Meiosis is the correct choice. Review the referenced science concept in the IAC study guide (fact 8).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 8",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 271,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Chemistry",
+      "question": "What describes a reaction that absorbs heat from its surroundings?",
+      "options": [
+        "Isothermal",
+        "Endothermic",
+        "Exothermic",
+        "Adiabatic"
+      ],
+      "answer": 1,
+      "explanation": "Endothermic is the correct choice. Review the referenced science concept in the IAC study guide (fact 87).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 87",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 272,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Earth Science",
+      "question": "Which rock class commonly forms from accumulated and compacted sediment?",
+      "options": [
+        "Metamorphic rock",
+        "Sedimentary rock",
+        "Igneous rock",
+        "Magma"
+      ],
+      "answer": 1,
+      "explanation": "Sedimentary rock is the correct choice. Review the referenced science concept in the IAC study guide (fact 111).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 111",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 273,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Earth Science",
+      "question": "Which biome is primarily distinguished by very low precipitation?",
+      "options": [
+        "Rainforest",
+        "Taiga",
+        "Wetland",
+        "Desert"
+      ],
+      "answer": 3,
+      "explanation": "Desert is the correct choice. Review the referenced science concept in the IAC study guide (fact 19).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 19",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 274,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Biology",
+      "question": "What is an organism called when it benefits at its host's expense?",
+      "options": [
+        "Producer",
+        "Autotroph",
+        "Parasite",
+        "Mutualist"
+      ],
+      "answer": 2,
+      "explanation": "Parasite is the correct choice. Review the referenced science concept in the IAC study guide (fact 52).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 52",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 275,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Earth Science",
+      "question": "What is the surface point directly above an earthquake's focus?",
+      "options": [
+        "Hypocenter",
+        "Mantle plume",
+        "Epicenter",
+        "Fault scarp"
+      ],
+      "answer": 2,
+      "explanation": "Epicenter is the correct choice. Review the referenced science concept in the IAC study guide (fact 133).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 133",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 276,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Earth Science",
+      "question": "Which scale describes earthquake intensity using observed effects?",
+      "options": [
+        "Kelvin scale",
+        "Beaufort scale",
+        "Mercalli scale",
+        "Mohs scale"
+      ],
+      "answer": 2,
+      "explanation": "Mercalli scale is the correct choice. Review the referenced science concept in the IAC study guide (fact 136).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 136",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 277,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Chemistry",
+      "question": "Which alkaline earth metal is a major component of bone mineral?",
+      "options": [
+        "Beryllium",
+        "Calcium",
+        "Barium",
+        "Strontium"
+      ],
+      "answer": 1,
+      "explanation": "Calcium is the correct choice. Review the referenced science concept in the IAC study guide (fact 76).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 76",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 278,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Chemistry",
+      "question": "Which element has atomic number one?",
+      "options": [
+        "Helium",
+        "Lithium",
+        "Carbon",
+        "Hydrogen"
+      ],
+      "answer": 3,
+      "explanation": "Hydrogen is the correct choice. Review the referenced science concept in the IAC study guide (fact 64).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 64",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 279,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Biology",
+      "question": "What term describes inherited population changes over generations?",
+      "options": [
+        "Digestion",
+        "Evolution",
+        "Homeostasis",
+        "Metabolism"
+      ],
+      "answer": 1,
+      "explanation": "Evolution is the correct choice. Review the referenced science concept in the IAC study guide (fact 28).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 28",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 280,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Earth Science",
+      "question": "Which dark mafic volcanic rock is common in oceanic crust?",
+      "options": [
+        "Limestone",
+        "Granite",
+        "Basalt",
+        "Quartzite"
+      ],
+      "answer": 2,
+      "explanation": "Basalt is the correct choice. Review the referenced science concept in the IAC study guide (fact 110).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 110",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 281,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Biology",
+      "question": "What is an animal without a vertebral column called?",
+      "options": [
+        "Invertebrate",
+        "Tetrapod",
+        "Mammal",
+        "Vertebrate"
+      ],
+      "answer": 0,
+      "explanation": "Invertebrate is the correct choice. Review the referenced science concept in the IAC study guide (fact 40).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 40",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 282,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Biology",
+      "question": "What is the protein shell surrounding viral genetic material?",
+      "options": [
+        "Nucleolus",
+        "Cell wall",
+        "Capsid",
+        "Flagellum"
+      ],
+      "answer": 2,
+      "explanation": "Capsid is the correct choice. Review the referenced science concept in the IAC study guide (fact 15).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 15",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 283,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Physics",
+      "question": "What process occurs throughout a liquid when its vapor pressure equals external pressure?",
+      "options": [
+        "Freezing",
+        "Condensation",
+        "Deposition",
+        "Boiling"
+      ],
+      "answer": 3,
+      "explanation": "Boiling is the correct choice. Review the referenced science concept in the IAC study guide (fact 93).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 93",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 284,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Biology",
+      "question": "Which phylum includes insects and spiders with jointed appendages?",
+      "options": [
+        "Mollusca",
+        "Porifera",
+        "Chordata",
+        "Arthropoda"
+      ],
+      "answer": 3,
+      "explanation": "Arthropoda is the correct choice. Review the referenced science concept in the IAC study guide (fact 42).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 42",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 285,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Biology",
+      "question": "Which nuclear division normally maintains chromosome number in daughter nuclei?",
+      "options": [
+        "Mitosis",
+        "Fertilization",
+        "Translation",
+        "Meiosis"
+      ],
+      "answer": 0,
+      "explanation": "Mitosis is the correct choice. Review the referenced science concept in the IAC study guide (fact 7).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 7",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 286,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Biology",
+      "question": "How do many bacteria reproduce by splitting into two cells?",
+      "options": [
+        "Budding",
+        "Meiosis",
+        "Pollination",
+        "Binary fission"
+      ],
+      "answer": 3,
+      "explanation": "Binary fission is the correct choice. Review the referenced science concept in the IAC study guide (fact 12).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 12",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 287,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Physics",
+      "question": "What is the escape of molecules from a liquid surface into vapor called?",
+      "options": [
+        "Freezing",
+        "Condensation",
+        "Evaporation",
+        "Deposition"
+      ],
+      "answer": 2,
+      "explanation": "Evaporation is the correct choice. Review the referenced science concept in the IAC study guide (fact 89).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 89",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 288,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Earth Science",
+      "question": "Which scale ranks minerals by scratch resistance?",
+      "options": [
+        "Mohs scale",
+        "Mercalli scale",
+        "Kelvin scale",
+        "Beaufort scale"
+      ],
+      "answer": 0,
+      "explanation": "Mohs scale is the correct choice. Review the referenced science concept in the IAC study guide (fact 107).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 107",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 289,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Physics",
+      "question": "What transition takes a solid directly into gas?",
+      "options": [
+        "Condensation",
+        "Melting",
+        "Sublimation",
+        "Freezing"
+      ],
+      "answer": 2,
+      "explanation": "Sublimation is the correct choice. Review the referenced science concept in the IAC study guide (fact 94).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 94",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 290,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Chemistry",
+      "question": "Which metal is liquid at ordinary room temperature?",
+      "options": [
+        "Aluminum",
+        "Iron",
+        "Copper",
+        "Mercury"
+      ],
+      "answer": 3,
+      "explanation": "Mercury is the correct choice. Review the referenced science concept in the IAC study guide (fact 68).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 68",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 291,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Chemistry",
+      "question": "Which state of matter normally retains both shape and volume?",
+      "options": [
+        "Solid",
+        "Liquid",
+        "Plasma",
+        "Gas"
+      ],
+      "answer": 0,
+      "explanation": "Solid is the correct choice. Review the referenced science concept in the IAC study guide (fact 83).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 83",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 292,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Biology",
+      "question": "Which mosquito genus transmits human malaria?",
+      "options": [
+        "Aedes",
+        "Culex",
+        "Anopheles",
+        "Drosophila"
+      ],
+      "answer": 2,
+      "explanation": "Anopheles is the correct choice. Review the referenced science concept in the IAC study guide (fact 53).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 53",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 293,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Earth Science",
+      "question": "Which era includes the Jurassic period?",
+      "options": [
+        "Cenozoic",
+        "Paleozoic",
+        "Proterozoic",
+        "Mesozoic"
+      ],
+      "answer": 3,
+      "explanation": "Mesozoic is the correct choice. Review the referenced science concept in the IAC study guide (fact 117).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 117",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 294,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Biology",
+      "question": "Which plant group produces flowers and fruits?",
+      "options": [
+        "Horsetails",
+        "Angiosperms",
+        "Mosses",
+        "Gymnosperms"
+      ],
+      "answer": 1,
+      "explanation": "Angiosperms is the correct choice. Review the referenced science concept in the IAC study guide (fact 37).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 37",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 295,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Earth Science",
+      "question": "Which formally recognized epoch follows the Pleistocene?",
+      "options": [
+        "Holocene",
+        "Eocene",
+        "Miocene",
+        "Oligocene"
+      ],
+      "answer": 0,
+      "explanation": "Holocene is the correct choice. Review the referenced science concept in the IAC study guide (fact 120).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 120",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 296,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Chemistry",
+      "question": "Which state retains volume while taking the shape of its container?",
+      "options": [
+        "Liquid",
+        "Plasma",
+        "Gas",
+        "Solid"
+      ],
+      "answer": 0,
+      "explanation": "Liquid is the correct choice. Review the referenced science concept in the IAC study guide (fact 84).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 84",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 297,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Biology",
+      "question": "Which specialized stinging cell is characteristic of jellyfish?",
+      "options": [
+        "Erythrocyte",
+        "Osteocyte",
+        "Neuron",
+        "Cnidocyte"
+      ],
+      "answer": 3,
+      "explanation": "Cnidocyte is the correct choice. Review the referenced science concept in the IAC study guide (fact 43).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 43",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 298,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Chemistry",
+      "question": "Which element includes the fissile isotope with mass number 235?",
+      "options": [
+        "Radium",
+        "Lead",
+        "Thorium",
+        "Uranium"
+      ],
+      "answer": 3,
+      "explanation": "Uranium is the correct choice. Review the referenced science concept in the IAC study guide (fact 74).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 74",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 299,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Biology",
+      "question": "Which immune cells are a major target of HIV?",
+      "options": [
+        "Red blood cells",
+        "Osteocytes",
+        "Platelets",
+        "Helper T cells"
+      ],
+      "answer": 3,
+      "explanation": "Helper T cells is the correct choice. Review the referenced science concept in the IAC study guide (fact 16).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 16",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
+    },
+    {
+      "id": 300,
+      "category": "Science",
+      "mode": "practice-specific",
+      "topic": "Chemistry",
+      "question": "Which noble gas has two protons?",
+      "options": [
+        "Krypton",
+        "Argon",
+        "Helium",
+        "Neon"
+      ],
+      "answer": 2,
+      "explanation": "Helium is the correct choice. Review the referenced science concept in the IAC study guide (fact 65).",
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Fact 65",
+      "provenance": "Original practice item; IAC study-guide aligned; frequency not measured",
+      "grounded": true
     }
   ],
   "metadata": {
@@ -2950,6 +5260,20 @@
       "[https://www.iacompetitions.com/resources/](https://www.iacompetitions.com/resources/)",
       "[https://www.internationalgeographybee.com/europe/resources/](https://www.internationalgeographybee.com/europe/resources/)",
       "[https://www.iacompetitions.com/ems-national-science-bee-past-questions/](https://www.iacompetitions.com/ems-national-science-bee-past-questions/)"
-    ]
+    ],
+    "total_questions": 300,
+    "counts": {
+      "Geography/standard": 30,
+      "Geography/high-frequency": 30,
+      "Geography/flashcards": 30,
+      "Geography/good-to-know": 30,
+      "Geography/practice-specific": 30,
+      "Science/standard": 30,
+      "Science/flashcards": 30,
+      "Science/high-frequency": 30,
+      "Science/good-to-know": 30,
+      "Science/practice-specific": 30
+    },
+    "coverage_note": "New high-frequency items are core study facts, not measured historical recurrence."
   }
 }
