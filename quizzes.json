@@ -1,93 +1,101 @@
 {
   "rules_summary": {
-    "total_questions": 300,
+    "competition_name": "IAC Bee Competition",
+    "questions_per_round": 30,
     "max_correct_per_player": 6,
-    "early_penalty": -1,
-    "bonus_table": [
-      {
-        "question_reached": 6,
-        "bonus": 9,
-        "total": 15
-      },
-      {
-        "question_reached": [
-          7,
-          8
-        ],
-        "bonus": 8,
-        "total": 14
-      },
-      {
-        "question_reached": [
-          9,
-          10
-        ],
-        "bonus": 7,
-        "total": 13
-      },
-      {
-        "question_reached": [
-          11,
-          12
-        ],
-        "bonus": 6,
-        "total": 12
-      },
-      {
-        "question_reached": [
-          13,
-          14,
-          15
-        ],
-        "bonus": 5,
-        "total": 11
-      },
-      {
-        "question_reached": [
-          16,
-          17,
-          18
-        ],
-        "bonus": 4,
-        "total": 10
-      },
-      {
-        "question_reached": [
-          19,
-          20,
-          21
-        ],
-        "bonus": 3,
-        "total": 9
-      },
-      {
-        "question_reached": [
-          22,
-          23,
-          24
-        ],
-        "bonus": 2,
-        "total": 8
-      },
-      {
-        "question_reached": [
-          25,
-          26,
-          27
-        ],
-        "bonus": 1,
-        "total": 7
-      },
-      {
-        "question_reached": [
-          28,
-          29,
-          30
-        ],
-        "bonus": 0,
-        "total": 6
-      }
-    ]
+    "question_structure": "3-sentence pyramidal form (obscure clue -> medium clue -> giveaway starting with 'For the point, name...')",
+    "scoring": {
+      "correct_answer_points": 1,
+      "max_correct_per_player": 6,
+      "early_incorrect_penalty": -1,
+      "max_incorrect_per_question": 3,
+      "bonus_structure": [
+        {
+          "question_reached": 6,
+          "bonus": 9,
+          "total": 15
+        },
+        {
+          "question_reached": [
+            7,
+            8
+          ],
+          "bonus": 8,
+          "total": 14
+        },
+        {
+          "question_reached": [
+            9,
+            10
+          ],
+          "bonus": 7,
+          "total": 13
+        },
+        {
+          "question_reached": [
+            11,
+            12
+          ],
+          "bonus": 6,
+          "total": 12
+        },
+        {
+          "question_reached": [
+            13,
+            14,
+            15
+          ],
+          "bonus": 5,
+          "total": 11
+        },
+        {
+          "question_reached": [
+            16,
+            17,
+            18
+          ],
+          "bonus": 4,
+          "total": 10
+        },
+        {
+          "question_reached": [
+            19,
+            20,
+            21
+          ],
+          "bonus": 3,
+          "total": 9
+        },
+        {
+          "question_reached": [
+            22,
+            23,
+            24
+          ],
+          "bonus": 2,
+          "total": 8
+        },
+        {
+          "question_reached": [
+            25,
+            26,
+            27
+          ],
+          "bonus": 1,
+          "total": 7
+        },
+        {
+          "question_reached": [
+            28,
+            29,
+            30
+          ],
+          "bonus": 0,
+          "total": 6
+        }
+      ]
+    },
+    "total_questions": 300
   },
   "quizzes": [
     {
@@ -5252,28 +5260,35 @@
     }
   ],
   "metadata": {
-    "source": "Science Bee & Geography Bee Official Resources",
-    "generated_at": "2026-09-12 02:17:17",
-    "resources": [
-      "[https://iacompetitionsasia.com/resources/](https://iacompetitionsasia.com/resources/)",
-      "[https://www.internationalgeographybee.com/asia/resources/](https://www.internationalgeographybee.com/asia/resources/)",
-      "[https://www.iacompetitions.com/resources/](https://www.iacompetitions.com/resources/)",
-      "[https://www.internationalgeographybee.com/europe/resources/](https://www.internationalgeographybee.com/europe/resources/)",
-      "[https://www.iacompetitions.com/ems-national-science-bee-past-questions/](https://www.iacompetitions.com/ems-national-science-bee-past-questions/)"
-    ],
     "total_questions": 300,
     "counts": {
-      "Geography/standard": 30,
-      "Geography/high-frequency": 30,
       "Geography/flashcards": 30,
       "Geography/good-to-know": 30,
+      "Geography/high-frequency": 30,
       "Geography/practice-specific": 30,
-      "Science/standard": 30,
+      "Geography/standard": 30,
       "Science/flashcards": 30,
-      "Science/high-frequency": 30,
       "Science/good-to-know": 30,
-      "Science/practice-specific": 30
+      "Science/high-frequency": 30,
+      "Science/practice-specific": 30,
+      "Science/standard": 30
     },
-    "coverage_note": "New high-frequency items are core study facts, not measured historical recurrence."
+    "grounded_in_resources": 110,
+    "generated_at": "2026-12-02 18:55:29",
+    "models": [
+      "gemini-3.5-flash-lite"
+    ],
+    "resources": [
+      "https://iacompetitionsasia.com/science-bee-resources/",
+      "https://iacompetitionsasia.com/geography-bee-practice-materials/",
+      "https://iacompetitionsasia.com/resources/",
+      "https://www.internationalgeographybee.com/asia/resources/",
+      "https://www.iacompetitions.com/resources/",
+      "http://iacompetitions.com/resources-national-geography-bee/",
+      "https://www.iacompetitions.com/resources-national-science-bee/",
+      "https://www.iacompetitions.com/ems-national-geography-bee-past-questions/",
+      "https://www.iacompetitions.com/ems-national-science-bee-past-questions/",
+      "https://geochampionships.com/resources/"
+    ]
   }
 }
