@@ -237,6 +237,7 @@ html{scroll-padding-top:100px}.workspace-layout [id]{scroll-margin-top:12px}head
 .mastery-panel{color-scheme:dark;display:grid;gap:16px;margin-top:0!important;color:inherit}.mastery-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.mastery-fields label{display:grid;gap:5px;font-weight:600;font-size:.9rem}.mastery-fields select{width:100%;min-height:44px;background:#122f36;border:1px solid #466970;border-radius:8px;color:#e6f3f4;padding:8px}.mastery-stats{grid-template-columns:repeat(4,minmax(0,1fr))!important}.mastery-recommendation,.mastery-topic{border:1px solid #36555c;border-radius:12px;padding:16px;background:#122c33}.mastery-recommendation h3,.mastery-topic h3,.mastery-list-title{font-weight:700}.mastery-recommendation p{margin:8px 0 12px}.mastery-method summary{cursor:pointer;font-weight:600}.mastery-method p{margin-top:8px;color:#b9ced2;font-size:.9rem}.mastery-topics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.mastery-topic{display:grid;gap:8px;align-content:start;min-width:0}.mastery-topic-head{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:start}.mastery-status{font-size:.8rem;color:#b9ced2;border:1px solid #466970;border-radius:999px;padding:3px 9px}.mastery-status[data-state="Weak"],.mastery-status[data-state="Review suggested"]{color:#fbcda1;border-color:#bd926d}.mastery-status[data-state="Mastered"]{color:#80edca;border-color:#80edca}.mastery-topic progress{width:100%;height:10px;accent-color:#80edca}.mastery-topic .btn{justify-self:start;min-height:44px}.mastery-score{font-weight:650}.mastery-panel button:focus-visible,.mastery-panel select:focus-visible,.mastery-method summary:focus-visible{outline:3px solid #80edca;outline-offset:3px}.mastery-panel #mastery-storage:empty{margin-block:-8px;height:0}.mastery-panel button{min-height:44px}
 @supports not (accent-color: #80edca){.mastery-topic progress{appearance:none;border:0 solid;background:#294750;overflow:hidden;border-radius:6px}.mastery-topic progress::-webkit-progress-bar{background:transparent}.mastery-topic progress::-webkit-progress-value{background:#80edca}.mastery-topic progress::-moz-progress-bar{background:#80edca}}
 @media(max-width:700px){.mastery-fields,.mastery-topics{grid-template-columns:1fr}.mastery-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+</style><style id="competition-css">.competition-panel{display:grid;gap:16px;color:#eaf4f5}.competition-panel [hidden]{display:none!important}.comp-card{background:#11272d;border:1px solid #36555c;border-radius:18px;padding:clamp(16px,3vw,26px);display:grid;gap:16px;min-width:0}.comp-muted{color:#abc2c2;font-size:.9rem}.comp-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.comp-fields label,#comp-response label{display:grid;gap:6px;font-weight:650;font-size:.9rem}.competition-panel select,.competition-panel input,.competition-panel button{background:#173239;color:#eaf4f5;border:1px solid #45676b;border-radius:9px;min-height:44px;padding:9px 12px;font:inherit}.competition-panel select,.competition-panel input{width:100%;min-width:0}.competition-panel button{cursor:pointer;font-weight:700}.competition-panel button:disabled{opacity:.45;cursor:not-allowed}.competition-panel button:hover:not(:disabled){border-color:#80edca}.competition-panel .comp-primary,.competition-panel .comp-buzzer{background:#80edca;color:#082921;border-color:#80edca}.competition-panel button:focus-visible,.competition-panel input:focus-visible,.competition-panel select:focus-visible,.comp-rules summary:focus-visible{outline:3px solid #80edca;outline-offset:3px}.comp-callout{padding:12px;border-radius:10px;background:#153e3d;color:#d9fcf1}.comp-rules{font-size:.9rem;color:#abc2c2}.comp-rules summary{font-weight:700;cursor:pointer;color:#eaf4f5}.comp-rules p{margin-top:8px}.comp-rules a{color:#80edca;text-decoration:underline}.comp-top,.comp-actions,.comp-meter{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:space-between}.comp-actions input{flex:1 1 180px}.comp-scoreboard{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(120px,100%),1fr));gap:10px}.comp-scoreboard>div{border-radius:12px;background:#0b1d23;border:1px solid #36555c;padding:12px;min-width:0}.comp-scoreboard span,.comp-scoreboard strong{display:block}.comp-scoreboard span{font-size:.8rem;color:#abc2c2}.comp-scoreboard strong{font-size:1.55rem;color:#80edca;font-variant-numeric:tabular-nums}.comp-stage{background:#0b1d23;border:1px solid #36555c;border-radius:16px;padding:clamp(14px,3vw,24px);display:grid;gap:15px}.comp-meter progress{flex:1;accent-color:#80edca;height:12px;min-width:80px}.comp-meter span{font-size:.85rem;color:#abc2c2}#comp-prompt{min-height:130px;font-size:clamp(1.2rem,3vw,1.6rem);line-height:1.65;overflow-wrap:anywhere}#comp-timer{font-size:1.5rem;color:#fbbf24;font-variant-numeric:tabular-nums}#comp-buzz{min-height:72px;font-size:1.5rem;letter-spacing:.05em}#comp-buzz small{font-size:.75rem;display:block;letter-spacing:0}#comp-key{font-size:1.15rem;font-weight:750;color:#80edca}#comp-feedback{display:grid;gap:10px}#comp-review-list{display:grid;gap:8px}#comp-review-list>p{padding:10px;background:#0b1d23;border:1px solid #36555c;border-radius:8px;overflow-wrap:anywhere}.comp-card h3{font-size:1rem;font-weight:750}.comp-card>button{justify-self:start}@media(max-width:750px){.comp-fields{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.comp-fields{grid-template-columns:1fr}.comp-card>button{width:100%}#comp-prompt{min-height:100px}}
 </style></head>
 <body class="bg-slate-900 text-slate-100 min-h-screen font-sans antialiased">
 
@@ -248,7 +249,7 @@ html{scroll-padding-top:100px}.workspace-layout [id]{scroll-margin-top:12px}head
         <div class="p-2 bg-amber-500 rounded-lg text-xl leading-none" aria-hidden="true">🐝</div>
         <div>
           <h1 class="text-lg sm:text-xl font-bold tracking-wide text-white leading-tight">Bee Prep</h1>
-          <p class="text-xs text-slate-400">Science &amp; Geography Training <span class="bee-release">V2.3.0</span></p>
+          <p class="text-xs text-slate-400">Science &amp; Geography Training <span class="bee-release">V2.4.0</span></p>
         </div>
       </div>
       <button data-act="settings" aria-controls="settings" aria-expanded="false" aria-label="Settings" class="sm:hidden btn !py-1.5"><svg class="bee-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M3.95631 10.5829L3.03254 9.07084C2.74505 8.60024 2.7389 8.00978 3.01652 7.5333L3.63533 6.47124C3.90953 6.00064 4.41721 5.71571 4.96162 5.7269L6.69131 5.76245C6.92616 5.76728 7.15379 5.68727 7.34333 5.54846C7.79531 5.21745 8.28334 4.93276 8.80042 4.70139C9.01191 4.60675 9.19222 4.45165 9.30469 4.24903L10.1203 2.77965C10.3847 2.30328 10.8865 2.00781 11.4312 2.00781H12.6937C13.2384 2.00781 13.7403 2.30329 14.0047 2.77966L14.8202 4.24902C14.9327 4.45165 15.113 4.60675 15.3245 4.70139C15.8416 4.93274 16.3296 5.2174 16.7815 5.54838C16.9711 5.68718 17.1987 5.76718 17.4336 5.76235L19.1634 5.72676C19.7078 5.71557 20.2155 6.00049 20.4897 6.47111L21.1085 7.53314C21.3862 8.00963 21.38 8.60009 21.0925 9.07068L20.1687 10.5828C20.0481 10.7803 20.002 11.0134 20.0235 11.2439C20.0707 11.7486 20.0707 12.267 20.0235 12.7717C20.002 13.0022 20.0481 13.2353 20.1687 13.4329L21.0924 14.9448C21.3799 15.4154 21.3861 16.0058 21.1084 16.4823L20.4896 17.5444C20.2154 18.015 19.7077 18.2999 19.1633 18.2887L17.4338 18.2531C17.1989 18.2483 16.9713 18.3283 16.7817 18.4671C16.3297 18.7982 15.8416 19.0829 15.3245 19.3142C15.113 19.4089 14.9327 19.564 14.8202 19.7666L14.0047 21.236C13.7403 21.7123 13.2384 22.0078 12.6937 22.0078H11.4312C10.8866 22.0078 10.3847 21.7123 10.1203 21.236L9.30468 19.7665C9.19222 19.5639 9.01191 19.4088 8.80042 19.3142C8.28329 19.0828 7.79519 18.798 7.34316 18.467C7.15362 18.3282 6.92597 18.2482 6.69111 18.253L4.96175 18.2886C4.41733 18.2998 3.90963 18.0148 3.63543 17.5442L3.01663 16.4822C2.739 16.0057 2.74515 15.4152 3.03264 14.9446L3.95631 13.4327C4.07699 13.2351 4.12309 13.002 4.10154 12.7715C4.05437 12.267 4.05438 11.7486 4.10154 11.244C4.12308 11.0135 4.07699 10.7805 3.95631 10.5829Z" stroke="currentColor" stroke-width="1.5"/><circle cx="12.0625" cy="12.0078" r="3.5" stroke="currentColor" stroke-width="1.5"/></svg></button>
@@ -263,7 +264,7 @@ html{scroll-padding-top:100px}.workspace-layout [id]{scroll-margin-top:12px}head
   </div>
 </header>
 
-<div class="workspace-layout"><aside class="workspace-sidebar" aria-label="Student workspace"><p class="workspace-kicker">LEARNING WORKSPACE</p><nav aria-label="Workspace navigation"><a href="#bee-main" data-work="overview">Overview</a><a href="#division-panel" data-work="qualifying">Qualifying practice</a><a href="#division-panel" data-work="buzzer">Solo buzzer</a><a href="#bee-library" data-work="study">Study Hub</a><a href="#view-study" data-work="topics">Topic explorer</a><a href="#division-setup" data-work="revision">Revision &amp; progress</a><a href="#mastery-panel" data-work="mastery">Topic mastery</a><a href="#workspace-resources" data-work="resources">Official IAC resources</a></nav><p class="workspace-note">2026–27 IAC Asia<br>Science &amp; Geography</p></aside><main id="bee-main" tabindex="-1" class="bee-shell mx-auto px-3 sm:px-4 py-6 space-y-6">
+<div class="workspace-layout"><aside class="workspace-sidebar" aria-label="Student workspace"><p class="workspace-kicker">LEARNING WORKSPACE</p><nav aria-label="Workspace navigation"><a href="#bee-main" data-work="overview">Overview</a><a href="#division-panel" data-work="qualifying">Qualifying practice</a><a href="#division-panel" data-work="buzzer">Solo buzzer</a><a href="#competition-panel" data-work="competition">Competition arena</a><a href="#bee-library" data-work="study">Study Hub</a><a href="#view-study" data-work="topics">Topic explorer</a><a href="#division-setup" data-work="revision">Revision &amp; progress</a><a href="#mastery-panel" data-work="mastery">Topic mastery</a><a href="#workspace-resources" data-work="resources">Official IAC resources</a></nav><p class="workspace-note">2026–27 IAC Asia<br>Science &amp; Geography</p></aside><main id="bee-main" tabindex="-1" class="bee-shell mx-auto px-3 sm:px-4 py-6 space-y-6">
   <h1 id="workspace-page-title" class="workspace-page-title" hidden tabindex="-1"></h1><section class="bee-hero" aria-labelledby="bee-hero-title">
     <p class="season">2026–27 IAC Asia · Science &amp; Geography</p>
     <h2 id="bee-hero-title">Your student workspace</h2>
@@ -277,12 +278,52 @@ html{scroll-padding-top:100px}.workspace-layout [id]{scroll-margin-top:12px}head
     <nav class="bee-mode-grid" aria-label="Practice modes">
       <a href="#division-panel" id="bee-qualifying"><svg class="bee-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M14.4961 2.00027H9.49609C8.66767 2.00027 7.99609 2.67185 7.99609 3.50027C7.99609 4.3287 8.66767 5.00027 9.49609 5.00027H14.4961C15.3245 5.00027 15.9961 4.3287 15.9961 3.50027C15.9961 2.67185 15.3245 2.00027 14.4961 2.00027Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M7.99609 15.0003H11.4247M7.99609 11.0003H15.9961" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M15.9961 3.50027C17.5496 3.54709 18.4761 3.72035 19.1174 4.36164C19.9961 5.24032 19.9961 6.65451 19.9961 9.4829L19.9961 15.9997C19.9961 18.8282 19.9961 20.2424 19.1174 21.1211C18.2387 21.9997 16.8245 21.9997 13.9961 21.9997L9.99609 21.9997C7.16767 21.9997 5.75346 21.9997 4.87478 21.1211C3.9961 20.2424 3.9961 18.8282 3.99609 15.9998L3.99611 9.48296C3.9961 6.65453 3.9961 5.24031 4.87478 4.36163C5.51606 3.72034 6.44261 3.54708 7.99599 3.50027" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg><span>Qualifying practice</span><small>Answer multiple-choice questions and check your score.</small></a>
       <a href="#division-panel" id="bee-buzzer"><svg class="bee-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M5.22576 11.3294L12.224 2.34651C12.7713 1.64397 13.7972 2.08124 13.7972 3.01707V9.96994C13.7972 10.5305 14.1995 10.985 14.6958 10.985H18.0996C18.8729 10.985 19.2851 12.0149 18.7742 12.6706L11.776 21.6535C11.2287 22.356 10.2028 21.9188 10.2028 20.9829V14.0301C10.2028 13.4695 9.80048 13.015 9.3042 13.015H5.90035C5.12711 13.015 4.71494 11.9851 5.22576 11.3294Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg><span>Solo buzzer</span><small>Reveal clues one at a time and buzz when you know the answer.</small></a>
+      <a href="#competition-panel" id="bee-competition"><span aria-hidden="true">⚡</span>Competition arena<small>Timed tossups and practice rivals</small></a>
     </nav>
     <p class="bee-secondary-link"><a href="#bee-library"><svg class="bee-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M7.99978 3.5H6.60021C4.43183 3.5 3.34764 3.5 2.67399 4.17362C2.00034 4.84724 2.00029 5.93144 2.00021 8.09982L2 13.3998C1.99992 15.5684 1.99987 16.6526 2.67353 17.3263C3.34719 18 4.43146 18 6.6 18H8.95042C10.4329 18 11.7092 19.0464 11.9999 20.5V5.5C11.0556 4.24097 9.99989 3.5 7.99978 3.5Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M16.0001 3.5H17.3997C19.5681 3.5 20.6523 3.5 21.3259 4.17362C21.9996 4.84724 21.9996 5.93144 21.9997 8.09982L21.9999 13.3998C22 15.5684 22 16.6526 21.3264 17.3263C20.6527 18 19.5684 18 17.3999 18H15.0495C13.567 18 12.2907 19.0464 12 20.5V5.5C12.9443 4.24097 14 3.5 16.0001 3.5Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg><span>Study tools</span></a></p>
   </section>
   <div id="err" class="hidden bg-red-950 border border-red-500 text-red-200 rounded-xl p-4 text-sm flex items-center justify-between gap-3" role="alert">
     <span id="err-msg"></span><button class="btn shrink-0" data-act="reload">Retry</button>
   </div>
+
+<section id="competition-panel" class="competition-panel" data-workspace-hidden aria-labelledby="competition-heading">
+  <div class="comp-card" id="comp-setup">
+    <div class="workspace-heading"><h2 id="competition-heading">Competition arena</h2><small>Independent practice · V2.4.0</small></div>
+    <p class="comp-muted">Train when to buzz, answer from memory and manage time against optional fictional rivals.</p>
+    <div class="comp-fields">
+      <label>Subject<select id="comp-subject"><option>Science</option><option>Geography</option></select></label>
+      <label>Question bank<select id="comp-scope"><option>Elementary</option><option>Middle School</option><option>Junior Varsity</option><option>Varsity</option><option value="general">General bank (all levels)</option></select></label>
+      <label>Timing profile<select id="comp-timing"><option value="3">In-person / 3 seconds</option><option value="5">Online PDF / 5 seconds</option><option value="20">Typing practice / 20 seconds</option></select></label>
+      <label>Room<select id="comp-rivals"><option value="3">3 simulated rivals</option><option value="2">2 simulated rivals</option><option value="0">Solo timed drill</option></select></label>
+      <label>Reading speed<select id="comp-speed"><option value="1400">Steady</option><option value="1900">Slow</option><option value="950">Fast</option></select></label>
+      <label>Moderator audio<select id="comp-audio"><option value="off">Text only</option><option value="on">Local English voice + text</option></select></label>
+    </div>
+    <p id="comp-availability" class="comp-callout" role="status">Select a bank to begin.</p>
+    <button id="comp-start" type="button" class="comp-primary">Start practice</button>
+    <details class="comp-rules"><summary>Rules and simulation limitations</summary><p>Regional scoring: +1 for a correct answer; one buzz per question. The third incorrect interruption costs one point unless only three players were eligible at the start. After the reading ends, wrong answers do not deduct points. Full rounds stop for you at a net six points, with a question-number bonus. Short division drills do not award bonuses. The official online PDF and webpage disagree on timing; choose according to your event instructions. Typed matching cannot reproduce human judging or prompts. Rivals are fictional, not real competitors. No qualification prediction.</p><p>Sources: <a id="comp-rule-inperson" target="_blank" rel="noopener noreferrer">IAC international rules (2025)</a> · <a id="comp-rule-online" target="_blank" rel="noopener noreferrer">IAC online rules (2025)</a> · <a id="comp-rule-web" target="_blank" rel="noopener noreferrer">Online rules webpage</a>.</p></details>
+  </div>
+  <div class="comp-card" id="comp-play" hidden>
+    <div class="comp-top"><strong id="comp-round-label"></strong><div class="comp-actions"><button id="comp-pause" type="button">Pause</button><button id="comp-end" type="button">End practice</button></div></div>
+    <div id="comp-scoreboard" class="comp-scoreboard" aria-label="Room scores"></div>
+    <div class="comp-meter"><progress id="comp-progress" max="1" value="0" aria-label="Questions completed"></progress><span id="comp-number"></span></div>
+    <div class="comp-stage">
+      <div class="comp-top"><strong id="comp-phase" role="status"></strong><strong id="comp-timer" aria-label="Seconds remaining"></strong></div>
+      <p id="comp-prompt"></p>
+      <p id="comp-event" class="comp-muted" role="status"></p>
+      <button type="button" id="comp-buzz" class="comp-buzzer">BUZZ <small>Keyboard B</small></button>
+      <form id="comp-response" hidden><label for="comp-answer">Your answer</label><div class="comp-actions"><input id="comp-answer" maxlength="200" autocomplete="off" spellcheck="false"><button class="comp-primary" type="submit">Submit</button></div></form>
+      <div id="comp-feedback" hidden><p id="comp-key"></p><p id="comp-reason"></p><button id="comp-next" class="comp-primary" type="button">Next question</button></div>
+    </div>
+    <p id="comp-audio-status" class="comp-muted" role="status"></p>
+  </div>
+  <div class="comp-card" id="comp-results" hidden>
+    <div class="workspace-heading"><h2>Competition practice report</h2><small>Session only · not an IAC qualification score</small></div>
+    <p id="comp-result-title"></p><div class="comp-scoreboard" id="comp-result-stats"></div>
+    <h3>Topics to revisit</h3><p id="comp-review"></p>
+    <h3>Question review</h3><div id="comp-review-list"></div>
+    <button type="button" id="comp-again" class="comp-primary">Set up another round</button>
+  </div>
+</section>
 
   <section id="mastery-panel" class="card mastery-panel" data-workspace-hidden aria-labelledby="mastery-heading">
     <div class="workspace-heading"><h2 id="mastery-heading">Adaptive learning</h2><small>Saved on this device</small></div>
@@ -487,7 +528,7 @@ async function load() {
     if (!ALL.length) throw new Error('No valid questions found in quizzes.json');
     renderHome(); renderSettings(); showStudy(ALL[0].topic);
     switchTab(document.querySelector('.workspace-layout')?.dataset.page === 'topics' ? 'study' : 'quizzes');
-    window.BeeAdaptive?.refresh();
+    window.BeeAdaptive?.refresh();window.BeeCompetition?.refresh();
   } catch (e) {
     $('err-msg').textContent = 'Could not load questions: ' + e.message + '. Serve the site over http(s) (e.g. GitHub Pages) with quizzes.json next to index.html.';
     $('err').classList.remove('hidden');
@@ -661,7 +702,7 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-act]
 $('study-q').addEventListener('input', renderStudy);
 document.addEventListener('keydown', e => {
   if (e.defaultPrevented || e.isComposing || e.repeat || $('division-panel').contains(e.target) || e.target.closest('select, textarea, input, [contenteditable]')) return;
-  if (document.querySelector('.workspace-layout')?.dataset.page === 'mastery' || !S || $('quiz').classList.contains('hidden') || e.target.matches('input') || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (['mastery','competition'].includes(document.querySelector('.workspace-layout')?.dataset.page) || !S || $('quiz').classList.contains('hidden') || e.target.matches('input') || e.metaKey || e.ctrlKey || e.altKey) return;
   const k = e.key.toLowerCase();
   if (/^[1-4]$/.test(k)) pick(+k - 1);
   else if (k === 'r') S.mode === 'flashcards' ? ACT.flip() : ACT.reveal();
@@ -2562,13 +2603,13 @@ SOFTWARE.
 const layout=document.querySelector('.workspace-layout'), main=by('bee-main'), title=by('workspace-page-title');
 const overview=[...main.querySelectorAll(':scope > .bee-hero,:scope > .workspace-overview,:scope > .workspace-subjects,:scope > .bee-mode-section')];
 const panel=by('division-panel'), resources=by('workspace-resources'), library=by('bee-library'), quizzes=by('view-quizzes'), topics=by('view-study');
-const names={overview:'Overview',qualifying:'Qualifying practice',buzzer:'Solo buzzer',revision:'Revision & progress',mastery:'Topic mastery',study:'Study Hub',topics:'Topic explorer',resources:'Official IAC resources'};
+const names={overview:'Overview',qualifying:'Qualifying practice',buzzer:'Solo buzzer',revision:'Revision & progress',mastery:'Topic mastery',competition:'Competition arena',study:'Study Hub',topics:'Topic explorer',resources:'Official IAC resources'};
 let page='overview';
 function show(el,on){el.toggleAttribute('data-workspace-hidden',!on);}
-function navigate(next,{focus=true,mode=true}={}){if(!names[next])return;page=next;layout.dataset.page=next;const practice=['qualifying','buzzer','revision'].includes(next);overview.forEach(el=>show(el,next==='overview'));show(panel,practice);show(resources,next==='resources');show(library,next==='study');show(quizzes,next==='study');show(topics,next==='topics');show(by('mastery-panel'),next==='mastery');if(practice){panel.open=true;if(mode&&next!=='revision'){const sel=by('division-mode');sel.value=next==='buzzer'?'buzzer':'qualifying_exam';sel.dispatchEvent(new Event('change',{bubbles:true}));}}if(next==='resources')resources.open=true;if(next==='study'||next==='topics')switchTab(next==='topics'?'study':'quizzes');title.hidden=next==='overview';title.textContent=names[next];document.querySelectorAll('.workspace-sidebar [data-work]').forEach(a=>{if(a.dataset.work===next)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});if(focus){window.scrollTo(0,0);(next==='overview'?main:title).focus({preventScroll:true});}}
+function navigate(next,{focus=true,mode=true}={}){if(!names[next])return;if(page==='competition'&&next!=='competition')window.BeeCompetition?.leave();page=next;layout.dataset.page=next;const practice=['qualifying','buzzer','revision'].includes(next);overview.forEach(el=>show(el,next==='overview'));show(panel,practice);show(resources,next==='resources');show(library,next==='study');show(quizzes,next==='study');show(topics,next==='topics');show(by('mastery-panel'),next==='mastery');show(by('competition-panel'),next==='competition');if(next==='competition')window.BeeCompetition?.enter();if(practice){panel.open=true;if(mode&&next!=='revision'){const sel=by('division-mode');sel.value=next==='buzzer'?'buzzer':'qualifying_exam';sel.dispatchEvent(new Event('change',{bubbles:true}));}}if(next==='resources')resources.open=true;if(next==='study'||next==='topics')switchTab(next==='topics'?'study':'quizzes');title.hidden=next==='overview';title.textContent=names[next];document.querySelectorAll('.workspace-sidebar [data-work]').forEach(a=>{if(a.dataset.work===next)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});if(focus){window.scrollTo(0,0);(next==='overview'?main:title).focus({preventScroll:true});}}
 function currentMode(){return by('division-mode').value==='buzzer'?'buzzer':'qualifying';}
 document.querySelectorAll('.workspace-sidebar [data-work]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();navigate(a.dataset.work);}));
-for(const [selector,target] of [['.bee-primary',null],['#bee-qualifying','qualifying'],['#bee-buzzer','buzzer'],['.bee-secondary-link a','study']])document.querySelector(selector).addEventListener('click',e=>{e.preventDefault();navigate(target||currentMode());});
+for(const [selector,target] of [['.bee-primary',null],['#bee-qualifying','qualifying'],['#bee-buzzer','buzzer'],['#bee-competition','competition'],['.bee-secondary-link a','study']])document.querySelector(selector).addEventListener('click',e=>{e.preventDefault();navigate(target||currentMode());});
 document.querySelectorAll('.workspace-subjects [data-subject]').forEach(b=>b.addEventListener('click',()=>{const sel=by('division-subject'),opt=[...sel.options].find(o=>o.value.toLowerCase()===b.dataset.subject.toLowerCase());if(opt){sel.value=opt.value;sel.dispatchEvent(new Event('change',{bubbles:true}));}navigate(currentMode());}));
 by('division-mode').addEventListener('change',()=>{if(page==='qualifying'||page==='buzzer')navigate(currentMode(),{focus:false,mode:false});});
 // Topic practice uses the existing quiz engine; reveal its workspace before delegated action runs.
@@ -2578,7 +2619,7 @@ new MutationObserver(()=>{if(page==='topics'&&topics.classList.contains('hidden'
 // Existing next-format action changes mode programmatically.
 by('division-next-format').addEventListener('click',()=>{if(page!=='revision')navigate(currentMode(),{focus:false,mode:false});});
 // Do not allow hidden division sessions to consume global buzzer shortcuts.
-document.addEventListener('keydown',e=>{if(panel.hasAttribute('data-workspace-hidden')&&e.key.toLowerCase()==='b')e.stopImmediatePropagation();},true);
+document.addEventListener('keydown',e=>{if(page==='competition'){if(e.key.toLowerCase()==='b'){window.BeeCompetition?.key(e);if(!e.target.closest?.('input,textarea,select,[contenteditable]'))e.stopImmediatePropagation();}return;}if(panel.hasAttribute('data-workspace-hidden')&&e.key.toLowerCase()==='b')e.stopImmediatePropagation();},true);
 navigate('overview',{focus:false});})();</script>
 <script id="mastery-core">
 // Bee Prep V2.3.0: local, bounded per-question evidence. No network dependencies.
@@ -2775,6 +2816,222 @@ navigate('overview',{focus:false});})();</script>
     resetMain(){try{engine.resetMain();render();}catch{}},
     refresh(){try{render();}catch{}}
   };
+})();
+</script>
+<script id="competition-core">
+// Bee Prep V2.4.0 — independent, deterministic practice engine (no I/O).
+(() => {
+  'use strict';
+  const normalize = s => String(s ?? '').normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+  const bonus = n => n===6?9:n>=7&&n<=8?8:n<=10&&n>=9?7:n<=12&&n>=11?6:n<=15&&n>=13?5:n<=18&&n>=16?4:n<=21&&n>=19?3:n<=24&&n>=22?2:n<=27&&n>=25?1:0;
+  const chunks = s => { const words=s.trim().split(/\s+/), out=[]; for(let i=0;i<words.length;i+=4)out.push(words.slice(i,i+4).join(' '));return out; };
+  function pool(general,division,subject,scope) {
+    const raw=scope==='general'
+      ?general.filter(q=>q.cat===subject && typeof q.question==='string' && q.question.split(/(?<=[.!?])\s+/).length>=2 && typeof q.options?.[q.answer]==='string')
+        .map(q=>({id:q.id,topic:q.topic,text:q.question,answer:q.options[q.answer],aliases:[],bank:'main'}))
+      :division.filter(q=>q.subject===subject&&q.division===scope&&q.format==='buzzer'&&q.clues?.length&&typeof q.answer==='string')
+        .map(q=>({id:q.id,topic:q.topic,text:q.clues.map(c=>c.text).join(' '),answer:q.answer,aliases:q.accepted_answers||[],bank:'division',sources:q.clues.flatMap(c=>c.sources||[])}));
+    const seen=new Set();return raw.filter(q=>{const k=normalize(q.text);if(!k||!normalize(q.answer)||seen.has(k))return false;seen.add(k);return true;}).map(q=>({...q,chunks:chunks(q.text)}));
+  }
+  function sample(items,n,random=Math.random){const a=items.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a.slice(0,n);}
+  function create(questions,{rivals=3,seconds=3,full=false,random=Math.random}={}){
+    if(!questions.length||!Number.isInteger(rivals)||rivals<0||rivals>3||![3,5,20].includes(seconds)||full&&questions.length!==30)throw Error('Invalid round configuration');
+    const players=Array.from({length:rivals+1},(_,i)=>({name:i?'Practice rival '+i:'You',score:0,correct:0,penalties:0,bonus:0,out:false}));
+    const g={questions,players,seconds,full,index:-1,phase:'ready',shown:0,wrong:0,locks:new Set(),events:[],records:[],plans:[],started:0,buzzAt:null,buzzEarly:false,activeCount:0,reason:'',own:null};
+    function next(now){
+      if(!['ready','result'].includes(g.phase))return false;
+      if(players[0].out||g.index+1>=questions.length){g.phase='done';return false;}
+      g.index++;g.phase='reading';g.shown=0;g.wrong=0;g.locks=new Set();g.events=[];g.started=now;g.buzzAt=null;g.buzzEarly=false;g.reason='';g.own=null;
+      g.activeCount=players.filter(p=>!p.out).length;
+      const total=questions[g.index].chunks.length;
+      // Fictional rival behavior: not an estimate of other students' skill.
+      g.plans=players.slice(1).map((p,i)=>({i:i+1,at:1+Math.floor(random()*(total+1)),correct:random()<.48,enabled:!p.out&&random()<.65,used:false}));
+      return true;
+    }
+    function conclude(reason){
+      if(g.phase==='result'||g.phase==='done')return;
+      g.reason=reason;g.phase='result';
+      const q=questions[g.index];
+      g.records.push({id:q.id,topic:q.topic,answer:q.answer,sources:q.sources||[],outcome:g.own?.outcome||'unanswered',reason,early:g.buzzEarly,seconds:g.buzzAt===null?null:Math.max(0,(g.buzzAt-g.started)/1000),penalty:g.own?.penalty||0});
+    }
+    function rule(i,correct,early,timeout=false){
+      if(!['reading','window','answer'].includes(g.phase)||!players[i]||players[i].out||g.locks.has(i)|| (i===0&&g.phase!=='answer') || (i!==0&&g.phase==='answer'))return false;
+      const p=players[i];g.locks.add(i);let penalty=0;
+      if(correct){
+        p.score++;p.correct++;
+        if(p.score>=6&&full){p.bonus=bonus(g.index+1);p.out=true;}
+        g.events.push(p.name+' correct (+1)');
+        if(i===0)g.own={outcome:'correct',penalty:0};
+        conclude(p.name+' answered correctly');return true;
+      }
+      g.wrong++;
+      if(g.wrong===3&&early&&g.activeCount>3){p.score--;p.penalties++;penalty=1;}
+      g.events.push(p.name+(timeout?' timed out':' incorrect')+(penalty?' (−1)':' (no deduction)'));
+      if(i===0)g.own={outcome:timeout?'timeout':'wrong',penalty};
+      if(g.wrong>=3){conclude('Three incorrect responses');return true;}
+      if(players.every((x,j)=>x.out||g.locks.has(j))){conclude('No eligible players remain');return true;}
+      if(i===0)g.phase=early?'reading':'window';
+      return true;
+    }
+    function rival(i,correct){return rule(i,correct,g.phase==='reading');}
+    function reveal(){
+      if(g.phase!=='reading')return false;
+      const n=questions[g.index].chunks.length;
+      if(g.shown<n)g.shown++;
+      // Final chunk is considered in progress until its reading interval ends.
+      return true;
+    }
+    function advance(){
+      if(g.phase!=='reading')return false;
+      if(g.shown>=questions[g.index].chunks.length){g.phase='window';return true;}
+      return reveal();
+    }
+    function buzz(now){
+      if(!['reading','window'].includes(g.phase)||g.locks.has(0)||players[0].out||g.shown===0)return false;
+      g.buzzAt=now;g.buzzEarly=g.phase==='reading';g.phase='answer';return true;
+    }
+    function answer(value,timeout=false){
+      if(g.phase!=='answer')return false;
+      const q=questions[g.index], key=normalize(value);
+      const correct=!timeout&&!!key&&[q.answer,...q.aliases].some(a=>normalize(a)===key);
+      return rule(0,correct,g.buzzEarly,timeout);
+    }
+    function windowExpired(){if(g.phase==='window'){conclude('Time expired');return true;}return false;}
+    function scheduled(){
+      if(!['reading','window'].includes(g.phase))return false;
+      const step=g.phase==='window'?questions[g.index].chunks.length+1:g.shown;
+      const plan=g.plans.find(x=>x.enabled&&!x.used&&x.at<=step&&!g.locks.has(x.i)&&!players[x.i].out);
+      if(!plan)return false;
+      plan.used=true;return rival(plan.i,plan.correct);
+    }
+    return {g,next,reveal,advance,buzz,answer,rival,scheduled,windowExpired};
+  }
+  function report(records){
+    const attempts=records.filter(r=>r.outcome!=='unanswered'), correct=attempts.filter(r=>r.outcome==='correct'), wrong=attempts.filter(r=>r.outcome!=='correct');
+    const early=attempts.filter(r=>r.early), premature=early.filter(r=>r.outcome!=='correct');
+    const secs=attempts.map(r=>r.seconds).filter(Number.isFinite);
+    const topics=new Map();for(const r of wrong){topics.set(r.topic,(topics.get(r.topic)||0)+1);}
+    return {attempts:attempts.length,correct:correct.length,wrong:wrong.length,unanswered:records.length-attempts.length,accuracy:attempts.length?Math.round(100*correct.length/attempts.length):null,early:early.length,premature:premature.length,mean:secs.length?secs.reduce((a,b)=>a+b,0)/secs.length:null,review:[...topics].sort((a,b)=>b[1]-a[1])};
+  }
+  window.BeeCompetitionCore={normalize,bonus,chunks,pool,sample,create,report};
+})();
+</script>
+<script id="competition-ui">
+(() => {
+  'use strict';
+  const C=window.BeeCompetitionCore, el=id=>document.getElementById('comp-'+id), panel=document.getElementById('competition-panel');
+  const sourceLinks={inperson:'https://iacompetitionsasia.com/wp-content/uploads/2025/07/IAC-Bee-Rules-Updated-2025.pdf',online:'https://iacompetitionsasia.com/wp-content/uploads/2025/07/IAC-Online-Bee-Rules-Updated-2025.pdf',web:'https://iacompetitionsasia.com/online-competition-rules/'};
+  for(const [k,v] of Object.entries(sourceLinks))el('rule-'+k).setAttribute('href',v);
+  let game=null, timer=null, deadline=0, paused=false, remain=0, pauseAt=0, speed=1400, voice=null, spoken=0, config=null;
+  const now=()=>performance.now(), visible=()=>!panel.hasAttribute('data-workspace-hidden');
+  const getPool=()=>C.pool(ALL,window.BeeAdaptiveDivision.catalog(),el('subject').value,el('scope').value);
+  function availability(){
+    const pool=getPool(), full=el('scope').value==='general', count=full?30:pool.length;
+    el('availability').textContent=full?(pool.length>=30?'30-question round · '+pool.length+' distinct eligible multi-sentence general questions; not division-rated.':'General bank needs 30 distinct eligible questions; '+pool.length+' available. Wait for the bank to load or retry from Study Hub.'):(count+' division-matched tossups · short drill, no full-round bonus. No other division is used.');
+    el('start').disabled=full?pool.length<30:count===0;
+    el('start').textContent=full?'Start 30-question round':'Start '+count+'-question drill';
+  }
+  const speech=()=>window.speechSynthesis;
+  function cancelSpeech(){if(voice){try{speech()?.cancel();}catch{}}}
+  function speak(q){
+    if(!voice||spoken>=game.g.shown)return;
+    spoken=game.g.shown;
+    try{const u=new SpeechSynthesisUtterance(q.chunks[spoken-1]);u.lang=voice.lang;u.voice=voice;u.rate=speed===950?1.15:speed===1900?.8:1;u.onerror=e=>{if(['canceled','interrupted'].includes(e.error))return;voice=null;el('audio-status').textContent='Audio unavailable; continuing with text.';};speech().cancel();speech().speak(u);}
+    catch{voice=null;el('audio-status').textContent='Audio unavailable; continuing with text.';}
+  }
+  function stopTimer(){clearTimeout(timer);timer=null;}
+  function arm(ms){stopTimer();deadline=now()+ms;updateClock();timer=setTimeout(tick,Math.min(ms,100));}
+  function updateClock(){const phase=game?.g.phase;el('timer').textContent=['window','answer'].includes(phase)?Math.max(0,Math.ceil((paused?remain:deadline-now())/1000))+' s':'';}
+  function stat(label,value){const d=document.createElement('div'),s=document.createElement('span'),b=document.createElement('strong');s.textContent=label;b.textContent=value;d.append(s,b);return d;}
+  function render(){
+    if(!game)return;const g=game.g,q=g.questions[g.index], phase=g.phase;
+    el('scoreboard').replaceChildren(...g.players.map(p=>stat(p.name+(p.out?' · finished':''),p.score+(p.bonus?' + '+p.bonus:'')+' ')));
+    el('progress').max=g.questions.length;el('progress').value=g.records.length;el('number').textContent='Question '+(g.index+1)+' / '+g.questions.length;
+    el('phase').textContent=paused?'Paused':phase==='reading'?'Moderator reading':phase==='window'?'Final buzz window':phase==='answer'?'Answer now':phase==='result'?'Question complete':'Round complete';
+    el('prompt').textContent=phase==='result'?q.text:q.chunks.slice(0,g.shown).join(' ');
+    el('event').textContent=g.events.length?g.events[g.events.length-1]:'';
+    el('buzz').disabled=paused||!['reading','window'].includes(phase)||g.locks.has(0)||g.shown===0;
+    el('response').hidden=phase!=='answer';el('answer').disabled=paused;el('response').querySelectorAll('button').forEach(x=>x.disabled=paused);
+    el('feedback').hidden=phase!=='result';el('next').disabled=paused;el('pause').disabled=phase==='result';el('pause').textContent=paused?'Resume':'Pause';
+    if(phase==='result'){el('key').textContent='Answer: '+q.answer;el('reason').textContent=g.reason+(g.own?' · Your result: '+g.own.outcome: ' · You did not answer');el('next').textContent=g.players[0].out||g.index+1>=g.questions.length?'View report':'Next question';}
+    updateClock();
+  }
+  function settle(){
+    const g=game.g;
+    if(g.phase==='result'){stopTimer();cancelSpeech();render();return;}
+    if(g.phase==='reading'){render();arm(speed);}
+    else if(g.phase==='window'){cancelSpeech();render();arm(g.seconds*1000);}
+    else if(g.phase==='answer'){render();arm(g.seconds*1000);}
+  }
+  function processRivals(){while(game.scheduled()&&['reading','window'].includes(game.g.phase)){}}
+  function tick(){
+    if(!game||paused||!visible())return;
+    if(now()<deadline){updateClock();timer=setTimeout(tick,Math.max(1,Math.min(100,deadline-now())));return;}
+    const g=game.g;
+    if(g.phase==='answer'){game.answer('',true);if(g.phase==='window')processRivals();settle();return;}
+    if(g.phase==='window'){game.windowExpired();settle();return;}
+    if(g.phase==='reading'){
+      game.advance();processRivals();
+      if(g.phase==='reading')speak(g.questions[g.index]);
+      settle();
+    }
+  }
+  function beginQuestion(){
+    if(!game.next(now())){report();return;}
+    spoken=0;el('answer').value='';game.reveal();processRivals();
+    if(game.g.phase==='reading')speak(game.g.questions[game.g.index]);settle();
+    if(!el('buzz').disabled)el('buzz').focus();
+  }
+  function start(){
+    const pool=getPool(),full=el('scope').value==='general';if(!pool.length||full&&pool.length<30){availability();return;}
+    const selected=C.sample(pool,full?30:pool.length);
+    config={subject:el('subject').value,scope:el('scope').value,full,seconds:Number(el('timing').value)};
+    game=C.create(selected,{full,seconds:config.seconds,rivals:Number(el('rivals').value)});paused=false;speed=Number(el('speed').value);voice=null;
+    if(el('audio').value==='on'){
+      try{voice=speech()?.getVoices().find(v=>v.localService&&/^en([-_]|$)/i.test(v.lang))||null;}catch{}
+      el('audio-status').textContent=voice?'Local voice: '+voice.name+' · text-paced audio approximation.':'No local English voice found. Text practice remains available.';
+    }else el('audio-status').textContent='Text mode';
+    el('setup').hidden=true;el('results').hidden=true;el('play').hidden=false;
+    el('round-label').textContent=config.subject+' · '+(full?'General 30-question round':config.scope+' short drill')+' · '+config.seconds+' s';
+    beginQuestion();
+  }
+  function buzz(){
+    if(!game||paused||!visible())return;
+    if(['reading','window'].includes(game.g.phase)&&now()>=deadline){stopTimer();tick();if(game.g.phase==='result')return;}
+    if(!game.buzz(now()))return;stopTimer();cancelSpeech();el('answer').value='';settle();el('answer').focus();
+  }
+  function submit(e){
+    e.preventDefault();if(!game||paused||game.g.phase!=='answer')return;
+    const late=now()>=deadline;if(!late&&!el('answer').value.trim())return;
+    stopTimer();game.answer(el('answer').value,late);if(game.g.phase==='window')processRivals();settle();if(!el('buzz').disabled)el('buzz').focus();else if(game.g.phase==='result')el('next').focus();
+  }
+  function pause(){
+    if(!game||paused||!['reading','window','answer'].includes(game.g.phase))return;
+    remain=Math.max(0,deadline-now());pauseAt=now();paused=true;stopTimer();cancelSpeech();render();
+  }
+  function togglePause(){
+    if(!game)return;if(!paused){pause();return;}
+    game.g.started+=now()-pauseAt;paused=false;render();arm(remain);
+  }
+  function report(partial=false){
+    stopTimer();cancelSpeech();paused=false;const g=game.g,r=C.report(g.records),p=g.players[0];
+    el('play').hidden=true;el('results').hidden=false;el('result-title').textContent=config.subject+' · '+(config.full?'General round':config.scope+' drill')+' · '+g.records.length+' completed of '+g.questions.length+(partial?' · ended early':'')+(p.out?' · reached six net points':'');
+    const s=[['Score',p.score+p.bonus],['Correct',r.correct],['Bonus',p.bonus],['Deductions',p.penalties],['Buzz accuracy',r.accuracy===null?'—':r.accuracy+'%'],['Mean time to buzz',r.mean===null?'—':r.mean.toFixed(1)+' s'],['Early wrong / timeout',r.premature],['Unanswered',r.unanswered]];
+    el('result-stats').replaceChildren(...s.map(x=>stat(...x)));
+    el('review').textContent=r.review.length?r.review.map(([t,n])=>t+' ('+n+' missed)').join(' · '):'No missed attempted topics in completed questions. Unanswered questions are not counted as incorrect knowledge evidence.';
+    el('review-list').replaceChildren(...g.records.map((x,i)=>{const n=document.createElement('p');n.textContent=(i+1)+'. '+x.topic+' · '+x.outcome+' · Answer: '+x.answer+(x.penalty?' · −1':'');for(const ref of new Map(x.sources.filter(r=>typeof r.url==='string'&&r.url.startsWith('https://iacompetitionsasia.com/')).map(r=>[r.url,r])).values()){const a=document.createElement('a');a.setAttribute('href',ref.url);a.setAttribute('target','_blank');a.setAttribute('rel','noopener noreferrer');a.textContent=' · '+(ref.title||'Official reference');a.style.color='#80edca';n.append(a);}return n;}));
+    game=null;el('again').focus();
+  }
+  function enter(){if(!game&&!el('results').hidden)return;if(!game){const sel=document.getElementById('division-division'),sub=document.getElementById('division-subject');if(sel.value)el('scope').value=sel.value;if(sub.value)el('subject').value=sub.value;availability();}}
+  el('scope').addEventListener('change',availability);el('subject').addEventListener('change',availability);el('start').addEventListener('click',start);el('buzz').addEventListener('click',buzz);
+  el('response').addEventListener('submit',submit);el('pause').addEventListener('click',togglePause);el('next').addEventListener('click',()=>{if(game&&!paused&&game.g.phase==='result')beginQuestion();});
+  el('end').addEventListener('click',()=>{if(game&&confirm('End this round and review completed questions?'))report(true);});
+  el('again').addEventListener('click',()=>{el('results').hidden=true;el('setup').hidden=false;availability();el('start').focus();});
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)pause();});
+  window.BeeCompetition={enter,leave:pause,refresh:()=>{if(visible()&&!game)availability();},key(e){
+    if(!visible()||!game||paused||e.defaultPrevented||e.repeat||e.isComposing||e.ctrlKey||e.altKey||e.metaKey||e.target.closest?.('input,textarea,select,[contenteditable]'))return;
+    if(e.key.toLowerCase()==='b'){e.preventDefault();buzz();}
+  }};
 })();
 </script></body>
 </html>
