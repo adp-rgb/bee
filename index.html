@@ -233,6 +233,10 @@ header button[data-act="settings"] .bee-icon {margin-right:.4rem;}
 .workspace-layout{max-width:1500px;margin:auto;display:grid;grid-template-columns:220px minmax(0,1fr);gap:24px;padding:20px 24px}.workspace-layout #bee-main{width:100%;max-width:none;min-width:0;padding:0}.workspace-sidebar{align-self:start;position:sticky;top:100px;border:1px solid #36555c;background:#11262d;border-radius:18px;padding:20px 12px;color:#dce8ed}.workspace-kicker{font-size:10px;letter-spacing:.13em;font-weight:800;color:#80edca;padding:0 10px 12px}.workspace-sidebar nav{display:grid;gap:5px}.workspace-sidebar a{display:block;padding:12px 10px;border-radius:9px;text-decoration:none;font-size:14px;font-weight:600;color:inherit}.workspace-sidebar a:hover,.workspace-sidebar a:focus-visible{background:#28504f}.workspace-sidebar a:first-child{background:#80edca;color:#092321}.workspace-note{border-top:1px solid #36555c;margin:18px 10px 0;padding-top:16px;font-size:12px;color:#b4c7cc}.workspace-heading{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:10px}.workspace-heading h2{font-size:20px;font-weight:750}.workspace-heading small{color:#b4c7cc}.workspace-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.workspace-stats>div,.workspace-subjects button{background:#142d34;border:1px solid #36555c;border-radius:14px;padding:16px;color:#eaf4f5}.workspace-stats span,.workspace-stats strong,.workspace-subjects span,.workspace-subjects strong,.workspace-subjects small{display:block}.workspace-stats span{font-size:12px;color:#b4c7cc}.workspace-stats strong{font-size:28px;color:#80edca;margin-top:5px}.workspace-subjects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.workspace-subjects button{text-align:left;border-top:3px solid #80edca;cursor:pointer}.workspace-subjects button+button{border-top-color:#fbbf24}.workspace-subjects button:hover{background:#204349}.workspace-subjects span{font-size:10px;letter-spacing:.12em;color:#80edca;font-weight:800}.workspace-subjects strong{font-size:19px;margin:6px 0}.workspace-subjects small{color:#b4c7cc}.workspace-layout [id]{scroll-margin-top:110px}@media(max-width:900px){.workspace-layout{display:block;padding:12px}.workspace-sidebar{position:static;margin-bottom:16px;padding:10px}.workspace-sidebar nav{display:flex;flex-wrap:wrap}.workspace-sidebar a{padding:8px;font-size:12px}.workspace-note,.workspace-kicker{display:none}}@media(max-width:480px){.workspace-stats{gap:6px}.workspace-stats>div{padding:9px}.workspace-stats strong{font-size:21px}.workspace-subjects button{padding:12px}.workspace-subjects strong{font-size:16px}}
 </style><style id="workspace-v211-css">
 html{scroll-padding-top:100px}.workspace-layout [id]{scroll-margin-top:12px}header nav[aria-label="Sections"]{display:none!important}.workspace-sidebar a:first-child{background:transparent;color:inherit}.workspace-sidebar a[aria-current="page"]{background:#80edca;color:#092321}.workspace-sidebar a{display:flex;align-items:center;gap:8px}.workspace-layout [data-workspace-hidden]{display:none!important}.workspace-page-title{font-size:clamp(1.5rem,3vw,2rem);font-weight:750;margin:0 0 16px}.workspace-layout #bee-main{padding-top:4px}.workspace-layout .bee-hero{padding:24px 30px}.workspace-layout #subjects>div{min-width:0}.workspace-layout #subjects .sb{max-height:150px}.workspace-layout #division-panel{margin-top:0}.workspace-layout #workspace-resources{margin-top:0}.workspace-layout #bee-library{margin-top:0}.workspace-layout #division-panel summary{font-size:1.2rem}.workspace-layout[data-page="revision"] #division-start{display:none}.workspace-layout:not([data-page="revision"]) #division-retry-missed,.workspace-layout:not([data-page="revision"]) #division-review-due{display:none}.workspace-layout[data-page="revision"] #division-practice:not([hidden]){display:block}.workspace-layout[data-page="study"] #subjects{align-items:start}@media(max-width:900px){html{scroll-padding-top:130px}.workspace-sidebar nav{gap:4px}.workspace-layout .bee-hero{padding:20px}.workspace-sidebar a{min-height:44px}}
+</style><style id="mastery-v230-css">
+.mastery-panel{color-scheme:dark;display:grid;gap:16px;margin-top:0!important;color:inherit}.mastery-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.mastery-fields label{display:grid;gap:5px;font-weight:600;font-size:.9rem}.mastery-fields select{width:100%;min-height:44px;background:#122f36;border:1px solid #466970;border-radius:8px;color:#e6f3f4;padding:8px}.mastery-stats{grid-template-columns:repeat(4,minmax(0,1fr))!important}.mastery-recommendation,.mastery-topic{border:1px solid #36555c;border-radius:12px;padding:16px;background:#122c33}.mastery-recommendation h3,.mastery-topic h3,.mastery-list-title{font-weight:700}.mastery-recommendation p{margin:8px 0 12px}.mastery-method summary{cursor:pointer;font-weight:600}.mastery-method p{margin-top:8px;color:#b9ced2;font-size:.9rem}.mastery-topics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.mastery-topic{display:grid;gap:8px;align-content:start;min-width:0}.mastery-topic-head{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:start}.mastery-status{font-size:.8rem;color:#b9ced2;border:1px solid #466970;border-radius:999px;padding:3px 9px}.mastery-status[data-state="Weak"],.mastery-status[data-state="Review suggested"]{color:#fbcda1;border-color:#bd926d}.mastery-status[data-state="Mastered"]{color:#80edca;border-color:#80edca}.mastery-topic progress{width:100%;height:10px;accent-color:#80edca}.mastery-topic .btn{justify-self:start;min-height:44px}.mastery-score{font-weight:650}.mastery-panel button:focus-visible,.mastery-panel select:focus-visible,.mastery-method summary:focus-visible{outline:3px solid #80edca;outline-offset:3px}.mastery-panel #mastery-storage:empty{margin-block:-8px;height:0}.mastery-panel button{min-height:44px}
+@supports not (accent-color: #80edca){.mastery-topic progress{appearance:none;border:0 solid;background:#294750;overflow:hidden;border-radius:6px}.mastery-topic progress::-webkit-progress-bar{background:transparent}.mastery-topic progress::-webkit-progress-value{background:#80edca}.mastery-topic progress::-moz-progress-bar{background:#80edca}}
+@media(max-width:700px){.mastery-fields,.mastery-topics{grid-template-columns:1fr}.mastery-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 </style></head>
 <body class="bg-slate-900 text-slate-100 min-h-screen font-sans antialiased">
 
@@ -244,7 +248,7 @@ html{scroll-padding-top:100px}.workspace-layout [id]{scroll-margin-top:12px}head
         <div class="p-2 bg-amber-500 rounded-lg text-xl leading-none" aria-hidden="true">🐝</div>
         <div>
           <h1 class="text-lg sm:text-xl font-bold tracking-wide text-white leading-tight">Bee Prep</h1>
-          <p class="text-xs text-slate-400">Science &amp; Geography Training <span class="bee-release">V2.2.1</span></p>
+          <p class="text-xs text-slate-400">Science &amp; Geography Training <span class="bee-release">V2.3.0</span></p>
         </div>
       </div>
       <button data-act="settings" aria-controls="settings" aria-expanded="false" aria-label="Settings" class="sm:hidden btn !py-1.5"><svg class="bee-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M3.95631 10.5829L3.03254 9.07084C2.74505 8.60024 2.7389 8.00978 3.01652 7.5333L3.63533 6.47124C3.90953 6.00064 4.41721 5.71571 4.96162 5.7269L6.69131 5.76245C6.92616 5.76728 7.15379 5.68727 7.34333 5.54846C7.79531 5.21745 8.28334 4.93276 8.80042 4.70139C9.01191 4.60675 9.19222 4.45165 9.30469 4.24903L10.1203 2.77965C10.3847 2.30328 10.8865 2.00781 11.4312 2.00781H12.6937C13.2384 2.00781 13.7403 2.30329 14.0047 2.77966L14.8202 4.24902C14.9327 4.45165 15.113 4.60675 15.3245 4.70139C15.8416 4.93274 16.3296 5.2174 16.7815 5.54838C16.9711 5.68718 17.1987 5.76718 17.4336 5.76235L19.1634 5.72676C19.7078 5.71557 20.2155 6.00049 20.4897 6.47111L21.1085 7.53314C21.3862 8.00963 21.38 8.60009 21.0925 9.07068L20.1687 10.5828C20.0481 10.7803 20.002 11.0134 20.0235 11.2439C20.0707 11.7486 20.0707 12.267 20.0235 12.7717C20.002 13.0022 20.0481 13.2353 20.1687 13.4329L21.0924 14.9448C21.3799 15.4154 21.3861 16.0058 21.1084 16.4823L20.4896 17.5444C20.2154 18.015 19.7077 18.2999 19.1633 18.2887L17.4338 18.2531C17.1989 18.2483 16.9713 18.3283 16.7817 18.4671C16.3297 18.7982 15.8416 19.0829 15.3245 19.3142C15.113 19.4089 14.9327 19.564 14.8202 19.7666L14.0047 21.236C13.7403 21.7123 13.2384 22.0078 12.6937 22.0078H11.4312C10.8866 22.0078 10.3847 21.7123 10.1203 21.236L9.30468 19.7665C9.19222 19.5639 9.01191 19.4088 8.80042 19.3142C8.28329 19.0828 7.79519 18.798 7.34316 18.467C7.15362 18.3282 6.92597 18.2482 6.69111 18.253L4.96175 18.2886C4.41733 18.2998 3.90963 18.0148 3.63543 17.5442L3.01663 16.4822C2.739 16.0057 2.74515 15.4152 3.03264 14.9446L3.95631 13.4327C4.07699 13.2351 4.12309 13.002 4.10154 12.7715C4.05437 12.267 4.05438 11.7486 4.10154 11.244C4.12308 11.0135 4.07699 10.7805 3.95631 10.5829Z" stroke="currentColor" stroke-width="1.5"/><circle cx="12.0625" cy="12.0078" r="3.5" stroke="currentColor" stroke-width="1.5"/></svg></button>
@@ -259,7 +263,7 @@ html{scroll-padding-top:100px}.workspace-layout [id]{scroll-margin-top:12px}head
   </div>
 </header>
 
-<div class="workspace-layout"><aside class="workspace-sidebar" aria-label="Student workspace"><p class="workspace-kicker">LEARNING WORKSPACE</p><nav aria-label="Workspace navigation"><a href="#bee-main" data-work="overview">Overview</a><a href="#division-panel" data-work="qualifying">Qualifying practice</a><a href="#division-panel" data-work="buzzer">Solo buzzer</a><a href="#bee-library" data-work="study">Study Hub</a><a href="#view-study" data-work="topics">Topic explorer</a><a href="#division-setup" data-work="revision">Revision &amp; progress</a><a href="#workspace-resources" data-work="resources">Official IAC resources</a></nav><p class="workspace-note">2026–27 IAC Asia<br>Science &amp; Geography</p></aside><main id="bee-main" tabindex="-1" class="bee-shell mx-auto px-3 sm:px-4 py-6 space-y-6">
+<div class="workspace-layout"><aside class="workspace-sidebar" aria-label="Student workspace"><p class="workspace-kicker">LEARNING WORKSPACE</p><nav aria-label="Workspace navigation"><a href="#bee-main" data-work="overview">Overview</a><a href="#division-panel" data-work="qualifying">Qualifying practice</a><a href="#division-panel" data-work="buzzer">Solo buzzer</a><a href="#bee-library" data-work="study">Study Hub</a><a href="#view-study" data-work="topics">Topic explorer</a><a href="#division-setup" data-work="revision">Revision &amp; progress</a><a href="#mastery-panel" data-work="mastery">Topic mastery</a><a href="#workspace-resources" data-work="resources">Official IAC resources</a></nav><p class="workspace-note">2026–27 IAC Asia<br>Science &amp; Geography</p></aside><main id="bee-main" tabindex="-1" class="bee-shell mx-auto px-3 sm:px-4 py-6 space-y-6">
   <h1 id="workspace-page-title" class="workspace-page-title" hidden tabindex="-1"></h1><section class="bee-hero" aria-labelledby="bee-hero-title">
     <p class="season">2026–27 IAC Asia · Science &amp; Geography</p>
     <h2 id="bee-hero-title">Your student workspace</h2>
@@ -280,6 +284,26 @@ html{scroll-padding-top:100px}.workspace-layout [id]{scroll-margin-top:12px}head
     <span id="err-msg"></span><button class="btn shrink-0" data-act="reload">Retry</button>
   </div>
 
+  <section id="mastery-panel" class="card mastery-panel" data-workspace-hidden aria-labelledby="mastery-heading">
+    <div class="workspace-heading"><h2 id="mastery-heading">Adaptive learning</h2><small>Saved on this device</small></div>
+    <div class="mastery-fields">
+      <label for="mastery-scope">Question bank<select id="mastery-scope"><option value="main">General bank (all levels)</option></select></label>
+      <label for="mastery-subject">Subject<select id="mastery-subject"><option>Science</option><option>Geography</option></select></label>
+      <label for="mastery-filter">Topics<select id="mastery-filter"><option value="all">All topics</option><option value="review">Needs review</option><option value="unseen">Not fully covered</option><option value="mastered">Mastered</option></select></label>
+    </div>
+    <div class="workspace-stats mastery-stats" role="group" aria-label="Learning analytics">
+      <div><span>Questions covered</span><strong id="mastery-coverage">—</strong></div>
+      <div><span>Topics needing review</span><strong id="mastery-weak">—</strong></div>
+      <div><span>Mastered topics</span><strong id="mastery-mastered">—</strong></div>
+      <div><span>New attempts</span><strong id="mastery-attempts">—</strong></div>
+    </div>
+    <p id="mastery-note" class="secondary"></p>
+    <p id="mastery-formats" class="secondary"></p>
+    <p id="mastery-storage" role="status" class="secondary"></p>
+    <div class="mastery-recommendation"><h3>Recommended next</h3><p id="mastery-recommendation" role="status"></p><button type="button" id="mastery-start" class="btn btn-pri" disabled>Start recommended practice</button></div>
+    <details class="mastery-method"><summary>How mastery is calculated</summary><p>Each question contributes equally using up to its last five completed results (correct, wrong or skipped). Skips count as needing review; flashcards are self-rated. A topic is weak below 60% with at least three questions covered. Mastered requires at least three distinct question IDs, at least half the topic covered, 80% or more and no latest misses. Smaller samples are marked limited evidence or review suggested. This is a practice estimate, not a predicted competition score.</p></details>
+    <h2 class="mastery-list-title">Topic breakdown</h2><div id="mastery-topics" class="mastery-topics"></div>
+  </section>
   <details id="division-panel" class="card" open>
     <summary>Division practice</summary>
     <p class="secondary">2026–27 IAC Asia · Science and Geography</p>
@@ -463,6 +487,7 @@ async function load() {
     if (!ALL.length) throw new Error('No valid questions found in quizzes.json');
     renderHome(); renderSettings(); showStudy(ALL[0].topic);
     switchTab(document.querySelector('.workspace-layout')?.dataset.page === 'topics' ? 'study' : 'quizzes');
+    window.BeeAdaptive?.refresh();
   } catch (e) {
     $('err-msg').textContent = 'Could not load questions: ' + e.message + '. Serve the site over http(s) (e.g. GitHub Pages) with quizzes.json next to index.html.';
     $('err').classList.remove('hidden');
@@ -505,11 +530,12 @@ function record(q, ok) {
   p.asked = (p.asked || 0) + 1; p.correct = (p.correct || 0) + (ok ? 1 : 0);
   ok ? m.delete(q.hk) : m.add(q.hk);
   p.missed = [...m]; store.set(p);
+  window.BeeAdaptive?.recordMain(q, ok, S.mode);
 }
 
-function start(qs, label, mode) {
+function start(qs, label, mode, ordered = false) {
   if (!qs.length) return;
-  const items = shuffle(qs).slice(0, mode === 'tossup' ? LIMIT : COUNT()).map(q => {
+  const items = (ordered ? qs : shuffle(qs)).slice(0, mode === 'tossup' ? LIMIT : COUNT()).map(q => {
     const order = shuffle(q.options.map((_, i) => i));   // shuffle answer positions too
     return { ...q, picked: null, rated: null, shown: 0, pts: 0, flip: false,
       opts: order.map(i => q.options[i]), ans: order.indexOf(q.answer), clues: Array.isArray(q.clues) && q.clues.length ? q.clues : q.question.split(/(?<=[.!?])\s+/) };
@@ -629,13 +655,13 @@ const ACT = {
   review: () => { const m = new Set(store.get().missed || []); start(uniq(ALL.filter(q => m.has(q.hk))), 'Review • missed', 'quiz'); },
   study: d => showStudy(d.topic),
   settings: () => { const hidden = $('settings').classList.toggle('hidden'); document.querySelectorAll('[data-act="settings"]').forEach(b => b.setAttribute('aria-expanded', String(!hidden))); },
-  reset: () => { if (confirm('Reset all saved progress on this device?')) { store.set({}); renderProgress(); } }
+  reset: () => { if (confirm('Reset saved general-bank progress and mastery on this device? Division practice records are retained.')) { store.set({}); window.BeeAdaptive?.resetMain(); renderProgress(); } }
 };
 document.addEventListener('click', e => { const b = e.target.closest('[data-act]'); if (b && !b.disabled) ACT[b.dataset.act]?.(b.dataset); });
 $('study-q').addEventListener('input', renderStudy);
 document.addEventListener('keydown', e => {
   if (e.defaultPrevented || e.isComposing || e.repeat || $('division-panel').contains(e.target) || e.target.closest('select, textarea, input, [contenteditable]')) return;
-  if (!S || $('quiz').classList.contains('hidden') || e.target.matches('input') || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (document.querySelector('.workspace-layout')?.dataset.page === 'mastery' || !S || $('quiz').classList.contains('hidden') || e.target.matches('input') || e.metaKey || e.ctrlKey || e.altKey) return;
   const k = e.key.toLowerCase();
   if (/^[1-4]$/.test(k)) pick(+k - 1);
   else if (k === 'r') S.mode === 'flashcards' ? ACT.flip() : ACT.reveal();
@@ -2293,6 +2319,7 @@ document.addEventListener('DOMContentLoaded', load);
     const streak = correct ? Math.min((progress[active.id]?.streak || 0) + 1, reviewIntervals.length) : 0;
     const dueAt = correct ? Date.now() + reviewIntervals[streak - 1] * dayMs : Date.now();
     progress[active.id] = { correct, skipped, buzzClue, buzzSeconds, streak, dueAt };
+    window.BeeAdaptive?.recordDivision(active, correct, skipped);
     sessionAnswered++;
     get('session-bar').value = sessionAnswered;
     if (correct) sessionCorrect++;
@@ -2486,6 +2513,25 @@ document.addEventListener('DOMContentLoaded', load);
     }
   }
   load();
+  // Read-only catalog and legacy snapshots; recommended sessions reuse the existing engine.
+  window.BeeAdaptiveDivision = {
+    catalog: () => bank?.questions || [],
+    divisions: () => Object.keys(bank?.divisions || {}),
+    legacy: () => progress,
+    start(division, subject, topic, format, ids) {
+      if (!bank || !Object.hasOwn(bank.divisions, division) || !modes.includes(format)) return;
+      get('division').value = division;
+      get('division').dispatchEvent(new Event('change', {bubbles:true}));
+      get('subject').value = subject;
+      get('subject').dispatchEvent(new Event('change', {bubbles:true}));
+      get('filter').value = topic;
+      get('mode').value = format;
+      updateProgress();
+      const available = new Map(modeItems().map(q => [q.id,q]));
+      const items = [...new Set(ids)].map(id => available.get(id)).filter(Boolean);
+      if (items.length) startSession(items);
+    }
+  };
 })();
 </script>
 <!-- Hugeicons Core Free Icons v4.4.0 · Stroke Rounded
@@ -2516,10 +2562,10 @@ SOFTWARE.
 const layout=document.querySelector('.workspace-layout'), main=by('bee-main'), title=by('workspace-page-title');
 const overview=[...main.querySelectorAll(':scope > .bee-hero,:scope > .workspace-overview,:scope > .workspace-subjects,:scope > .bee-mode-section')];
 const panel=by('division-panel'), resources=by('workspace-resources'), library=by('bee-library'), quizzes=by('view-quizzes'), topics=by('view-study');
-const names={overview:'Overview',qualifying:'Qualifying practice',buzzer:'Solo buzzer',revision:'Revision & progress',study:'Study Hub',topics:'Topic explorer',resources:'Official IAC resources'};
+const names={overview:'Overview',qualifying:'Qualifying practice',buzzer:'Solo buzzer',revision:'Revision & progress',mastery:'Topic mastery',study:'Study Hub',topics:'Topic explorer',resources:'Official IAC resources'};
 let page='overview';
 function show(el,on){el.toggleAttribute('data-workspace-hidden',!on);}
-function navigate(next,{focus=true,mode=true}={}){if(!names[next])return;page=next;layout.dataset.page=next;const practice=['qualifying','buzzer','revision'].includes(next);overview.forEach(el=>show(el,next==='overview'));show(panel,practice);show(resources,next==='resources');show(library,next==='study');show(quizzes,next==='study');show(topics,next==='topics');if(practice){panel.open=true;if(mode&&next!=='revision'){const sel=by('division-mode');sel.value=next==='buzzer'?'buzzer':'qualifying_exam';sel.dispatchEvent(new Event('change',{bubbles:true}));}}if(next==='resources')resources.open=true;if(next==='study'||next==='topics')switchTab(next==='topics'?'study':'quizzes');title.hidden=next==='overview';title.textContent=names[next];document.querySelectorAll('.workspace-sidebar [data-work]').forEach(a=>{if(a.dataset.work===next)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});if(focus){window.scrollTo(0,0);(next==='overview'?main:title).focus({preventScroll:true});}}
+function navigate(next,{focus=true,mode=true}={}){if(!names[next])return;page=next;layout.dataset.page=next;const practice=['qualifying','buzzer','revision'].includes(next);overview.forEach(el=>show(el,next==='overview'));show(panel,practice);show(resources,next==='resources');show(library,next==='study');show(quizzes,next==='study');show(topics,next==='topics');show(by('mastery-panel'),next==='mastery');if(practice){panel.open=true;if(mode&&next!=='revision'){const sel=by('division-mode');sel.value=next==='buzzer'?'buzzer':'qualifying_exam';sel.dispatchEvent(new Event('change',{bubbles:true}));}}if(next==='resources')resources.open=true;if(next==='study'||next==='topics')switchTab(next==='topics'?'study':'quizzes');title.hidden=next==='overview';title.textContent=names[next];document.querySelectorAll('.workspace-sidebar [data-work]').forEach(a=>{if(a.dataset.work===next)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});if(focus){window.scrollTo(0,0);(next==='overview'?main:title).focus({preventScroll:true});}}
 function currentMode(){return by('division-mode').value==='buzzer'?'buzzer':'qualifying';}
 document.querySelectorAll('.workspace-sidebar [data-work]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();navigate(a.dataset.work);}));
 for(const [selector,target] of [['.bee-primary',null],['#bee-qualifying','qualifying'],['#bee-buzzer','buzzer'],['.bee-secondary-link a','study']])document.querySelector(selector).addEventListener('click',e=>{e.preventDefault();navigate(target||currentMode());});
@@ -2533,5 +2579,202 @@ new MutationObserver(()=>{if(page==='topics'&&topics.classList.contains('hidden'
 by('division-next-format').addEventListener('click',()=>{if(page!=='revision')navigate(currentMode(),{focus:false,mode:false});});
 // Do not allow hidden division sessions to consume global buzzer shortcuts.
 document.addEventListener('keydown',e=>{if(panel.hasAttribute('data-workspace-hidden')&&e.key.toLowerCase()==='b')e.stopImmediatePropagation();},true);
-navigate('overview',{focus:false});})();</script></body>
+navigate('overview',{focus:false});})();</script>
+<script id="mastery-core">
+// Bee Prep V2.3.0: local, bounded per-question evidence. No network dependencies.
+(() => {
+  'use strict';
+  const KEY = 'bee-adaptive-v1', HISTORY = 5;
+  const modes = new Set(['quiz','flashcards','tossup','qualifying_exam','buzzer']);
+  const outcomes = new Set(['correct','wrong','skipped']);
+  const empty = () => ({version:1, records:Object.create(null)});
+  const key = (bank,id) => (bank === 'main' && Number.isSafeInteger(id) && id > 0) ||
+    (bank === 'division' && typeof id === 'string' && /^[\w-]{1,160}$/.test(id)) ? bank + ':' + id : null;
+  function decode(raw) {
+    if (raw === null) return empty();
+    const value = JSON.parse(raw);
+    if (!value || value.version !== 1 || !value.records || typeof value.records !== 'object' || Array.isArray(value.records)) throw Error('Unsupported mastery data');
+    const data = empty();
+    for (const [k,r] of Object.entries(value.records)) {
+      if (!/^(main:[1-9]\d*|division:[\w-]{1,160})$/.test(k) || !r || !Number.isSafeInteger(r.total) || r.total < 1 ||
+        !Array.isArray(r.recent) || !r.recent.length || r.recent.length > HISTORY || r.total < r.recent.length ||
+        r.recent.some(a=>!a || !outcomes.has(a.outcome) || !modes.has(a.mode) || !Number.isFinite(a.at) || a.at < 0)) throw Error('Invalid mastery record');
+      data.records[k] = {total:r.total,recent:r.recent.map(({outcome,mode,at})=>({outcome,mode,at}))};
+    }
+    return data;
+  }
+  function create(getStorage, now=Date.now) {
+    let data=empty(), warning='', blocked=false, dirty=false;
+    function refresh() {
+      if (dirty) return data;
+      try { data=decode(getStorage().getItem(KEY)); warning=''; blocked=false; }
+      catch { warning='Mastery storage is unavailable or unreadable. New learning evidence is kept only for this session.'; blocked=true; }
+      return data;
+    }
+    function save() {
+      dirty=true;
+      if (blocked) return;
+      try { getStorage().setItem(KEY,JSON.stringify(data)); dirty=false; warning=''; }
+      catch { warning='Mastery could not be saved. New learning evidence is kept only for this session.'; }
+    }
+    function record(bank,id,outcome,mode) {
+      const k=key(bank,id);
+      if (!k || !outcomes.has(outcome) || !modes.has(mode)) return false;
+      refresh();
+      const r=data.records[k] || {total:0,recent:[]};
+      r.total=Math.min(Number.MAX_SAFE_INTEGER,r.total+1);
+      r.recent=[...r.recent,{outcome,mode,at:now()}].slice(-HISTORY);
+      data.records[k]=r; save(); return true;
+    }
+    function resetMain() {
+      refresh();
+      for (const k of Object.keys(data.records)) if (k.startsWith('main:')) delete data.records[k];
+      save();
+    }
+    return {refresh,record,resetMain,warning:()=>warning};
+  }
+  function evidence(q,records,legacy={}) {
+    const r=records[key(q.bank,q.id)];
+    const prior=q.bank==='division' && Object.hasOwn(legacy,q.id) ? legacy[q.id] : null;
+    if (r) {
+      const a=r.recent;
+      return {score:a.filter(x=>x.outcome==='correct').length/a.length, total:r.total,
+        last:a.at(-1).outcome, at:a.at(-1).at, legacy:false,
+        due:prior && Number.isFinite(prior.dueAt) ? prior.dueAt : null};
+    }
+    if (prior && typeof prior.correct==='boolean') return {score:prior.correct?1:0,total:0,
+      last:prior.correct?'correct':prior.skipped?'skipped':'wrong',at:0,legacy:true,
+      due:Number.isFinite(prior.dueAt)?prior.dueAt:null};
+    return null;
+  }
+  function summarize(catalog,records,legacy={},now=Date.now()) {
+    const groups=new Map();
+    for (const q of catalog) {
+      if (!groups.has(q.topic)) groups.set(q.topic,[]);
+      groups.get(q.topic).push({...q,e:evidence(q,records,legacy)});
+    }
+    return [...groups].map(([topic,items])=>{
+      const seen=items.filter(q=>q.e), n=seen.length;
+      const score=n ? Math.round(100*seen.reduce((sum,q)=>sum+q.e.score,0)/n) : null;
+      const missed=seen.filter(q=>q.e.last!=='correct').length;
+      const due=seen.filter(q=>q.e.due!==null && q.e.due<=now).length;
+      // Small banks never imply high-confidence mastery.
+      let status='Not started';
+      if(n) status=n<3 ? (missed?'Review suggested':'Limited evidence') :
+        score<60?'Weak':score>=80 && !missed && n/items.length>=0.5?'Mastered':'Developing';
+      return {topic,items,seen:n,available:items.length,score,missed,due,status,
+        attempts:seen.reduce((sum,q)=>sum+q.e.total,0),legacy:seen.filter(q=>q.e.legacy).length};
+    }).sort((a,b)=>a.topic.localeCompare(b.topic));
+  }
+  function rank(items,missedHashes=new Set(),now=Date.now()) {
+    const priority=q=>q.e?.last==='wrong'||q.e?.last==='skipped'?0:
+      q.e?.due!==null&&q.e?.due!==undefined&&q.e.due<=now?1:
+      !q.e&&missedHashes.has(q.hk)?1:!q.e?2:3;
+    return [...items].sort((a,b)=>priority(a)-priority(b)||
+      (a.e?.score??0)-(b.e?.score??0)||(a.e?.at??0)-(b.e?.at??0)||String(a.id).localeCompare(String(b.id)));
+  }
+  function recommend(rows,missedHashes=new Set(),now=Date.now()) {
+    const candidates=rows.filter(r=>r.items.length);
+    if (!candidates.length) return null;
+    const tier=r=>r.status==='Weak'?0:r.missed?1:r.due?2:
+      r.items.some(q=>!q.e&&missedHashes.has(q.hk))?2:r.seen<r.available?3:4;
+    candidates.sort((a,b)=>tier(a)-tier(b)||(a.score??-1)-(b.score??-1)||b.missed-a.missed||a.topic.localeCompare(b.topic));
+    const row=candidates[0], first=rank(row.items,missedHashes,now)[0];
+    const reason=tier(row)===0?'Build understanding of a weak topic':tier(row)===1?'Revisit an incorrect or skipped answer':
+      tier(row)===2?'Review due or previously missed material':tier(row)===3?'Explore questions not yet covered':'Refresh previously studied material';
+    return {row,first,reason};
+  }
+  globalThis.BeeMasteryCore={KEY,create,key,decode,evidence,summarize,rank,recommend};
+})();
+</script>
+<script id="mastery-ui">
+(() => {
+  'use strict';
+  const core=window.BeeMasteryCore, engine=core.create(()=>localStorage);
+  const el=id=>document.getElementById(id);
+  const panel=el('mastery-panel'), scope=el('mastery-scope'), subject=el('mastery-subject'), filter=el('mastery-filter');
+  const division=window.BeeAdaptiveDivision;
+  let rows=[], currentRecommendation=null, initialized=false;
+  const node=(tag,txt,cls) => {const e=document.createElement(tag);if(txt!==undefined)e.textContent=txt;if(cls)e.className=cls;return e;};
+  const visible=()=>!panel.hasAttribute('data-workspace-hidden');
+  const catalog=()=>scope.value==='main'?ALL.filter(q=>q.cat===subject.value).map(q=>({bank:'main',id:q.id,topic:q.topic,hk:q.hk,raw:q})).filter(q=>core.key(q.bank,q.id)):
+    division.catalog().filter(q=>q.subject===subject.value&&q.division===scope.value).map(q=>({bank:'division',id:q.id,topic:q.topic,format:q.format,raw:q}));
+  const missed=()=>scope.value==='main'?new Set(store.get().missed||[]):new Set();
+  function startRow(row) {
+    const ranked=core.rank(row.items,missed());
+    if(!ranked.length)return;
+    if(scope.value==='main'){
+      const pool=uniq(ranked.map(q=>q.raw));
+      document.querySelector('[data-work="study"]').click();
+      start(pool,`${subject.value} • Adaptive • ${row.topic}`,'quiz',true);
+    }else{
+      const first=ranked[0], format=first.format;
+      const ids=ranked.filter(q=>q.format===format).map(q=>q.id);
+      document.querySelector('[data-work="'+(format==='buzzer'?'buzzer':'qualifying')+'"]').click();
+      division.start(scope.value,subject.value,row.topic,format,ids);
+    }
+  }
+  function render() {
+    if(!visible())return;
+    if(!initialized){
+      for(const name of division.divisions())scope.add(new Option(name,name));
+      const selected=el('division-division').value;
+      if([...scope.options].some(o=>o.value===selected))scope.value=selected;
+      subject.value=el('division-subject').value||'Science';
+      initialized=true;
+    }
+    const data=engine.refresh(), items=catalog();
+    rows=core.summarize(items,data.records,division.legacy());
+    const sum=k=>rows.reduce((a,r)=>a+r[k],0);
+    el('mastery-coverage').textContent=`${sum('seen')} / ${items.length}`;
+    el('mastery-weak').textContent=String(rows.filter(r=>r.status==='Weak'||r.missed||r.due).length);
+    el('mastery-mastered').textContent=String(rows.filter(r=>r.status==='Mastered').length);
+    el('mastery-attempts').textContent=String(sum('attempts'));
+    el('mastery-note').textContent=scope.value==='main'?'General bank: not division-rated. Earlier aggregate progress stays in Study Hub; previously missed questions can guide recommendations, but mastery starts with new evidence.':
+      `${scope.value}: both qualifying and buzzer results. ${sum('legacy')} question(s) use an earlier latest-result snapshot until new practice replaces it. This pilot bank is small; limited evidence is shown explicitly.`;
+    el('mastery-formats').textContent=scope.value==='main'?'General practice includes multiple choice, Bee rounds and self-rated flashcards.':
+      ['qualifying_exam','buzzer'].map(format=>{const questions=items.filter(q=>q.format===format);const covered=questions.filter(q=>core.evidence(q,data.records,division.legacy())).length;return (format==='buzzer'?'Solo buzzer':'Qualifying')+': '+covered+'/'+questions.length+' covered';}).join(' · ');
+    el('mastery-storage').textContent=engine.warning();
+    currentRecommendation=core.recommend(rows,missed());
+    const rec=el('mastery-recommendation'), button=el('mastery-start');
+    if(currentRecommendation){
+      const {row,first,reason}=currentRecommendation;
+      const format=first.format==='buzzer'?'Solo buzzer':first.format==='qualifying_exam'?'Qualifying practice':'Multiple choice';
+      rec.textContent=`${reason}: ${row.topic} · ${format}`;
+      button.disabled=false;
+    }else{
+      rec.textContent=scope.value==='main'&&!ALL.length?'Loading general question bank. If loading fails, use Retry.':'No questions in this selection.';
+      button.disabled=true;
+    }
+    const list=el('mastery-topics');list.replaceChildren();
+    const selectedRows=rows.filter(r=>filter.value==='all'||(filter.value==='review'&&(r.status==='Weak'||r.missed||r.due))||
+      (filter.value==='unseen'&&r.seen<r.available)||(filter.value==='mastered'&&r.status==='Mastered'));
+    for(const row of selectedRows){
+      const card=node('article',undefined,'mastery-topic');
+      const heading=node('h3',row.topic), status=node('span',row.status,'mastery-status');
+      status.dataset.state=row.status;
+      const head=node('div',undefined,'mastery-topic-head');head.append(heading,status);
+      const detail=node('p',`${row.seen}/${row.available} questions covered · ${row.attempts} new attempts${row.legacy?' · '+row.legacy+' earlier result(s)':''}`,'secondary');
+      const result=node('p',row.score===null?'No mastery score yet':`Mastery evidence: ${row.score}%`,'mastery-score');
+      card.append(head,detail,result);
+      const bar=node('progress');bar.max=row.available;bar.value=row.seen;bar.setAttribute('aria-label',row.topic+' questions covered');card.append(bar);
+      const action=node('button','Practice topic','btn');action.type='button';action.setAttribute('aria-label','Practice topic: '+row.topic);action.addEventListener('click',()=>startRow(row));card.append(action);list.append(card);
+    }
+    if(!selectedRows.length)list.append(node('p','No topics match this selection.','secondary'));
+  }
+  for(const select of [scope,subject,filter])select.addEventListener('change',render);
+  el('mastery-start').addEventListener('click',()=>{if(currentRecommendation)startRow(currentRecommendation.row);});
+  el('division-division').addEventListener('change',()=>{if(initialized&&!visible()&&scope.value!=='main')scope.value=el('division-division').value;});
+  el('division-subject').addEventListener('change',()=>{if(initialized&&!visible())subject.value=el('division-subject').value;});
+  new MutationObserver(render).observe(panel,{attributes:true,attributeFilter:['data-workspace-hidden']});
+  window.addEventListener('storage',e=>{if(e.key===core.KEY||e.key==='bee-progress'||e.key==='bee-division-practice-v1'||e.key===null)render();});
+  // Failure here must not break the established scoring or revision engines.
+  window.BeeAdaptive={
+    recordMain(q,ok,mode){try{engine.record('main',q.id,ok?'correct':'wrong',mode);render();}catch{}},
+    recordDivision(q,correct,skipped){try{engine.record('division',q.id,skipped?'skipped':correct?'correct':'wrong',q.format);render();}catch{}},
+    resetMain(){try{engine.resetMain();render();}catch{}},
+    refresh(){try{render();}catch{}}
+  };
+})();
+</script></body>
 </html>
