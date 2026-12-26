@@ -8,7 +8,8 @@
       "Practice Frequently Asked",
       "Flashcards",
       "Good to Know Topics"
-    ]
+    ],
+    "content_expansion": "V2.8.0: 60 source-traceable original topic rows appended; legacy rows preserved."
   },
   "Science": [
     {
@@ -1880,6 +1881,756 @@
       ],
       "source": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf",
       "source_locator": "Fact 65"
+    },
+    {
+      "name": "Mathematics",
+      "mode": "standard",
+      "definition": "Area is π times the square of the radius, giving 9π.",
+      "key_facts": [
+        "A circular tabletop has radius 3 cm. What is its area in square centimetres?"
+      ],
+      "related_topics": [
+        "Mathematics"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Page 10, Fact 178",
+      "source_refs": [
+        {
+          "title": "200 Science Facts to Know!",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf#page=10",
+          "page": 10,
+          "fact": "Fact 178",
+          "source_id": "SF"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Computer Science",
+      "mode": "standard",
+      "definition": "A bit represents a binary digit, either zero or one.",
+      "key_facts": [
+        "A digital sensor stores one of two states, 0 or 1. What is this single unit of information called?"
+      ],
+      "related_topics": [
+        "Computer Science"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Science-Question-Set-2-Asia.pdf"
+      ],
+      "source_locator": "Page 2, Computer Science 2",
+      "source_refs": [
+        {
+          "title": "2026–27 Science Bee Asia Study Guide, Set 2",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Science-Question-Set-2-Asia.pdf#page=2",
+          "page": 2,
+          "fact": "Computer Science 2",
+          "source_id": "S2"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Physics",
+      "mode": "standard",
+      "definition": "Momentum is mass multiplied by velocity; at fixed mass, doubling speed doubles the magnitude.",
+      "key_facts": [
+        "Two carts have equal masses. One moves at twice the speed of the other. How does its momentum magnitude compare?"
+      ],
+      "related_topics": [
+        "Physics"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Page 10, Fact 168",
+      "source_refs": [
+        {
+          "title": "200 Science Facts to Know!",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf#page=10",
+          "page": 10,
+          "fact": "Fact 168",
+          "source_id": "SF"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Earth Science",
+      "mode": "standard",
+      "definition": "Deposited river sediment can build a delta at a river mouth.",
+      "key_facts": [
+        "Sediment accumulates where a river slows as it enters a lake, gradually producing a new landform. What is it?"
+      ],
+      "related_topics": [
+        "Earth Science"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Science-Question-Set-2-Asia.pdf"
+      ],
+      "source_locator": "Page 2, Earth Science 9",
+      "source_refs": [
+        {
+          "title": "2026–27 Science Bee Asia Study Guide, Set 2",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Science-Question-Set-2-Asia.pdf#page=2",
+          "page": 2,
+          "fact": "Earth Science 9",
+          "source_id": "S2"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Astronomy",
+      "mode": "standard",
+      "definition": "The main belt lies in the region between Mars and Jupiter.",
+      "key_facts": [
+        "A probe travelling outward past Mars encounters the main asteroid belt before reaching which planet?"
+      ],
+      "related_topics": [
+        "Astronomy"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Science-Question-Set-2-Asia.pdf"
+      ],
+      "source_locator": "Page 1, Astronomy 3",
+      "source_refs": [
+        {
+          "title": "2026–27 Science Bee Asia Study Guide, Set 2",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Science-Question-Set-2-Asia.pdf#page=1",
+          "page": 1,
+          "fact": "Astronomy 3",
+          "source_id": "S2"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Chemistry",
+      "mode": "standard",
+      "definition": "Filtration uses a porous barrier to separate suspended solids from a fluid.",
+      "key_facts": [
+        "A student pours muddy water through paper that retains the suspended particles. Which separation method is this?"
+      ],
+      "related_topics": [
+        "Chemistry"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Science-Question-Set-2-Asia.pdf"
+      ],
+      "source_locator": "Page 2, Chemistry 4",
+      "source_refs": [
+        {
+          "title": "2026–27 Science Bee Asia Study Guide, Set 2",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Science-Question-Set-2-Asia.pdf#page=2",
+          "page": 2,
+          "fact": "Chemistry 4",
+          "source_id": "S2"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Biology",
+      "mode": "high-frequency",
+      "definition": "The small intestine connects the stomach to the large intestine.",
+      "key_facts": [
+        "Food leaving the stomach first enters which long digestive organ before reaching the large intestine?"
+      ],
+      "related_topics": [
+        "Biology"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf"
+      ],
+      "source_locator": "Page 1, Biology & Anatomy 5",
+      "source_refs": [
+        {
+          "title": "2026–27 Science Bee Asia Study Guide, Set 1",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf#page=1",
+          "page": 1,
+          "fact": "Biology & Anatomy 5",
+          "source_id": "S1"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Physics",
+      "mode": "high-frequency",
+      "definition": "Friction opposes relative motion between contacting surfaces.",
+      "key_facts": [
+        "A book slides to a stop on a desk even though the desk is level. Which force most directly opposes the sliding?"
+      ],
+      "related_topics": [
+        "Physics"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf"
+      ],
+      "source_locator": "Page 2, Physics 2",
+      "source_refs": [
+        {
+          "title": "2026–27 Science Bee Asia Study Guide, Set 1",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf#page=2",
+          "page": 2,
+          "fact": "Physics 2",
+          "source_id": "S1"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Astronomy",
+      "mode": "high-frequency",
+      "definition": "A nebula contains gas, dust, or both in interstellar space.",
+      "key_facts": [
+        "Which object is a cloud of interstellar material rather than a single planet or star?"
+      ],
+      "related_topics": [
+        "Astronomy"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Science-Question-Set-2-Asia.pdf"
+      ],
+      "source_locator": "Page 1, Astronomy 4",
+      "source_refs": [
+        {
+          "title": "2026–27 Science Bee Asia Study Guide, Set 2",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Science-Question-Set-2-Asia.pdf#page=1",
+          "page": 1,
+          "fact": "Astronomy 4",
+          "source_id": "S2"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Chemistry",
+      "mode": "high-frequency",
+      "definition": "Loss of electrons is oxidation.",
+      "key_facts": [
+        "During a redox reaction, an atom loses an electron. What happened to that atom?"
+      ],
+      "related_topics": [
+        "Chemistry"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Science-Question-Set-2-Asia.pdf"
+      ],
+      "source_locator": "Page 2, Chemistry 2",
+      "source_refs": [
+        {
+          "title": "2026–27 Science Bee Asia Study Guide, Set 2",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Science-Question-Set-2-Asia.pdf#page=2",
+          "page": 2,
+          "fact": "Chemistry 2",
+          "source_id": "S2"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Mathematics",
+      "mode": "high-frequency",
+      "definition": "Two of the six equally likely outcomes meet the condition.",
+      "key_facts": [
+        "A fair six-sided die is rolled once. What is the chance of rolling a 2 or a 5?"
+      ],
+      "related_topics": [
+        "Mathematics"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Science-Question-Set-2-Asia.pdf"
+      ],
+      "source_locator": "Page 2, Mathematics 2",
+      "source_refs": [
+        {
+          "title": "2026–27 Science Bee Asia Study Guide, Set 2",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Science-Question-Set-2-Asia.pdf#page=2",
+          "page": 2,
+          "fact": "Mathematics 2",
+          "source_id": "S2"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Computer Science",
+      "mode": "high-frequency",
+      "definition": "A raster image is represented as an array of pixels.",
+      "key_facts": [
+        "A raster image is magnified until its individual colored squares are visible. What are those image units?"
+      ],
+      "related_topics": [
+        "Computer Science"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf"
+      ],
+      "source_locator": "Page 2, Computer Science 1",
+      "source_refs": [
+        {
+          "title": "2026–27 Science Bee Asia Study Guide, Set 1",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf#page=2",
+          "page": 2,
+          "fact": "Computer Science 1",
+          "source_id": "S1"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Mathematics",
+      "mode": "flashcards",
+      "definition": "Four factorial is the product of the positive integers up to four.",
+      "key_facts": [
+        "What mathematical notation expresses the product 4 × 3 × 2 × 1?"
+      ],
+      "related_topics": [
+        "Mathematics"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Page 10, Fact 183",
+      "source_refs": [
+        {
+          "title": "200 Science Facts to Know!",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf#page=10",
+          "page": 10,
+          "fact": "Fact 183",
+          "source_id": "SF"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Computer Science",
+      "mode": "flashcards",
+      "definition": "Bluetooth supports short-range wireless communication between compatible devices.",
+      "key_facts": [
+        "A phone sends audio wirelessly to nearby earbuds without a cable. Which short-range technology is commonly used?"
+      ],
+      "related_topics": [
+        "Computer Science"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Science-Question-Set-2-Asia.pdf"
+      ],
+      "source_locator": "Page 2, Computer Science 1",
+      "source_refs": [
+        {
+          "title": "2026–27 Science Bee Asia Study Guide, Set 2",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Science-Question-Set-2-Asia.pdf#page=2",
+          "page": 2,
+          "fact": "Computer Science 1",
+          "source_id": "S2"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Physics",
+      "mode": "flashcards",
+      "definition": "The kilogram is the SI base unit for mass.",
+      "key_facts": [
+        "Which SI base unit is used to express mass, not force?"
+      ],
+      "related_topics": [
+        "Physics"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Page 9, Fact 165",
+      "source_refs": [
+        {
+          "title": "200 Science Facts to Know!",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf#page=9",
+          "page": 9,
+          "fact": "Fact 165",
+          "source_id": "SF"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Earth Science",
+      "mode": "flashcards",
+      "definition": "Jet streams are fast-moving currents of air high in the atmosphere.",
+      "key_facts": [
+        "An aircraft uses a narrow band of fast upper-atmosphere winds to shorten its flight time. What is that band?"
+      ],
+      "related_topics": [
+        "Earth Science"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf"
+      ],
+      "source_locator": "Page 2, Earth Science 2",
+      "source_refs": [
+        {
+          "title": "2026–27 Science Bee Asia Study Guide, Set 1",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf#page=2",
+          "page": 2,
+          "fact": "Earth Science 2",
+          "source_id": "S1"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Biology",
+      "mode": "flashcards",
+      "definition": "Chlorophyll absorbs light used in photosynthesis.",
+      "key_facts": [
+        "Which green plant pigment participates in capturing energy from light?"
+      ],
+      "related_topics": [
+        "Biology"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Science-Question-Set-2-Asia.pdf"
+      ],
+      "source_locator": "Page 1, Biology & Anatomy 4",
+      "source_refs": [
+        {
+          "title": "2026–27 Science Bee Asia Study Guide, Set 2",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Science-Question-Set-2-Asia.pdf#page=1",
+          "page": 1,
+          "fact": "Biology & Anatomy 4",
+          "source_id": "S2"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Chemistry",
+      "mode": "flashcards",
+      "definition": "Sublimation bypasses the liquid phase.",
+      "key_facts": [
+        "Dry ice changes directly from solid to gas. Which process is illustrated?"
+      ],
+      "related_topics": [
+        "Chemistry"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Page 6, Fact 94",
+      "source_refs": [
+        {
+          "title": "200 Science Facts to Know!",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf#page=6",
+          "page": 6,
+          "fact": "Fact 94",
+          "source_id": "SF"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Mathematics",
+      "mode": "good-to-know",
+      "definition": "A Möbius strip has one continuous side and one boundary edge.",
+      "key_facts": [
+        "After joining the ends of a paper strip with one half-twist, what surface results?"
+      ],
+      "related_topics": [
+        "Mathematics"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Science-Question-Set-2-Asia.pdf"
+      ],
+      "source_locator": "Page 2, Mathematics 3",
+      "source_refs": [
+        {
+          "title": "2026–27 Science Bee Asia Study Guide, Set 2",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Science-Question-Set-2-Asia.pdf#page=2",
+          "page": 2,
+          "fact": "Mathematics 3",
+          "source_id": "S2"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Biology",
+      "mode": "good-to-know",
+      "definition": "The thyroid produces hormones that help regulate metabolic activity.",
+      "key_facts": [
+        "Which gland in the neck is especially associated with regulation of metabolism?"
+      ],
+      "related_topics": [
+        "Biology"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Science-Question-Set-2-Asia.pdf"
+      ],
+      "source_locator": "Page 1, Biology & Anatomy 2",
+      "source_refs": [
+        {
+          "title": "2026–27 Science Bee Asia Study Guide, Set 2",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Science-Question-Set-2-Asia.pdf#page=1",
+          "page": 1,
+          "fact": "Biology & Anatomy 2",
+          "source_id": "S2"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Astronomy",
+      "mode": "good-to-know",
+      "definition": "Chang'e is the name of China's lunar mission series.",
+      "key_facts": [
+        "A mission carrying the name Chang'e belongs to which country's lunar exploration program?"
+      ],
+      "related_topics": [
+        "Astronomy"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf"
+      ],
+      "source_locator": "Page 1, Astronomy 5",
+      "source_refs": [
+        {
+          "title": "2026–27 Science Bee Asia Study Guide, Set 1",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf#page=1",
+          "page": 1,
+          "fact": "Astronomy 5",
+          "source_id": "S1"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Physics",
+      "mode": "good-to-know",
+      "definition": "A lever pivots about a fulcrum, allowing a force to be applied at a distance.",
+      "key_facts": [
+        "A long bar rests across a fulcrum and is used to raise a heavy object. Which simple machine is the bar acting as?"
+      ],
+      "related_topics": [
+        "Physics"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Page 9, Fact 160",
+      "source_refs": [
+        {
+          "title": "200 Science Facts to Know!",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf#page=9",
+          "page": 9,
+          "fact": "Fact 160",
+          "source_id": "SF"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Chemistry",
+      "mode": "good-to-know",
+      "definition": "An alloy combines elements, at least one of which is a metal.",
+      "key_facts": [
+        "A manufacturer mixes copper and zinc to make brass. To which class of materials does brass belong?"
+      ],
+      "related_topics": [
+        "Chemistry"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Page 5, Fact 82",
+      "source_refs": [
+        {
+          "title": "200 Science Facts to Know!",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf#page=5",
+          "page": 5,
+          "fact": "Fact 82",
+          "source_id": "SF"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Earth Science",
+      "mode": "good-to-know",
+      "definition": "Shear or S waves cannot travel through liquids.",
+      "key_facts": [
+        "Which type of seismic body wave cannot propagate through the liquid outer core?"
+      ],
+      "related_topics": [
+        "Earth Science"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Page 8, Fact 134",
+      "source_refs": [
+        {
+          "title": "200 Science Facts to Know!",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf#page=8",
+          "page": 8,
+          "fact": "Fact 134",
+          "source_id": "SF"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Physics",
+      "mode": "practice-specific",
+      "definition": "Pressure equals force divided by area, so 12 ÷ 3 = 4 Pa.",
+      "key_facts": [
+        "A force of 12 N is spread evenly over 3 m². What pressure does it produce?"
+      ],
+      "related_topics": [
+        "Physics"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Page 6, Fact 95",
+      "source_refs": [
+        {
+          "title": "200 Science Facts to Know!",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf#page=6",
+          "page": 6,
+          "fact": "Fact 95",
+          "source_id": "SF"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Chemistry",
+      "mode": "practice-specific",
+      "definition": "Density is mass divided by volume.",
+      "key_facts": [
+        "A sample has mass 20 g and volume 5 cm³. What is its density?"
+      ],
+      "related_topics": [
+        "Chemistry"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf"
+      ],
+      "source_locator": "Page 1, Chemistry 2",
+      "source_refs": [
+        {
+          "title": "2026–27 Science Bee Asia Study Guide, Set 1",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf#page=1",
+          "page": 1,
+          "fact": "Chemistry 2",
+          "source_id": "S1"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Mathematics",
+      "mode": "practice-specific",
+      "definition": "A matrix organizes entries into rows and columns.",
+      "key_facts": [
+        "Which term describes a rectangular arrangement of numbers with rows and columns used in algebra?"
+      ],
+      "related_topics": [
+        "Mathematics"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Page 10, Fact 177",
+      "source_refs": [
+        {
+          "title": "200 Science Facts to Know!",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf#page=10",
+          "page": 10,
+          "fact": "Fact 177",
+          "source_id": "SF"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Biology",
+      "mode": "practice-specific",
+      "definition": "Meiosis reduces chromosome number, producing haploid cells.",
+      "key_facts": [
+        "Which process reduces chromosome number during the formation of reproductive cells?"
+      ],
+      "related_topics": [
+        "Biology"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Page 1, Fact 8",
+      "source_refs": [
+        {
+          "title": "200 Science Facts to Know!",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf#page=1",
+          "page": 1,
+          "fact": "Fact 8",
+          "source_id": "SF"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Astronomy",
+      "mode": "practice-specific",
+      "definition": "Halley's Comet returns at intervals of about 75–76 years.",
+      "key_facts": [
+        "An observer tracks a famous periodic comet that returns roughly every three quarters of a century. Which comet is it?"
+      ],
+      "related_topics": [
+        "Astronomy"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf"
+      ],
+      "source_locator": "Page 1, Astronomy 2",
+      "source_refs": [
+        {
+          "title": "2026–27 Science Bee Asia Study Guide, Set 1",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf#page=1",
+          "page": 1,
+          "fact": "Astronomy 2",
+          "source_id": "S1"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Earth Science",
+      "mode": "practice-specific",
+      "definition": "Ozone has the molecular formula O₃.",
+      "key_facts": [
+        "A molecule consists of three oxygen atoms bound together. Which substance is it?"
+      ],
+      "related_topics": [
+        "Earth Science"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Science-Question-Set-2-Asia.pdf"
+      ],
+      "source_locator": "Page 2, Earth Science 7",
+      "source_refs": [
+        {
+          "title": "2026–27 Science Bee Asia Study Guide, Set 2",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Science-Question-Set-2-Asia.pdf#page=2",
+          "page": 2,
+          "fact": "Earth Science 7",
+          "source_id": "S2"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
     }
   ],
   "Geography": [
@@ -3532,6 +4283,756 @@
       "related_topics": [
         "Islands & Archipelagos"
       ]
+    },
+    {
+      "name": "World Capitals & Urban Centers",
+      "mode": "standard",
+      "definition": "The Rijksmuseum is located in Amsterdam.",
+      "key_facts": [
+        "A visitor plans to explore the Rijksmuseum. In which Dutch city should they reserve accommodation?"
+      ],
+      "related_topics": [
+        "World Capitals & Urban Centers"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Geography-Question-Set-2-Asia.pdf"
+      ],
+      "source_locator": "Page 2, Europe 5",
+      "source_refs": [
+        {
+          "title": "2026–27 Geography Bee Asia Study Guide, Set 2",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Geography-Question-Set-2-Asia.pdf#page=2",
+          "page": 2,
+          "fact": "Europe 5",
+          "source_id": "G2"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Straits & Canals",
+      "mode": "standard",
+      "definition": "The Strait of Gibraltar connects the Atlantic Ocean and Mediterranean Sea.",
+      "key_facts": [
+        "A ship leaves the Mediterranean for the Atlantic through the narrow passage beside southern Spain. Which passage is it?"
+      ],
+      "related_topics": [
+        "Straits & Canals"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/100-Geography-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Page 2, Fact 42",
+      "source_refs": [
+        {
+          "title": "100 Geography Facts to Know!",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/100-Geography-Facts-to-Know.pdf#page=2",
+          "page": 2,
+          "fact": "Fact 42",
+          "source_id": "GF"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Islands & Archipelagos",
+      "mode": "standard",
+      "definition": "Borneo is divided among Indonesia, Malaysia and Brunei.",
+      "key_facts": [
+        "A trip visits Indonesian, Malaysian and Bruneian territory without leaving the same island. Which island is this?"
+      ],
+      "related_topics": [
+        "Islands & Archipelagos"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-Fall-Geography-Bee-Study-Guide-Asia.pdf"
+      ],
+      "source_locator": "Page 1, Asia 5",
+      "source_refs": [
+        {
+          "title": "2026–27 Geography Bee Asia Study Guide, Set 1",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-Fall-Geography-Bee-Study-Guide-Asia.pdf#page=1",
+          "page": 1,
+          "fact": "Asia 5",
+          "source_id": "G1"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Mountains & Volcanoes",
+      "mode": "standard",
+      "definition": "The Matterhorn sits on the border between Italy and Switzerland.",
+      "key_facts": [
+        "A mountain expedition photographs the Matterhorn from the Italian side. Which country shares its border at the peak?"
+      ],
+      "related_topics": [
+        "Mountains & Volcanoes"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Geography-Question-Set-2-Asia.pdf"
+      ],
+      "source_locator": "Page 2, Europe 6",
+      "source_refs": [
+        {
+          "title": "2026–27 Geography Bee Asia Study Guide, Set 2",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Geography-Question-Set-2-Asia.pdf#page=2",
+          "page": 2,
+          "fact": "Europe 6",
+          "source_id": "G2"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Cultural Geography",
+      "mode": "standard",
+      "definition": "New Orleans is famous for its Mardi Gras festivities.",
+      "key_facts": [
+        "A Mardi Gras itinerary focuses on a Louisiana city known for its celebrations. Which city?"
+      ],
+      "related_topics": [
+        "Cultural Geography"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-Fall-Geography-Bee-Study-Guide-Asia.pdf"
+      ],
+      "source_locator": "Page 2, US & Canada 1",
+      "source_refs": [
+        {
+          "title": "2026–27 Geography Bee Asia Study Guide, Set 1",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-Fall-Geography-Bee-Study-Guide-Asia.pdf#page=2",
+          "page": 2,
+          "fact": "US & Canada 1",
+          "source_id": "G1"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Rivers & Lakes",
+      "mode": "standard",
+      "definition": "Baghdad lies on the Tigris.",
+      "key_facts": [
+        "A map of Baghdad shows which major river running through the city?"
+      ],
+      "related_topics": [
+        "Rivers & Lakes"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Geography-Question-Set-2-Asia.pdf"
+      ],
+      "source_locator": "Page 1, Asia 9",
+      "source_refs": [
+        {
+          "title": "2026–27 Geography Bee Asia Study Guide, Set 2",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Geography-Question-Set-2-Asia.pdf#page=1",
+          "page": 1,
+          "fact": "Asia 9",
+          "source_id": "G2"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "World Capitals & Urban Centers",
+      "mode": "high-frequency",
+      "definition": "Ottawa is Canada's federal capital.",
+      "key_facts": [
+        "A Canadian civics trip visits the federal capital rather than the country's largest city. Where is it going?"
+      ],
+      "related_topics": [
+        "World Capitals & Urban Centers"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2025/03/IAC-Asia-Subject-Study-Guide-1-National-Capitals.pdf"
+      ],
+      "source_locator": "Page 2, Level 2: Canada",
+      "source_refs": [
+        {
+          "title": "IAC Asia Subject Study Guide 1: National Capitals",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2025/03/IAC-Asia-Subject-Study-Guide-1-National-Capitals.pdf#page=2",
+          "page": 2,
+          "fact": "Level 2: Canada",
+          "source_id": "NC"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Straits & Canals",
+      "mode": "high-frequency",
+      "definition": "The Suez Canal links those two seas.",
+      "key_facts": [
+        "Which artificial waterway lets a vessel pass between the Red Sea and the Mediterranean without circling Africa?"
+      ],
+      "related_topics": [
+        "Straits & Canals"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/100-Geography-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Page 2, Fact 34",
+      "source_refs": [
+        {
+          "title": "100 Geography Facts to Know!",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/100-Geography-Facts-to-Know.pdf#page=2",
+          "page": 2,
+          "fact": "Fact 34",
+          "source_id": "GF"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Rivers & Lakes",
+      "mode": "high-frequency",
+      "definition": "Lake Baikal in Siberia is the deepest lake in the world.",
+      "key_facts": [
+        "A limnology team wants to study the world's deepest freshwater lake. Which destination should it choose?"
+      ],
+      "related_topics": [
+        "Rivers & Lakes"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-Fall-Geography-Bee-Study-Guide-Asia.pdf"
+      ],
+      "source_locator": "Page 1, Asia 10",
+      "source_refs": [
+        {
+          "title": "2026–27 Geography Bee Asia Study Guide, Set 1",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-Fall-Geography-Bee-Study-Guide-Asia.pdf#page=1",
+          "page": 1,
+          "fact": "Asia 10",
+          "source_id": "G1"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Physical Geography",
+      "mode": "high-frequency",
+      "definition": "The Atacama occupies a long dry region in northern Chile.",
+      "key_facts": [
+        "Which desert lies on the Pacific side of northern Chile?"
+      ],
+      "related_topics": [
+        "Physical Geography"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/100-Geography-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Page 3, Fact 54",
+      "source_refs": [
+        {
+          "title": "100 Geography Facts to Know!",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/100-Geography-Facts-to-Know.pdf#page=3",
+          "page": 3,
+          "fact": "Fact 54",
+          "source_id": "GF"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Islands & Archipelagos",
+      "mode": "high-frequency",
+      "definition": "The Galápagos Islands are part of Ecuador.",
+      "key_facts": [
+        "A researcher requests a permit from Ecuador for work on a Pacific island group. Which group is the likely destination?"
+      ],
+      "related_topics": [
+        "Islands & Archipelagos"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/100-Geography-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Page 1, Fact 8",
+      "source_refs": [
+        {
+          "title": "100 Geography Facts to Know!",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/100-Geography-Facts-to-Know.pdf#page=1",
+          "page": 1,
+          "fact": "Fact 8",
+          "source_id": "GF"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "World Capitals & Urban Centers",
+      "mode": "high-frequency",
+      "definition": "Canberra is the national capital of Australia.",
+      "key_facts": [
+        "Which purpose-built Australian capital is distinct from both Sydney and Melbourne?"
+      ],
+      "related_topics": [
+        "World Capitals & Urban Centers"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2025/03/IAC-Asia-Subject-Study-Guide-1-National-Capitals.pdf"
+      ],
+      "source_locator": "Page 2, Level 2: Australia",
+      "source_refs": [
+        {
+          "title": "IAC Asia Subject Study Guide 1: National Capitals",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2025/03/IAC-Asia-Subject-Study-Guide-1-National-Capitals.pdf#page=2",
+          "page": 2,
+          "fact": "Level 2: Australia",
+          "source_id": "NC"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "World Capitals & Urban Centers",
+      "mode": "flashcards",
+      "definition": "Muscat is Oman's capital.",
+      "key_facts": [
+        "Which city is the national capital of Oman?"
+      ],
+      "related_topics": [
+        "World Capitals & Urban Centers"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2025/03/IAC-Asia-Subject-Study-Guide-1-National-Capitals.pdf"
+      ],
+      "source_locator": "Page 3, Level 5: Oman",
+      "source_refs": [
+        {
+          "title": "IAC Asia Subject Study Guide 1: National Capitals",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2025/03/IAC-Asia-Subject-Study-Guide-1-National-Capitals.pdf#page=3",
+          "page": 3,
+          "fact": "Level 5: Oman",
+          "source_id": "NC"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Islands & Archipelagos",
+      "mode": "flashcards",
+      "definition": "Sapporo is located on Hokkaido.",
+      "key_facts": [
+        "Sapporo is a major city on which Japanese island?"
+      ],
+      "related_topics": [
+        "Islands & Archipelagos"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/100-Geography-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Page 1, Fact 7",
+      "source_refs": [
+        {
+          "title": "100 Geography Facts to Know!",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/100-Geography-Facts-to-Know.pdf#page=1",
+          "page": 1,
+          "fact": "Fact 7",
+          "source_id": "GF"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "World Capitals & Urban Centers",
+      "mode": "flashcards",
+      "definition": "California's seat of state government is Sacramento.",
+      "key_facts": [
+        "Which city is the state capital of California, rather than Los Angeles?"
+      ],
+      "related_topics": [
+        "World Capitals & Urban Centers"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2025/03/IAC-Asia-Subject-Study-Guide-2-Regional-Capitals.pdf"
+      ],
+      "source_locator": "Page 4, California",
+      "source_refs": [
+        {
+          "title": "IAC Asia Subject Study Guide 2: Regional Capitals",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2025/03/IAC-Asia-Subject-Study-Guide-2-Regional-Capitals.pdf#page=4",
+          "page": 4,
+          "fact": "California",
+          "source_id": "RC"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Cultural Geography",
+      "mode": "flashcards",
+      "definition": "Reggae developed in Jamaica.",
+      "key_facts": [
+        "From which Caribbean country did reggae develop?"
+      ],
+      "related_topics": [
+        "Cultural Geography"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Geography-Question-Set-2-Asia.pdf"
+      ],
+      "source_locator": "Page 2, Latin America 3",
+      "source_refs": [
+        {
+          "title": "2026–27 Geography Bee Asia Study Guide, Set 2",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Geography-Question-Set-2-Asia.pdf#page=2",
+          "page": 2,
+          "fact": "Latin America 3",
+          "source_id": "G2"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Rivers & Lakes",
+      "mode": "flashcards",
+      "definition": "The Volga empties into the Caspian Sea.",
+      "key_facts": [
+        "The Volga drains into which inland sea?"
+      ],
+      "related_topics": [
+        "Rivers & Lakes"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/100-Geography-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Page 2, Fact 31",
+      "source_refs": [
+        {
+          "title": "100 Geography Facts to Know!",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/100-Geography-Facts-to-Know.pdf#page=2",
+          "page": 2,
+          "fact": "Fact 31",
+          "source_id": "GF"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "World Capitals & Urban Centers",
+      "mode": "flashcards",
+      "definition": "Vientiane is the capital of Laos.",
+      "key_facts": [
+        "Which city is the capital of Laos?"
+      ],
+      "related_topics": [
+        "World Capitals & Urban Centers"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2025/03/IAC-Asia-Subject-Study-Guide-1-National-Capitals.pdf"
+      ],
+      "source_locator": "Page 3, Level 5: Laos",
+      "source_refs": [
+        {
+          "title": "IAC Asia Subject Study Guide 1: National Capitals",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2025/03/IAC-Asia-Subject-Study-Guide-1-National-Capitals.pdf#page=3",
+          "page": 3,
+          "fact": "Level 5: Laos",
+          "source_id": "NC"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Cultural Geography",
+      "mode": "good-to-know",
+      "definition": "The temple complex Angkor Wat is represented on Cambodia's flag.",
+      "key_facts": [
+        "Which country's national flag depicts Angkor Wat?"
+      ],
+      "related_topics": [
+        "Cultural Geography"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/100-Geography-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Page 4, Fact 95",
+      "source_refs": [
+        {
+          "title": "100 Geography Facts to Know!",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/100-Geography-Facts-to-Know.pdf#page=4",
+          "page": 4,
+          "fact": "Fact 95",
+          "source_id": "GF"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "World Capitals & Urban Centers",
+      "mode": "good-to-know",
+      "definition": "Panaji is the capital of Goa.",
+      "key_facts": [
+        "A quiz card asks for the seat of Goa's state government. What should be written on the reverse?"
+      ],
+      "related_topics": [
+        "World Capitals & Urban Centers"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2025/03/IAC-Asia-Subject-Study-Guide-2-Regional-Capitals.pdf"
+      ],
+      "source_locator": "Page 3, Goa",
+      "source_refs": [
+        {
+          "title": "IAC Asia Subject Study Guide 2: Regional Capitals",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2025/03/IAC-Asia-Subject-Study-Guide-2-Regional-Capitals.pdf#page=3",
+          "page": 3,
+          "fact": "Goa",
+          "source_id": "RC"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Physical Geography",
+      "mode": "good-to-know",
+      "definition": "Bondi Beach is in Sydney.",
+      "key_facts": [
+        "A traveler looking for Bondi Beach should head toward which Australian city?"
+      ],
+      "related_topics": [
+        "Physical Geography"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Geography-Question-Set-2-Asia.pdf"
+      ],
+      "source_locator": "Page 1, Oceania 1",
+      "source_refs": [
+        {
+          "title": "2026–27 Geography Bee Asia Study Guide, Set 2",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Geography-Question-Set-2-Asia.pdf#page=1",
+          "page": 1,
+          "fact": "Oceania 1",
+          "source_id": "G2"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "World Capitals & Urban Centers",
+      "mode": "good-to-know",
+      "definition": "Chengdu is the capital of Sichuan province.",
+      "key_facts": [
+        "Which city serves as the provincial capital of Sichuan?"
+      ],
+      "related_topics": [
+        "World Capitals & Urban Centers"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2025/03/IAC-Asia-Subject-Study-Guide-2-Regional-Capitals.pdf"
+      ],
+      "source_locator": "Page 1, Sichuan",
+      "source_refs": [
+        {
+          "title": "IAC Asia Subject Study Guide 2: Regional Capitals",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2025/03/IAC-Asia-Subject-Study-Guide-2-Regional-Capitals.pdf#page=1",
+          "page": 1,
+          "fact": "Sichuan",
+          "source_id": "RC"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Cultural Geography",
+      "mode": "good-to-know",
+      "definition": "Hagia Sophia stands in Istanbul.",
+      "key_facts": [
+        "A heritage tour includes Hagia Sophia. In which city does the tour stop?"
+      ],
+      "related_topics": [
+        "Cultural Geography"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-Fall-Geography-Bee-Study-Guide-Asia.pdf"
+      ],
+      "source_locator": "Page 1, Asia 6",
+      "source_refs": [
+        {
+          "title": "2026–27 Geography Bee Asia Study Guide, Set 1",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-Fall-Geography-Bee-Study-Guide-Asia.pdf#page=1",
+          "page": 1,
+          "fact": "Asia 6",
+          "source_id": "G1"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Physical Geography",
+      "mode": "good-to-know",
+      "definition": "Old Faithful is one of Yellowstone's geothermal features.",
+      "key_facts": [
+        "Old Faithful is a geyser located within which United States national park?"
+      ],
+      "related_topics": [
+        "Physical Geography"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/100-Geography-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Page 4, Fact 97",
+      "source_refs": [
+        {
+          "title": "100 Geography Facts to Know!",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/100-Geography-Facts-to-Know.pdf#page=4",
+          "page": 4,
+          "fact": "Fact 97",
+          "source_id": "GF"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "World Capitals & Urban Centers",
+      "mode": "practice-specific",
+      "definition": "Phnom Penh is Cambodia's capital.",
+      "key_facts": [
+        "A flight to Cambodia's national capital has which city as its destination?"
+      ],
+      "related_topics": [
+        "World Capitals & Urban Centers"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2025/03/IAC-Asia-Subject-Study-Guide-1-National-Capitals.pdf"
+      ],
+      "source_locator": "Page 3, Level 4: Cambodia",
+      "source_refs": [
+        {
+          "title": "IAC Asia Subject Study Guide 1: National Capitals",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2025/03/IAC-Asia-Subject-Study-Guide-1-National-Capitals.pdf#page=3",
+          "page": 3,
+          "fact": "Level 4: Cambodia",
+          "source_id": "NC"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Rivers & Lakes",
+      "mode": "practice-specific",
+      "definition": "The Danube runs through Vienna.",
+      "key_facts": [
+        "Which major river would a boat navigating through Vienna be on?"
+      ],
+      "related_topics": [
+        "Rivers & Lakes"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-Fall-Geography-Bee-Study-Guide-Asia.pdf"
+      ],
+      "source_locator": "Page 1, Europe 2",
+      "source_refs": [
+        {
+          "title": "2026–27 Geography Bee Asia Study Guide, Set 1",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-Fall-Geography-Bee-Study-Guide-Asia.pdf#page=1",
+          "page": 1,
+          "fact": "Europe 2",
+          "source_id": "G1"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Islands & Archipelagos",
+      "mode": "practice-specific",
+      "definition": "Baffin Island is located west of Greenland in the Canadian Arctic.",
+      "key_facts": [
+        "A map labels Canada's large island immediately west of Greenland. What is its name?"
+      ],
+      "related_topics": [
+        "Islands & Archipelagos"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-Fall-Geography-Bee-Study-Guide-Asia.pdf"
+      ],
+      "source_locator": "Page 2, US & Canada 2",
+      "source_refs": [
+        {
+          "title": "2026–27 Geography Bee Asia Study Guide, Set 1",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-Fall-Geography-Bee-Study-Guide-Asia.pdf#page=2",
+          "page": 2,
+          "fact": "US & Canada 2",
+          "source_id": "G1"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "World Capitals & Urban Centers",
+      "mode": "practice-specific",
+      "definition": "Albany is the capital of New York State.",
+      "key_facts": [
+        "Where is the state legislature seated as the capital of New York State?"
+      ],
+      "related_topics": [
+        "World Capitals & Urban Centers"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2025/03/IAC-Asia-Subject-Study-Guide-2-Regional-Capitals.pdf"
+      ],
+      "source_locator": "Page 4, New York",
+      "source_refs": [
+        {
+          "title": "IAC Asia Subject Study Guide 2: Regional Capitals",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2025/03/IAC-Asia-Subject-Study-Guide-2-Regional-Capitals.pdf#page=4",
+          "page": 4,
+          "fact": "New York",
+          "source_id": "RC"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "Straits & Canals",
+      "mode": "practice-specific",
+      "definition": "Cook Strait separates New Zealand's two main islands.",
+      "key_facts": [
+        "Which channel must a ferry cross on a direct trip between New Zealand's North and South islands?"
+      ],
+      "related_topics": [
+        "Straits & Canals"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2021/11/100-Geography-Facts-to-Know.pdf"
+      ],
+      "source_locator": "Page 1, Fact 3",
+      "source_refs": [
+        {
+          "title": "100 Geography Facts to Know!",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/100-Geography-Facts-to-Know.pdf#page=1",
+          "page": 1,
+          "fact": "Fact 3",
+          "source_id": "GF"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
+    },
+    {
+      "name": "World Capitals & Urban Centers",
+      "mode": "practice-specific",
+      "definition": "Sofia is Bulgaria's capital.",
+      "key_facts": [
+        "A trip to Bulgaria's national capital ends in which city?"
+      ],
+      "related_topics": [
+        "World Capitals & Urban Centers"
+      ],
+      "sources": [
+        "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Geography-Question-Set-2-Asia.pdf"
+      ],
+      "source_locator": "Page 2, Europe 3",
+      "source_refs": [
+        {
+          "title": "2026–27 Geography Bee Asia Study Guide, Set 2",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Geography-Question-Set-2-Asia.pdf#page=2",
+          "page": 2,
+          "fact": "Europe 3",
+          "source_id": "G2"
+        }
+      ],
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured."
     }
   ]
 }
