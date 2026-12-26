@@ -317,7 +317,7 @@ html{scroll-padding-top:100px}.workspace-layout [id]{scroll-margin-top:12px}head
         <div class="p-2 bg-amber-500 rounded-lg text-xl leading-none" aria-hidden="true">🐝</div>
         <div>
           <h1 class="text-lg sm:text-xl font-bold tracking-wide text-white leading-tight">Bee Prep</h1>
-          <p class="text-xs text-slate-400">Science &amp; Geography Training <span class="bee-release">V2.7.0</span></p>
+          <p class="text-xs text-slate-400">Science &amp; Geography Training <span class="bee-release">V2.8.0</span></p>
         </div>
       </div>
       <button data-act="settings" aria-controls="settings" aria-expanded="false" aria-label="Settings" class="sm:hidden btn !py-1.5"><svg class="bee-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M3.95631 10.5829L3.03254 9.07084C2.74505 8.60024 2.7389 8.00978 3.01652 7.5333L3.63533 6.47124C3.90953 6.00064 4.41721 5.71571 4.96162 5.7269L6.69131 5.76245C6.92616 5.76728 7.15379 5.68727 7.34333 5.54846C7.79531 5.21745 8.28334 4.93276 8.80042 4.70139C9.01191 4.60675 9.19222 4.45165 9.30469 4.24903L10.1203 2.77965C10.3847 2.30328 10.8865 2.00781 11.4312 2.00781H12.6937C13.2384 2.00781 13.7403 2.30329 14.0047 2.77966L14.8202 4.24902C14.9327 4.45165 15.113 4.60675 15.3245 4.70139C15.8416 4.93274 16.3296 5.2174 16.7815 5.54838C16.9711 5.68718 17.1987 5.76718 17.4336 5.76235L19.1634 5.72676C19.7078 5.71557 20.2155 6.00049 20.4897 6.47111L21.1085 7.53314C21.3862 8.00963 21.38 8.60009 21.0925 9.07068L20.1687 10.5828C20.0481 10.7803 20.002 11.0134 20.0235 11.2439C20.0707 11.7486 20.0707 12.267 20.0235 12.7717C20.002 13.0022 20.0481 13.2353 20.1687 13.4329L21.0924 14.9448C21.3799 15.4154 21.3861 16.0058 21.1084 16.4823L20.4896 17.5444C20.2154 18.015 19.7077 18.2999 19.1633 18.2887L17.4338 18.2531C17.1989 18.2483 16.9713 18.3283 16.7817 18.4671C16.3297 18.7982 15.8416 19.0829 15.3245 19.3142C15.113 19.4089 14.9327 19.564 14.8202 19.7666L14.0047 21.236C13.7403 21.7123 13.2384 22.0078 12.6937 22.0078H11.4312C10.8866 22.0078 10.3847 21.7123 10.1203 21.236L9.30468 19.7665C9.19222 19.5639 9.01191 19.4088 8.80042 19.3142C8.28329 19.0828 7.79519 18.798 7.34316 18.467C7.15362 18.3282 6.92597 18.2482 6.69111 18.253L4.96175 18.2886C4.41733 18.2998 3.90963 18.0148 3.63543 17.5442L3.01663 16.4822C2.739 16.0057 2.74515 15.4152 3.03264 14.9446L3.95631 13.4327C4.07699 13.2351 4.12309 13.002 4.10154 12.7715C4.05437 12.267 4.05438 11.7486 4.10154 11.244C4.12308 11.0135 4.07699 10.7805 3.95631 10.5829Z" stroke="currentColor" stroke-width="1.5"/><circle cx="12.0625" cy="12.0078" r="3.5" stroke="currentColor" stroke-width="1.5"/></svg></button>
@@ -621,6 +621,7 @@ html{scroll-padding-top:100px}.workspace-layout [id]{scroll-margin-top:12px}head
 
   <section id="settings" class="hidden card" aria-label="Settings">
     <h2 class="font-bold text-white mb-4">⚙️ Dataset & Progress</h2>
+    <p class="text-xs text-slate-400 mb-3">V2.8.0: 360 main-bank entries and 80 division practice entries. The 92 additions are original practice with official study-guide references, not official IAC questions. Historical frequency has not been measured.</p>
     <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm">
       <div class="bg-slate-900 p-4 rounded-xl border border-slate-800"><span class="text-slate-400 block text-xs mb-1">Unique / total entries</span><span id="st-total" class="text-2xl font-bold">0</span></div>
       <div class="bg-slate-900 p-4 rounded-xl border border-slate-800"><span class="text-slate-400 block text-xs mb-1">Geography / Science (unique)</span><span id="st-split" class="text-2xl font-bold">0 / 0</span></div>
@@ -656,6 +657,12 @@ const normTopic = t => (TOPIC_RULES.find(([r]) => r.test(t)) || [0, t])[1];
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+// V2.8.0: show only vetted official HTTPS links after answer/reveal or in topic review.
+const contentSourceHTML = q => {
+  const refs = (q.source_refs || []).filter(r => typeof r.url === 'string' && /^https:\/\/iacompetitionsasia\.com\//.test(r.url));
+  if (!refs.length) return '';
+  return '<span class="block text-xs text-slate-400 mt-2">Original practice · ' + (q.mode === "high-frequency" ? "frequency not measured · " : "") + refs.map(r => '<a class="text-amber-400 underline" target="_blank" rel="noopener noreferrer" href="'+esc(r.url)+'">'+esc(r.title+' · p. '+r.page+' · '+r.fact)+'</a>') .join(' · ') + '</span>';
+};
 const hash = s => { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) | 0; return h.toString(36); };
 const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const uniq = a => { const s = new Set(); return a.filter(q => !s.has(q.hk) && s.add(q.hk)); };
@@ -775,6 +782,7 @@ function renderQ() {
     $('explain-h').textContent = fc ? 'Explanation' : (ok ? `Correct${tossup ? ' (+1)' : ''}` : tossup ? `Question dead: 3 incorrect${q.pts < 0 ? ' (−1)' : ''}` : 'Incorrect');
     $('explain-h').className = 'text-xs font-bold uppercase tracking-wider mb-1 ' + (fc || ok ? 'text-emerald-400' : 'text-red-400');
     $('explain-t').textContent = q.explanation || 'No explanation provided.';
+    if (contentSourceHTML(q)) $('explain-t').innerHTML = esc(q.explanation || 'No explanation provided.') + contentSourceHTML(q);
   }
   $('prev').disabled = S.i === 0;
   $('next').textContent = last || (tossup && S.right >= 6) ? 'Finish ✓' : 'Next →';
@@ -831,7 +839,7 @@ function showStudy(t) {
   const qs = uniq(ALL.filter(q => q.topic === t)), cat = qs[0]?.cat || '';
   $('study-subject').textContent = cat.toUpperCase(); $('study-title').textContent = t;
   $('study-clues').innerHTML = qs.map((q, i) => `<div class="bg-slate-900 border border-slate-800 p-4 rounded-xl space-y-2"><div class="text-xs text-amber-400 font-semibold">Key clue #${i + 1}</div>
-    <p class="text-sm text-slate-300 leading-relaxed">${esc(q.question)}</p><div class="pt-2 border-t border-slate-800 text-xs"><span class="text-emerald-400 font-medium">Answer: ${esc(q.options[q.answer])}</span><p class="text-slate-400 mt-1">${esc(q.explanation)}</p></div></div>`).join('');
+    <p class="text-sm text-slate-300 leading-relaxed">${esc(q.question)}</p><div class="pt-2 border-t border-slate-800 text-xs"><span class="text-emerald-400 font-medium">Answer: ${esc(q.options[q.answer])}</span><p class="text-slate-400 mt-1">${esc(q.explanation)}</p>${contentSourceHTML(q)}</div></div>`).join('');
   const b = $('study-start'); b.dataset.cat = cat; b.dataset.topic = t; b.classList.remove('hidden');
 }
 
@@ -2386,6 +2394,1088 @@ document.addEventListener('DOMContentLoaded', load);
       "accepted_answers": [
         "Canaries"
       ]
+    },
+    {
+      "subject": "Science",
+      "topic": "Biology",
+      "division": "Elementary",
+      "id": "2026-27-v280-science-elementary-qualifying_exam-01",
+      "format": "qualifying_exam",
+      "answer": "Heart",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "question": "Which organ pumps blood through the body's vessels?",
+      "options": [
+        "Heart",
+        "Lungs",
+        "Stomach",
+        "Brain"
+      ],
+      "answer_index": 0,
+      "sources": [
+        {
+          "title": "2026–27 Science Bee Asia Study Guide, Set 1",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf#page=1",
+          "page": 1,
+          "fact": "Biology & Anatomy 3",
+          "source_id": "S1"
+        }
+      ],
+      "explanation": "The heart drives the circulation of blood."
+    },
+    {
+      "subject": "Science",
+      "topic": "Earth Science",
+      "division": "Elementary",
+      "id": "2026-27-v280-science-elementary-qualifying_exam-02",
+      "format": "qualifying_exam",
+      "answer": "Snow",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "question": "What forms when tiny ice crystals fall from clouds as flakes?",
+      "options": [
+        "Dew",
+        "Snow",
+        "Rain",
+        "Fog"
+      ],
+      "answer_index": 1,
+      "sources": [
+        {
+          "title": "2026–27 Science Bee Asia Study Guide, Set 1",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf#page=2",
+          "page": 2,
+          "fact": "Earth Science 7",
+          "source_id": "S1"
+        }
+      ],
+      "explanation": "Snowflakes are made of ice crystals."
+    },
+    {
+      "subject": "Science",
+      "topic": "Physics",
+      "division": "Elementary",
+      "id": "2026-27-v280-science-elementary-buzzer-01",
+      "format": "buzzer",
+      "answer": "Magnet",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "clues": [
+        {
+          "text": "It has poles that interact without touching.",
+          "sources": [
+            {
+              "title": "2026–27 Science Bee Asia Study Guide, Set 1",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf#page=2",
+              "page": 2,
+              "fact": "Physics 3",
+              "source_id": "S1"
+            }
+          ]
+        },
+        {
+          "text": "It can attract certain iron objects.",
+          "sources": [
+            {
+              "title": "2026–27 Science Bee Asia Study Guide, Set 1",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf#page=2",
+              "page": 2,
+              "fact": "Physics 3",
+              "source_id": "S1"
+            }
+          ]
+        }
+      ],
+      "explanation": "Its magnetic field can exert a force on suitable materials."
+    },
+    {
+      "subject": "Science",
+      "topic": "Astronomy",
+      "division": "Elementary",
+      "id": "2026-27-v280-science-elementary-buzzer-02",
+      "format": "buzzer",
+      "answer": "Jupiter",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "clues": [
+        {
+          "text": "Europa is one of this planet’s moons.",
+          "sources": [
+            {
+              "title": "2026–27 Science Bee Asia Study Guide, Set 1",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf#page=1",
+              "page": 1,
+              "fact": "Astronomy 1",
+              "source_id": "S1"
+            }
+          ]
+        },
+        {
+          "text": "Name the largest planet in the solar system.",
+          "sources": [
+            {
+              "title": "2026–27 Science Bee Asia Study Guide, Set 1",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf#page=1",
+              "page": 1,
+              "fact": "Astronomy 1",
+              "source_id": "S1"
+            }
+          ]
+        }
+      ],
+      "explanation": "Jupiter is the largest planet in the solar system."
+    },
+    {
+      "subject": "Science",
+      "topic": "Earth Science",
+      "division": "Middle School",
+      "id": "2026-27-v280-science-middle-school-qualifying_exam-01",
+      "format": "qualifying_exam",
+      "answer": "Fault",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "question": "A geologist finds a fracture where blocks of rock have moved relative to each other. What is this feature?",
+      "options": [
+        "Delta",
+        "Dune",
+        "Fault",
+        "Moraine"
+      ],
+      "answer_index": 2,
+      "sources": [
+        {
+          "title": "2026–27 Science Bee Asia Study Guide, Set 2",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Science-Question-Set-2-Asia.pdf#page=2",
+          "page": 2,
+          "fact": "Earth Science 6",
+          "source_id": "S2"
+        }
+      ],
+      "explanation": "A fault is a fracture along which displacement has occurred."
+    },
+    {
+      "subject": "Science",
+      "topic": "Biology",
+      "division": "Middle School",
+      "id": "2026-27-v280-science-middle-school-qualifying_exam-02",
+      "format": "qualifying_exam",
+      "answer": "Marsupials",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "question": "Which animal group includes species whose young develop further in a pouch?",
+      "options": [
+        "Birds",
+        "Reptiles",
+        "Amphibians",
+        "Marsupials"
+      ],
+      "answer_index": 3,
+      "sources": [
+        {
+          "title": "2026–27 Science Bee Asia Study Guide, Set 1",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf#page=1",
+          "page": 1,
+          "fact": "Biology & Anatomy 6",
+          "source_id": "S1"
+        }
+      ],
+      "explanation": "Many marsupials carry young in a pouch while they develop."
+    },
+    {
+      "subject": "Science",
+      "topic": "Physics",
+      "division": "Middle School",
+      "id": "2026-27-v280-science-middle-school-buzzer-01",
+      "format": "buzzer",
+      "answer": "Inertia",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "clues": [
+        {
+          "text": "A passenger tends to keep moving forward when a vehicle brakes.",
+          "sources": [
+            {
+              "title": "2026–27 Science Bee Asia Study Guide, Set 2",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Science-Question-Set-2-Asia.pdf#page=2",
+              "page": 2,
+              "fact": "Physics 4",
+              "source_id": "S2"
+            }
+          ]
+        },
+        {
+          "text": "Name the tendency of an object to resist changes in its motion.",
+          "sources": [
+            {
+              "title": "2026–27 Science Bee Asia Study Guide, Set 2",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Science-Question-Set-2-Asia.pdf#page=2",
+              "page": 2,
+              "fact": "Physics 4",
+              "source_id": "S2"
+            }
+          ]
+        }
+      ],
+      "explanation": "Inertia describes resistance to a change in an object's state of motion."
+    },
+    {
+      "subject": "Science",
+      "topic": "Chemistry",
+      "division": "Middle School",
+      "id": "2026-27-v280-science-middle-school-buzzer-02",
+      "format": "buzzer",
+      "answer": "Carbon",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "clues": [
+        {
+          "text": "Diamond and graphite contain the same element.",
+          "sources": [
+            {
+              "title": "2026–27 Science Bee Asia Study Guide, Set 1",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf#page=1",
+              "page": 1,
+              "fact": "Chemistry 5",
+              "source_id": "S1"
+            }
+          ]
+        },
+        {
+          "text": "Its atomic number is six.",
+          "sources": [
+            {
+              "title": "2026–27 Science Bee Asia Study Guide, Set 1",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf#page=1",
+              "page": 1,
+              "fact": "Chemistry 5",
+              "source_id": "S1"
+            }
+          ]
+        }
+      ],
+      "explanation": "Carbon has six protons and occurs in several structural forms."
+    },
+    {
+      "subject": "Science",
+      "topic": "Physics",
+      "division": "Junior Varsity",
+      "id": "2026-27-v280-science-junior-varsity-qualifying_exam-01",
+      "format": "qualifying_exam",
+      "answer": "9 J",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "question": "A 2 kg object moves at 3 m/s. Calculate its kinetic energy.",
+      "options": [
+        "9 J",
+        "6 J",
+        "18 J",
+        "3 J"
+      ],
+      "answer_index": 0,
+      "sources": [
+        {
+          "title": "200 Science Facts to Know!",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf#page=10",
+          "page": 10,
+          "fact": "Fact 171",
+          "source_id": "SF"
+        }
+      ],
+      "explanation": "Using one-half mass times speed squared gives 9 joules."
+    },
+    {
+      "subject": "Science",
+      "topic": "Chemistry",
+      "division": "Junior Varsity",
+      "id": "2026-27-v280-science-junior-varsity-qualifying_exam-02",
+      "format": "qualifying_exam",
+      "answer": "Catalyst",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "question": "A substance increases a reaction rate and is regenerated during the reaction. How is it classified?",
+      "options": [
+        "Precipitate",
+        "Catalyst",
+        "Solvent",
+        "Product"
+      ],
+      "answer_index": 1,
+      "sources": [
+        {
+          "title": "200 Science Facts to Know!",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf#page=6",
+          "page": 6,
+          "fact": "Fact 100",
+          "source_id": "SF"
+        }
+      ],
+      "explanation": "A catalyst speeds a reaction without being consumed overall."
+    },
+    {
+      "subject": "Science",
+      "topic": "Earth Science",
+      "division": "Junior Varsity",
+      "id": "2026-27-v280-science-junior-varsity-buzzer-01",
+      "format": "buzzer",
+      "answer": "Metamorphic rock",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "clues": [
+        {
+          "text": "Existing rock can change in texture and mineral composition without completely melting.",
+          "sources": [
+            {
+              "title": "200 Science Facts to Know!",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf#page=7",
+              "page": 7,
+              "fact": "Fact 112",
+              "source_id": "SF"
+            }
+          ]
+        },
+        {
+          "text": "Name the class of rock produced by heat and pressure acting on older rock.",
+          "sources": [
+            {
+              "title": "200 Science Facts to Know!",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf#page=7",
+              "page": 7,
+              "fact": "Fact 112",
+              "source_id": "SF"
+            }
+          ]
+        }
+      ],
+      "explanation": "Metamorphic rock forms through alteration of preexisting rock.",
+      "accepted_answers": [
+        "metamorphic rocks"
+      ]
+    },
+    {
+      "subject": "Science",
+      "topic": "Mathematics",
+      "division": "Junior Varsity",
+      "id": "2026-27-v280-science-junior-varsity-buzzer-02",
+      "format": "buzzer",
+      "answer": "Algorithm",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "clues": [
+        {
+          "text": "A computer can execute one to solve a defined problem.",
+          "sources": [
+            {
+              "title": "2026–27 Science Bee Asia Study Guide, Set 1",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf#page=2",
+              "page": 2,
+              "fact": "Mathematics 1",
+              "source_id": "S1"
+            }
+          ]
+        },
+        {
+          "text": "Name a finite sequence of instructions for carrying out a calculation or task.",
+          "sources": [
+            {
+              "title": "2026–27 Science Bee Asia Study Guide, Set 1",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf#page=2",
+              "page": 2,
+              "fact": "Mathematics 1",
+              "source_id": "S1"
+            }
+          ]
+        }
+      ],
+      "explanation": "An algorithm specifies a procedure for solving a problem."
+    },
+    {
+      "subject": "Science",
+      "topic": "Physics",
+      "division": "Varsity",
+      "id": "2026-27-v280-science-varsity-qualifying_exam-01",
+      "format": "qualifying_exam",
+      "answer": "2 A",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "question": "A 6 V potential difference is applied across a 3 Ω resistor obeying Ohm's law. Find the current.",
+      "options": [
+        "18 A",
+        "0.5 A",
+        "2 A",
+        "9 A"
+      ],
+      "answer_index": 2,
+      "sources": [
+        {
+          "title": "200 Science Facts to Know!",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf#page=9",
+          "page": 9,
+          "fact": "Fact 166",
+          "source_id": "SF"
+        }
+      ],
+      "explanation": "Current is voltage divided by resistance, or 2 amperes."
+    },
+    {
+      "subject": "Science",
+      "topic": "Chemistry",
+      "division": "Varsity",
+      "id": "2026-27-v280-science-varsity-qualifying_exam-02",
+      "format": "qualifying_exam",
+      "answer": "12.5%",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "question": "A sample of an isotope has a half-life of 5 years. What percentage of its original radioactive nuclei remains after 15 years?",
+      "options": [
+        "75%",
+        "25%",
+        "50%",
+        "12.5%"
+      ],
+      "answer_index": 3,
+      "sources": [
+        {
+          "title": "200 Science Facts to Know!",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf#page=7",
+          "page": 7,
+          "fact": "Fact 114",
+          "source_id": "SF"
+        }
+      ],
+      "explanation": "Three half-lives leave one eighth of the original nuclei on average."
+    },
+    {
+      "subject": "Science",
+      "topic": "Earth Science",
+      "division": "Varsity",
+      "id": "2026-27-v280-science-varsity-buzzer-01",
+      "format": "buzzer",
+      "answer": "Transform boundary",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "clues": [
+        {
+          "text": "Horizontal relative motion at this boundary may cause earthquakes.",
+          "sources": [
+            {
+              "title": "200 Science Facts to Know!",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf#page=8",
+              "page": 8,
+              "fact": "Fact 129",
+              "source_id": "SF"
+            }
+          ]
+        },
+        {
+          "text": "Name the type of plate boundary at which two plates slide past each other rather than separating or converging.",
+          "sources": [
+            {
+              "title": "200 Science Facts to Know!",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf#page=8",
+              "page": 8,
+              "fact": "Fact 129",
+              "source_id": "SF"
+            }
+          ]
+        }
+      ],
+      "explanation": "A transform plate boundary involves lateral motion.",
+      "accepted_answers": [
+        "transform plate boundary",
+        "transform fault"
+      ]
+    },
+    {
+      "subject": "Science",
+      "topic": "Mathematics",
+      "division": "Varsity",
+      "id": "2026-27-v280-science-varsity-buzzer-02",
+      "format": "buzzer",
+      "answer": "Standard deviation",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "clues": [
+        {
+          "text": "This statistic is zero if every observation has the same value.",
+          "sources": [
+            {
+              "title": "200 Science Facts to Know!",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf#page=10",
+              "page": 10,
+              "fact": "Fact 179",
+              "source_id": "SF"
+            }
+          ]
+        },
+        {
+          "text": "Name the measure of dispersion equal to the square root of variance.",
+          "sources": [
+            {
+              "title": "200 Science Facts to Know!",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf#page=10",
+              "page": 10,
+              "fact": "Fact 179",
+              "source_id": "SF"
+            }
+          ]
+        }
+      ],
+      "explanation": "Standard deviation measures the spread of data around the mean."
+    },
+    {
+      "subject": "Geography",
+      "topic": "World Capitals & Urban Centers",
+      "division": "Elementary",
+      "id": "2026-27-v280-geography-elementary-qualifying_exam-01",
+      "format": "qualifying_exam",
+      "answer": "Wellington",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "question": "Which city is the national capital of New Zealand?",
+      "options": [
+        "Wellington",
+        "Auckland",
+        "Christchurch",
+        "Dunedin"
+      ],
+      "answer_index": 0,
+      "sources": [
+        {
+          "title": "IAC Asia Subject Study Guide 1: National Capitals",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2025/03/IAC-Asia-Subject-Study-Guide-1-National-Capitals.pdf#page=2",
+          "page": 2,
+          "fact": "Level 2: New Zealand",
+          "source_id": "NC"
+        }
+      ],
+      "explanation": "Wellington is New Zealand's capital."
+    },
+    {
+      "subject": "Geography",
+      "topic": "Mountains & Volcanoes",
+      "division": "Elementary",
+      "id": "2026-27-v280-geography-elementary-qualifying_exam-02",
+      "format": "qualifying_exam",
+      "answer": "Tanzania",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "question": "In which country is Mount Kilimanjaro located?",
+      "options": [
+        "Uganda",
+        "Tanzania",
+        "Kenya",
+        "Ethiopia"
+      ],
+      "answer_index": 1,
+      "sources": [
+        {
+          "title": "2026–27 Geography Bee Asia Study Guide, Set 1",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-Fall-Geography-Bee-Study-Guide-Asia.pdf#page=1",
+          "page": 1,
+          "fact": "Africa 2",
+          "source_id": "G1"
+        }
+      ],
+      "explanation": "Kilimanjaro is in Tanzania."
+    },
+    {
+      "subject": "Geography",
+      "topic": "Islands & Archipelagos",
+      "division": "Elementary",
+      "id": "2026-27-v280-geography-elementary-buzzer-01",
+      "format": "buzzer",
+      "answer": "Madagascar",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "clues": [
+        {
+          "text": "This large island lies off the southeastern coast of Africa.",
+          "sources": [
+            {
+              "title": "100 Geography Facts to Know!",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/100-Geography-Facts-to-Know.pdf#page=1",
+              "page": 1,
+              "fact": "Fact 4",
+              "source_id": "GF"
+            }
+          ]
+        },
+        {
+          "text": "The Mozambique Channel separates it from the mainland.",
+          "sources": [
+            {
+              "title": "100 Geography Facts to Know!",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/100-Geography-Facts-to-Know.pdf#page=1",
+              "page": 1,
+              "fact": "Fact 4",
+              "source_id": "GF"
+            }
+          ]
+        }
+      ],
+      "explanation": "Madagascar lies across the Mozambique Channel from southeastern Africa."
+    },
+    {
+      "subject": "Geography",
+      "topic": "World Capitals & Urban Centers",
+      "division": "Elementary",
+      "id": "2026-27-v280-geography-elementary-buzzer-02",
+      "format": "buzzer",
+      "answer": "Dubai",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "clues": [
+        {
+          "text": "This city is in the United Arab Emirates.",
+          "sources": [
+            {
+              "title": "2026–27 Geography Bee Asia Study Guide, Set 2",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Geography-Question-Set-2-Asia.pdf#page=1",
+              "page": 1,
+              "fact": "Asia 7",
+              "source_id": "G2"
+            }
+          ]
+        },
+        {
+          "text": "It is home to a very tall building named the Burj Khalifa.",
+          "sources": [
+            {
+              "title": "2026–27 Geography Bee Asia Study Guide, Set 2",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Geography-Question-Set-2-Asia.pdf#page=1",
+              "page": 1,
+              "fact": "Asia 7",
+              "source_id": "G2"
+            }
+          ]
+        }
+      ],
+      "explanation": "Dubai is a city in the United Arab Emirates."
+    },
+    {
+      "subject": "Geography",
+      "topic": "World Capitals & Urban Centers",
+      "division": "Middle School",
+      "id": "2026-27-v280-geography-middle-school-qualifying_exam-01",
+      "format": "qualifying_exam",
+      "answer": "Luzon",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "question": "On which island of the Philippines is Manila located?",
+      "options": [
+        "Mindanao",
+        "Palawan",
+        "Luzon",
+        "Cebu"
+      ],
+      "answer_index": 2,
+      "sources": [
+        {
+          "title": "2026–27 Geography Bee Asia Study Guide, Set 2",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Geography-Question-Set-2-Asia.pdf#page=1",
+          "page": 1,
+          "fact": "Asia 3",
+          "source_id": "G2"
+        }
+      ],
+      "explanation": "Manila is located on Luzon, the largest island of the Philippines."
+    },
+    {
+      "subject": "Geography",
+      "topic": "World Capitals & Urban Centers",
+      "division": "Middle School",
+      "id": "2026-27-v280-geography-middle-school-qualifying_exam-02",
+      "format": "qualifying_exam",
+      "answer": "Kathmandu",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "question": "Which city is the capital of Nepal?",
+      "options": [
+        "Lhasa",
+        "Thimphu",
+        "Dhaka",
+        "Kathmandu"
+      ],
+      "answer_index": 3,
+      "sources": [
+        {
+          "title": "IAC Asia Subject Study Guide 1: National Capitals",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2025/03/IAC-Asia-Subject-Study-Guide-1-National-Capitals.pdf#page=3",
+          "page": 3,
+          "fact": "Level 4: Nepal",
+          "source_id": "NC"
+        }
+      ],
+      "explanation": "Kathmandu is the national capital of Nepal."
+    },
+    {
+      "subject": "Geography",
+      "topic": "Straits & Canals",
+      "division": "Middle School",
+      "id": "2026-27-v280-geography-middle-school-buzzer-01",
+      "format": "buzzer",
+      "answer": "Bosporus",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "clues": [
+        {
+          "text": "This strait passes through Istanbul.",
+          "sources": [
+            {
+              "title": "2026–27 Geography Bee Asia Study Guide, Set 1",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-Fall-Geography-Bee-Study-Guide-Asia.pdf#page=1",
+              "page": 1,
+              "fact": "Europe 1",
+              "source_id": "G1"
+            }
+          ]
+        },
+        {
+          "text": "Name the waterway separating the Asian and European sides of that city.",
+          "sources": [
+            {
+              "title": "2026–27 Geography Bee Asia Study Guide, Set 1",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-Fall-Geography-Bee-Study-Guide-Asia.pdf#page=1",
+              "page": 1,
+              "fact": "Europe 1",
+              "source_id": "G1"
+            }
+          ]
+        }
+      ],
+      "explanation": "The Bosporus connects the Black Sea with the Sea of Marmara.",
+      "accepted_answers": [
+        "Bosphorus"
+      ]
+    },
+    {
+      "subject": "Geography",
+      "topic": "Cultural Geography",
+      "division": "Middle School",
+      "id": "2026-27-v280-geography-middle-school-buzzer-02",
+      "format": "buzzer",
+      "answer": "San Francisco",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "clues": [
+        {
+          "text": "This city sits beside a large bay in California.",
+          "sources": [
+            {
+              "title": "100 Geography Facts to Know!",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/100-Geography-Facts-to-Know.pdf#page=4",
+              "page": 4,
+              "fact": "Fact 85",
+              "source_id": "GF"
+            }
+          ]
+        },
+        {
+          "text": "The Golden Gate Bridge is a landmark associated with it.",
+          "sources": [
+            {
+              "title": "100 Geography Facts to Know!",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/100-Geography-Facts-to-Know.pdf#page=4",
+              "page": 4,
+              "fact": "Fact 85",
+              "source_id": "GF"
+            }
+          ]
+        }
+      ],
+      "explanation": "The Golden Gate Bridge spans the entrance to San Francisco Bay."
+    },
+    {
+      "subject": "Geography",
+      "topic": "World Capitals & Urban Centers",
+      "division": "Junior Varsity",
+      "id": "2026-27-v280-geography-junior-varsity-qualifying_exam-01",
+      "format": "qualifying_exam",
+      "answer": "Jaipur",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "question": "Which city is the capital of the Indian state of Rajasthan?",
+      "options": [
+        "Jaipur",
+        "Lucknow",
+        "Bhopal",
+        "Chandigarh"
+      ],
+      "answer_index": 0,
+      "sources": [
+        {
+          "title": "IAC Asia Subject Study Guide 2: Regional Capitals",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2025/03/IAC-Asia-Subject-Study-Guide-2-Regional-Capitals.pdf#page=2",
+          "page": 2,
+          "fact": "Rajasthan",
+          "source_id": "RC"
+        }
+      ],
+      "explanation": "Jaipur is the capital of Rajasthan."
+    },
+    {
+      "subject": "Geography",
+      "topic": "Physical Geography",
+      "division": "Junior Varsity",
+      "id": "2026-27-v280-geography-junior-varsity-qualifying_exam-02",
+      "format": "qualifying_exam",
+      "answer": "Ural Mountains",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "question": "Which mountain range is commonly used as part of the geographic boundary between Europe and Asia?",
+      "options": [
+        "Carpathians",
+        "Ural Mountains",
+        "Alps",
+        "Pyrenees"
+      ],
+      "answer_index": 1,
+      "sources": [
+        {
+          "title": "100 Geography Facts to Know!",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/100-Geography-Facts-to-Know.pdf#page=2",
+          "page": 2,
+          "fact": "Fact 50",
+          "source_id": "GF"
+        }
+      ],
+      "explanation": "The Ural Mountains are a conventional geographic boundary."
+    },
+    {
+      "subject": "Geography",
+      "topic": "Cultural Geography",
+      "division": "Junior Varsity",
+      "id": "2026-27-v280-geography-junior-varsity-buzzer-01",
+      "format": "buzzer",
+      "answer": "Calgary",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "clues": [
+        {
+          "text": "This Canadian city is located in Alberta.",
+          "sources": [
+            {
+              "title": "2026–27 Geography Bee Asia Study Guide, Set 2",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Geography-Question-Set-2-Asia.pdf#page=2",
+              "page": 2,
+              "fact": "US & Canada 5",
+              "source_id": "G2"
+            }
+          ]
+        },
+        {
+          "text": "It hosts the annual Stampede associated with rodeo events.",
+          "sources": [
+            {
+              "title": "2026–27 Geography Bee Asia Study Guide, Set 2",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Geography-Question-Set-2-Asia.pdf#page=2",
+              "page": 2,
+              "fact": "US & Canada 5",
+              "source_id": "G2"
+            }
+          ]
+        }
+      ],
+      "explanation": "Calgary hosts the Calgary Stampede in Alberta."
+    },
+    {
+      "subject": "Geography",
+      "topic": "Rivers & Lakes",
+      "division": "Junior Varsity",
+      "id": "2026-27-v280-geography-junior-varsity-buzzer-02",
+      "format": "buzzer",
+      "answer": "Mekong",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "clues": [
+        {
+          "text": "This river flows past Vientiane and Phnom Penh.",
+          "sources": [
+            {
+              "title": "100 Geography Facts to Know!",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/100-Geography-Facts-to-Know.pdf#page=2",
+              "page": 2,
+              "fact": "Fact 37",
+              "source_id": "GF"
+            }
+          ]
+        },
+        {
+          "text": "Name this major river of mainland Southeast Asia.",
+          "sources": [
+            {
+              "title": "100 Geography Facts to Know!",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/100-Geography-Facts-to-Know.pdf#page=2",
+              "page": 2,
+              "fact": "Fact 37",
+              "source_id": "GF"
+            }
+          ]
+        }
+      ],
+      "explanation": "The Mekong flows through mainland Southeast Asia."
+    },
+    {
+      "subject": "Geography",
+      "topic": "World Capitals & Urban Centers",
+      "division": "Varsity",
+      "id": "2026-27-v280-geography-varsity-qualifying_exam-01",
+      "format": "qualifying_exam",
+      "answer": "Gandhinagar",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "question": "Which planned city serves as the capital of Gujarat?",
+      "options": [
+        "Ahmedabad",
+        "Surat",
+        "Gandhinagar",
+        "Vadodara"
+      ],
+      "answer_index": 2,
+      "sources": [
+        {
+          "title": "IAC Asia Subject Study Guide 2: Regional Capitals",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2025/03/IAC-Asia-Subject-Study-Guide-2-Regional-Capitals.pdf#page=3",
+          "page": 3,
+          "fact": "Gujarat",
+          "source_id": "RC"
+        }
+      ],
+      "explanation": "Gandhinagar is the state capital of Gujarat."
+    },
+    {
+      "subject": "Geography",
+      "topic": "World Capitals & Urban Centers",
+      "division": "Varsity",
+      "id": "2026-27-v280-geography-varsity-qualifying_exam-02",
+      "format": "qualifying_exam",
+      "answer": "Bishkek",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "question": "Which city is the national capital of Kyrgyzstan?",
+      "options": [
+        "Ashgabat",
+        "Tashkent",
+        "Dushanbe",
+        "Bishkek"
+      ],
+      "answer_index": 3,
+      "sources": [
+        {
+          "title": "IAC Asia Subject Study Guide 1: National Capitals",
+          "url": "https://iacompetitionsasia.com/wp-content/uploads/2025/03/IAC-Asia-Subject-Study-Guide-1-National-Capitals.pdf#page=3",
+          "page": 3,
+          "fact": "Level 5: Kyrgyzstan",
+          "source_id": "NC"
+        }
+      ],
+      "explanation": "Bishkek is Kyrgyzstan's capital."
+    },
+    {
+      "subject": "Geography",
+      "topic": "Political Geography",
+      "division": "Varsity",
+      "id": "2026-27-v280-geography-varsity-buzzer-01",
+      "format": "buzzer",
+      "answer": "Haiti",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "clues": [
+        {
+          "text": "This Caribbean nation shares an island with the Dominican Republic.",
+          "sources": [
+            {
+              "title": "2026–27 Geography Bee Asia Study Guide, Set 2",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Geography-Question-Set-2-Asia.pdf#page=2",
+              "page": 2,
+              "fact": "Latin America 4",
+              "source_id": "G2"
+            }
+          ]
+        },
+        {
+          "text": "It occupies the western portion of Hispaniola.",
+          "sources": [
+            {
+              "title": "2026–27 Geography Bee Asia Study Guide, Set 2",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Geography-Question-Set-2-Asia.pdf#page=2",
+              "page": 2,
+              "fact": "Latin America 4",
+              "source_id": "G2"
+            }
+          ]
+        }
+      ],
+      "explanation": "Haiti lies in western Hispaniola."
+    },
+    {
+      "subject": "Geography",
+      "topic": "Physical Geography",
+      "division": "Varsity",
+      "id": "2026-27-v280-geography-varsity-buzzer-02",
+      "format": "buzzer",
+      "answer": "Cape of Good Hope",
+      "provenance": "BeeProject original fact-based practice; not an official IAC question; frequency not measured.",
+      "grounded": true,
+      "difficulty_estimate": "BeeProject editorial estimate, not official division calibration",
+      "clues": [
+        {
+          "text": "Mariners rounding southern Africa encounter this headland.",
+          "sources": [
+            {
+              "title": "100 Geography Facts to Know!",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/100-Geography-Facts-to-Know.pdf#page=2",
+              "page": 2,
+              "fact": "Fact 43",
+              "source_id": "GF"
+            }
+          ]
+        },
+        {
+          "text": "It is on the Cape Peninsula near Cape Town.",
+          "sources": [
+            {
+              "title": "100 Geography Facts to Know!",
+              "url": "https://iacompetitionsasia.com/wp-content/uploads/2021/11/100-Geography-Facts-to-Know.pdf#page=2",
+              "page": 2,
+              "fact": "Fact 43",
+              "source_id": "GF"
+            }
+          ]
+        }
+      ],
+      "explanation": "The Cape of Good Hope is a rocky headland on the Cape Peninsula."
     }
   ],
   "coverage_gaps": []
@@ -2539,7 +3629,7 @@ document.addEventListener('DOMContentLoaded', load);
     get('next-format').hidden = !get('next-question').hidden || !topicItems().some(q => q.format !== active.format);
     const result = skipped ? 'Answer revealed.' : correct ? 'Correct.' : 'Answer differs from the key.';
     const timing = buzzClue === null ? '' : ` You buzzed on clue ${buzzClue} of ${active.clues.length} after ${buzzSeconds} s.`;
-    get('feedback').textContent = `${result} Answer: ${active.answer}.${timing}`;
+    get('feedback').textContent = `${result} Answer: ${active.answer}.${timing}${active.explanation ? " " + active.explanation : ""}`;
     const refs = active.sources || active.clues.flatMap(clue => clue.sources);
     const unique = new Map(refs.map(ref => [`${ref.url}|${ref.fact}`, ref]));
     for (const ref of unique.values()) {
@@ -2548,7 +3638,7 @@ document.addEventListener('DOMContentLoaded', load);
       link.href = ref.url;
       link.target = '_blank';
       link.rel = 'noopener';
-      link.textContent = `${ref.title}, page ${ref.page}, fact ${ref.fact}`;
+      link.textContent = `${ref.title}, page ${ref.page}, ${ref.source_id ? ref.fact : "fact " + ref.fact}`;
       item.append(link);
       get('references').append(item);
     }
