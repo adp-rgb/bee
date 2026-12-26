@@ -6,6 +6,8 @@ on:
 
 jobs:
   build:
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -18,8 +20,8 @@ jobs:
 
       - name: Install dependencies & Build CSS
         run: |
-          npm install -D tailwindcss
-          npx tailwindcss -i ./src/input.css -o ./dist/output.css --minify
+          npm install --no-save --package-lock=false tailwindcss@3.4.17
+          npx --no-install tailwindcss --content "./index.html,./topics.html,./src/**/*.{html,js}" -i ./src/input.css -o ./dist/output.css --minify
 
       - name: Commit compiled CSS
         uses: stefanzweifel/git-auto-commit-action@v4

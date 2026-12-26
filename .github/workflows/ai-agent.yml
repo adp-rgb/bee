@@ -1,50 +1,30 @@
-name: AI Geography & Science Bee Agent
+# V2.8.1 owner-triggered validation. Never invoke the archived research agent.
+name: BeeProject Reviewed Bank Validation
 
 on:
-  schedule:
-    - cron: '0 0 * * *' # Runs every day at midnight UTC
-  workflow_dispatch: # Allows manual trigger anytime from GitHub UI
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
-  research-and-generate:
+  validate-reviewed-bank:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
-
+    timeout-minutes: 5
     steps:
-      - name: Checkout Repository
+      - name: Checkout reviewed source
         uses: actions/checkout@v4
         with:
-          fetch-depth: 0  # Fetch full history to avoid conflicts
-
+          persist-credentials: false
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-
-      - name: Install Dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements.txt
-
-      # Step 1: Update knowledge base taxonomy first
-      - name: Generate Knowledge Base
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python build_topics.py
-
-      # Step 2: Generate quizzes based on updated topics.json
-      - name: Run AI Research Agent
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python agent.py
-
-      # Step 3: Commit updated topics.json and quizzes.json back to repo
-      - name: Commit and Push updated files
-        run: |
-          git config --local user.email "action@github.com"
-          git config --local user.name "GitHub Action"
-          git add topics.json quizzes.json
-          git commit -m "Auto-update topics.json and quizzes.json [skip ci]" || exit 0
-          git pull --rebase origin main
-          git push origin main
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate reviewed bank offline
+        run: bash run_pipeline.sh
+      - name: Regression tests (no npm install)
+        run: node --test tests/test_mastery.cjs tests/test_integration.cjs tests/test_competition.cjs tests/test_revision.cjs tests/test_reports.cjs tests/test_planner.cjs tests/test_assessment.cjs tests/test_topics_safe.cjs
