@@ -10,4 +10,5 @@ python3 tests/test_content_quality.py
 python3 tests/verify_v281_baseline.py
 python3 tests/test_v281_integrity.py
 python3 tests/test_responsive_contract.py
+python3 tests/test_v290_integrity.py
 echo "Reviewed bank validated locally. No files committed, pushed, or deployed."

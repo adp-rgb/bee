@@ -306,6 +306,14 @@ html{scroll-padding-top:100px}.workspace-layout [id]{scroll-margin-top:12px}head
  #planner-panel .sp-milestones li{break-inside:avoid}
  #planner-panel h2{break-after:avoid}
 }
+</style><style id="preparation-css">
+.prep-stats,.prep-topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(185px,100%),1fr));gap:12px;min-width:0}
+.prep-topic{padding:14px;background:#0d2026;border:1px solid #36555c;border-radius:12px;min-width:0;overflow-wrap:anywhere}
+.prep-topic h3{font-weight:700;color:#a4efdc;margin:0 0 8px}.prep-topic p{font-size:.88rem;margin:5px 0}
+.prep-topic progress{display:block;width:100%;height:12px;margin-top:10px;accent-color:#76e2c8}
+.prep-actions{display:flex;flex-wrap:wrap;gap:10px}.prep-actions button{min-height:48px;min-width:0}
+#preparation-panel [hidden]{display:none!important}#preparation-panel .sp-stat strong{overflow-wrap:anywhere;font-size:clamp(1rem,2vw,1.45rem)}
+@media screen and (max-width:480px){.prep-stats,.prep-topics{grid-template-columns:1fr}.prep-actions{flex-direction:column}.prep-actions button{width:100%}}
 </style></head>
 <body class="bg-slate-900 text-slate-100 min-h-screen font-sans antialiased">
 
@@ -317,7 +325,7 @@ html{scroll-padding-top:100px}.workspace-layout [id]{scroll-margin-top:12px}head
         <div class="p-2 bg-amber-500 rounded-lg text-xl leading-none" aria-hidden="true">🐝</div>
         <div>
           <h1 class="text-lg sm:text-xl font-bold tracking-wide text-white leading-tight">Bee Prep</h1>
-          <p class="text-xs text-slate-400">Science &amp; Geography Training <span class="bee-release">V2.8.1</span></p>
+          <p class="text-xs text-slate-400">Science &amp; Geography Training <span class="bee-release">V2.9.0</span></p>
         </div>
       </div>
       <button data-act="settings" aria-controls="settings" aria-expanded="false" aria-label="Settings" class="sm:hidden btn !py-1.5"><svg class="bee-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M3.95631 10.5829L3.03254 9.07084C2.74505 8.60024 2.7389 8.00978 3.01652 7.5333L3.63533 6.47124C3.90953 6.00064 4.41721 5.71571 4.96162 5.7269L6.69131 5.76245C6.92616 5.76728 7.15379 5.68727 7.34333 5.54846C7.79531 5.21745 8.28334 4.93276 8.80042 4.70139C9.01191 4.60675 9.19222 4.45165 9.30469 4.24903L10.1203 2.77965C10.3847 2.30328 10.8865 2.00781 11.4312 2.00781H12.6937C13.2384 2.00781 13.7403 2.30329 14.0047 2.77966L14.8202 4.24902C14.9327 4.45165 15.113 4.60675 15.3245 4.70139C15.8416 4.93274 16.3296 5.2174 16.7815 5.54838C16.9711 5.68718 17.1987 5.76718 17.4336 5.76235L19.1634 5.72676C19.7078 5.71557 20.2155 6.00049 20.4897 6.47111L21.1085 7.53314C21.3862 8.00963 21.38 8.60009 21.0925 9.07068L20.1687 10.5828C20.0481 10.7803 20.002 11.0134 20.0235 11.2439C20.0707 11.7486 20.0707 12.267 20.0235 12.7717C20.002 13.0022 20.0481 13.2353 20.1687 13.4329L21.0924 14.9448C21.3799 15.4154 21.3861 16.0058 21.1084 16.4823L20.4896 17.5444C20.2154 18.015 19.7077 18.2999 19.1633 18.2887L17.4338 18.2531C17.1989 18.2483 16.9713 18.3283 16.7817 18.4671C16.3297 18.7982 15.8416 19.0829 15.3245 19.3142C15.113 19.4089 14.9327 19.564 14.8202 19.7666L14.0047 21.236C13.7403 21.7123 13.2384 22.0078 12.6937 22.0078H11.4312C10.8866 22.0078 10.3847 21.7123 10.1203 21.236L9.30468 19.7665C9.19222 19.5639 9.01191 19.4088 8.80042 19.3142C8.28329 19.0828 7.79519 18.798 7.34316 18.467C7.15362 18.3282 6.92597 18.2482 6.69111 18.253L4.96175 18.2886C4.41733 18.2998 3.90963 18.0148 3.63543 17.5442L3.01663 16.4822C2.739 16.0057 2.74515 15.4152 3.03264 14.9446L3.95631 13.4327C4.07699 13.2351 4.12309 13.002 4.10154 12.7715C4.05437 12.267 4.05438 11.7486 4.10154 11.244C4.12308 11.0135 4.07699 10.7805 3.95631 10.5829Z" stroke="currentColor" stroke-width="1.5"/><circle cx="12.0625" cy="12.0078" r="3.5" stroke="currentColor" stroke-width="1.5"/></svg></button>
@@ -332,7 +340,7 @@ html{scroll-padding-top:100px}.workspace-layout [id]{scroll-margin-top:12px}head
   </div>
 </header>
 
-<div class="workspace-layout"><aside id="bee-sidebar" class="workspace-sidebar" aria-label="Student workspace"><button id="bee-menu-toggle" type="button" aria-controls="bee-workspace-nav" aria-expanded="false" aria-label="Toggle workspace menu"><span class="mobile-menu-left"><span class="mobile-menu-lines" aria-hidden="true">☰</span><span id="bee-menu-label">Overview</span></span><span aria-hidden="true">▾</span></button><p class="workspace-kicker">LEARNING WORKSPACE</p><nav id="bee-workspace-nav" aria-label="Workspace navigation"><a href="#bee-main" data-work="overview">Overview</a><a href="#division-panel" data-work="qualifying">Qualifying practice</a><a href="#division-panel" data-work="buzzer">Solo buzzer</a><a href="#competition-panel" data-work="competition">Competition arena</a><a href="#bee-library" data-work="study">Study Hub</a><a href="#view-study" data-work="topics">Topic explorer</a><a href="#daily-revision-panel" data-work="daily-revision">Daily revision</a><a href="#division-setup" data-work="revision">Revision &amp; progress</a><a href="#mastery-panel" data-work="mastery">Topic mastery</a><a href="#reports-panel" data-work="reports">Reports</a><a href="#planner-panel" data-work="planner">Study planner</a><a href="#workspace-resources" data-work="resources">Official IAC resources</a></nav><p class="workspace-note">2026–27 IAC Asia<br>Science &amp; Geography</p></aside><main id="bee-main" tabindex="-1" class="bee-shell mx-auto px-3 sm:px-4 py-6 space-y-6">
+<div class="workspace-layout"><aside id="bee-sidebar" class="workspace-sidebar" aria-label="Student workspace"><button id="bee-menu-toggle" type="button" aria-controls="bee-workspace-nav" aria-expanded="false" aria-label="Toggle workspace menu"><span class="mobile-menu-left"><span class="mobile-menu-lines" aria-hidden="true">☰</span><span id="bee-menu-label">Overview</span></span><span aria-hidden="true">▾</span></button><p class="workspace-kicker">LEARNING WORKSPACE</p><nav id="bee-workspace-nav" aria-label="Workspace navigation"><a href="#bee-main" data-work="overview">Overview</a><a href="#division-panel" data-work="qualifying">Qualifying practice</a><a href="#division-panel" data-work="buzzer">Solo buzzer</a><a href="#competition-panel" data-work="competition">Competition arena</a><a href="#preparation-panel" data-work="preparation">Competition preparation</a><a href="#bee-library" data-work="study">Study Hub</a><a href="#view-study" data-work="topics">Topic explorer</a><a href="#daily-revision-panel" data-work="daily-revision">Daily revision</a><a href="#division-setup" data-work="revision">Revision &amp; progress</a><a href="#mastery-panel" data-work="mastery">Topic mastery</a><a href="#reports-panel" data-work="reports">Reports</a><a href="#planner-panel" data-work="planner">Study planner</a><a href="#workspace-resources" data-work="resources">Official IAC resources</a></nav><p class="workspace-note">2026–27 IAC Asia<br>Science &amp; Geography</p></aside><main id="bee-main" tabindex="-1" class="bee-shell mx-auto px-3 sm:px-4 py-6 space-y-6">
   <h1 id="workspace-page-title" class="workspace-page-title" hidden tabindex="-1"></h1><section class="bee-hero" aria-labelledby="bee-hero-title">
     <p class="season">2026–27 IAC Asia · Science &amp; Geography</p>
     <h2 id="bee-hero-title">Your student workspace</h2>
@@ -348,6 +356,7 @@ html{scroll-padding-top:100px}.workspace-layout [id]{scroll-margin-top:12px}head
       <a href="#division-panel" id="bee-buzzer"><svg class="bee-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M5.22576 11.3294L12.224 2.34651C12.7713 1.64397 13.7972 2.08124 13.7972 3.01707V9.96994C13.7972 10.5305 14.1995 10.985 14.6958 10.985H18.0996C18.8729 10.985 19.2851 12.0149 18.7742 12.6706L11.776 21.6535C11.2287 22.356 10.2028 21.9188 10.2028 20.9829V14.0301C10.2028 13.4695 9.80048 13.015 9.3042 13.015H5.90035C5.12711 13.015 4.71494 11.9851 5.22576 11.3294Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg><span>Solo buzzer</span><small>Reveal clues one at a time and buzz when you know the answer.</small></a>
       <a href="#competition-panel" id="bee-competition"><span aria-hidden="true">⚡</span>Competition arena<small>Timed tossups and practice rivals</small></a>
       <a href="#daily-revision-panel" id="bee-daily-revision"><span aria-hidden="true">↻</span>Daily revision<small>Spaced review and personalized study plans</small></a>
+      <a href="#preparation-panel" id="bee-preparation"><span aria-hidden="true">▦</span>Competition preparation<small>Readiness, topic coverage and focused challenges</small></a>
       <a href="#planner-panel" id="bee-planner"><span aria-hidden="true">▦</span>Study planner<small>Daily schedule and competition preparation</small></a>
       <a href="#reports-panel" id="bee-reports"><span aria-hidden="true">▤</span>Performance reports<small>Learning trends and progress backup</small></a>
     </nav>
@@ -428,6 +437,35 @@ html{scroll-padding-top:100px}.workspace-layout [id]{scroll-margin-top:12px}head
       <p>Spaced recall is the percentage correct on completed due attempts following a correct answer, including self-rated flashcards; it is an observed practice indicator, not a prediction of memory or exam performance. Earlier mastery history is bounded and earlier division snapshots may lack timestamps. Competition arena scores remain session-only. Main-bank and division IDs stay separate. No account or cloud service is needed.</p>
     </details>
   </div>
+</section>
+
+<section id="preparation-panel" class="sp-panel" data-workspace-hidden aria-labelledby="prep-heading">
+ <div class="sp-card">
+  <div class="sp-head"><h2 id="prep-heading">Competition readiness</h2><button class="sp-button" id="prep-refresh" type="button">Refresh</button></div>
+  <div class="sp-config">
+   <label>Question bank<select id="prep-scope"><option value="main">General bank</option><option>Elementary</option><option>Middle School</option><option>Junior Varsity</option><option>Varsity</option></select></label>
+   <label>Subject<select id="prep-subject"><option>Science</option><option>Geography</option></select></label>
+  </div>
+  <div id="prep-stats" class="prep-stats" aria-label="Readiness indicators"></div>
+  <p id="prep-status" role="status" class="sp-muted"></p>
+  <p id="prep-formats"></p>
+  <p class="sp-muted">Independent study indicator, not a qualification prediction or official syllabus measure. Counts are bank entries by stable ID, including legacy duplicate prompts. Skips count as not correct when recorded. Arena results remain in Reports and do not change this practice indicator. Source counts include structured study-guide locators only; older links without locators are not counted. Not independent fact or rights certification.</p>
+ </div>
+ <div class="sp-card">
+  <h2>Progressive practice</h2>
+  <div class="sp-config">
+   <label>Training stage<select id="prep-stage"><option value="coverage">1 · Build coverage (new)</option><option value="weak">2 · Weak-topic challenge (missed or due)</option><option value="recall">3 · Strengthen recall (previously correct)</option></select></label>
+   <label>Practice format<select id="prep-format"><option value="auto">Recommended format</option><option value="qualifying_exam">Qualifying practice</option><option value="buzzer">Solo buzzer</option></select></label>
+  </div>
+  <p class="sp-muted">Stages reflect your learning evidence, not official difficulty ratings. General sets use multiple choice; division sets keep one eligible format. Timed practice is available in the existing arena.</p>
+  <p id="prep-next" role="status"></p>
+  <div class="prep-actions"><button class="sp-primary sp-button" id="prep-start" type="button" disabled>Start practice</button><button class="sp-button" id="prep-arena" type="button" disabled>Open competition arena</button></div>
+ </div>
+ <div class="sp-card">
+  <h2>Topic coverage</h2>
+  <p class="sp-muted">Topics with review needed appear first, then least-covered topics. Existing question banks are unchanged.</p>
+  <div class="prep-topics" id="prep-topics"></div>
+ </div>
 </section>
 
 <section id="planner-panel" class="sp-panel" data-workspace-hidden aria-labelledby="sp-heading">
@@ -621,7 +659,7 @@ html{scroll-padding-top:100px}.workspace-layout [id]{scroll-margin-top:12px}head
 
   <section id="settings" class="hidden card" aria-label="Settings">
     <h2 class="font-bold text-white mb-4">⚙️ Dataset & Progress</h2>
-    <p class="text-xs text-slate-400 mb-3">V2.8.1: 360 main-bank entries and 80 division practice entries. The 92 additions are original practice with official study-guide references, not official IAC questions. Historical frequency has not been measured.</p>
+    <p class="text-xs text-slate-400 mb-3">V2.9.0: 360 main-bank entries and 80 division practice entries. The 92 additions are original practice with official study-guide references, not official IAC questions. Historical frequency has not been measured.</p>
     <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm">
       <div class="bg-slate-900 p-4 rounded-xl border border-slate-800"><span class="text-slate-400 block text-xs mb-1">Unique / total entries</span><span id="st-total" class="text-2xl font-bold">0</span></div>
       <div class="bg-slate-900 p-4 rounded-xl border border-slate-800"><span class="text-slate-400 block text-xs mb-1">Geography / Science (unique)</span><span id="st-split" class="text-2xl font-bold">0 / 0</span></div>
@@ -738,7 +776,7 @@ async function load() {
     if (!ALL.length) throw new Error('No valid questions found in quizzes.json');
     renderHome(); renderSettings(); showStudy(ALL[0].topic);
     switchTab(document.querySelector('.workspace-layout')?.dataset.page === 'topics' ? 'study' : 'quizzes');
-    window.BeeAdaptive?.refresh();window.BeeCompetition?.refresh();window.BeeRevision?.refresh();window.BeeReports?.refresh();window.BeePlanner?.refresh();
+    window.BeeAdaptive?.refresh();window.BeeCompetition?.refresh();window.BeeRevision?.refresh();window.BeeReports?.refresh();window.BeePlanner?.refresh();window.BeePreparation?.refresh();
   } catch (e) {
     $('err-msg').textContent = 'Could not load questions: ' + e.message + '. Serve the site over http(s) (e.g. GitHub Pages) with quizzes.json next to index.html.';
     $('err').classList.remove('hidden');
@@ -3903,13 +3941,13 @@ SOFTWARE.
 const layout=document.querySelector('.workspace-layout'), main=by('bee-main'), title=by('workspace-page-title');
 const overview=[...main.querySelectorAll(':scope > .bee-hero,:scope > .workspace-overview,:scope > .workspace-subjects,:scope > .bee-mode-section')];
 const panel=by('division-panel'), resources=by('workspace-resources'), library=by('bee-library'), quizzes=by('view-quizzes'), topics=by('view-study');
-const names={overview:'Overview',qualifying:'Qualifying practice',buzzer:'Solo buzzer',revision:'Revision & progress','daily-revision':'Daily revision',mastery:'Topic mastery',reports:'Reports',planner:'Study planner',competition:'Competition arena',study:'Study Hub',topics:'Topic explorer',resources:'Official IAC resources'};
+const names={overview:'Overview',qualifying:'Qualifying practice',buzzer:'Solo buzzer',revision:'Revision & progress','daily-revision':'Daily revision',mastery:'Topic mastery',reports:'Reports',planner:'Study planner',preparation:'Competition preparation',competition:'Competition arena',study:'Study Hub',topics:'Topic explorer',resources:'Official IAC resources'};
 let page='overview';
 function show(el,on){el.toggleAttribute('data-workspace-hidden',!on);}
-function navigate(next,{focus=true,mode=true}={}){if(!names[next])return;if(page==='competition'&&next!=='competition')window.BeeCompetition?.leave();page=next;layout.dataset.page=next;const practice=['qualifying','buzzer','revision'].includes(next);overview.forEach(el=>show(el,next==='overview'));show(panel,practice);show(resources,next==='resources');show(library,next==='study');show(quizzes,next==='study');show(topics,next==='topics');show(by('mastery-panel'),next==='mastery');show(by('daily-revision-panel'),next==='daily-revision');show(by('reports-panel'),next==='reports');show(by('planner-panel'),next==='planner');show(by('competition-panel'),next==='competition');if(next==='competition')window.BeeCompetition?.enter();if(practice){panel.open=true;if(mode&&next!=='revision'){const sel=by('division-mode');sel.value=next==='buzzer'?'buzzer':'qualifying_exam';sel.dispatchEvent(new Event('change',{bubbles:true}));}}if(next==='resources')resources.open=true;if(next==='study'||next==='topics')switchTab(next==='topics'?'study':'quizzes');title.hidden=next==='overview';title.textContent=names[next];document.querySelectorAll('.workspace-sidebar [data-work]').forEach(a=>{if(a.dataset.work===next)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});window.BeeMobileMenu?.sync();if(focus){window.scrollTo(0,0);(next==='overview'?main:title).focus({preventScroll:true});}}
+function navigate(next,{focus=true,mode=true}={}){if(!names[next])return;if(page==='competition'&&next!=='competition')window.BeeCompetition?.leave();page=next;layout.dataset.page=next;const practice=['qualifying','buzzer','revision'].includes(next);overview.forEach(el=>show(el,next==='overview'));show(panel,practice);show(resources,next==='resources');show(library,next==='study');show(quizzes,next==='study');show(topics,next==='topics');show(by('mastery-panel'),next==='mastery');show(by('daily-revision-panel'),next==='daily-revision');show(by('reports-panel'),next==='reports');show(by('planner-panel'),next==='planner');show(by('preparation-panel'),next==='preparation');show(by('competition-panel'),next==='competition');if(next==='competition')window.BeeCompetition?.enter();if(practice){panel.open=true;if(mode&&next!=='revision'){const sel=by('division-mode');sel.value=next==='buzzer'?'buzzer':'qualifying_exam';sel.dispatchEvent(new Event('change',{bubbles:true}));}}if(next==='resources')resources.open=true;if(next==='study'||next==='topics')switchTab(next==='topics'?'study':'quizzes');title.hidden=next==='overview';title.textContent=names[next];document.querySelectorAll('.workspace-sidebar [data-work]').forEach(a=>{if(a.dataset.work===next)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});window.BeeMobileMenu?.sync();if(focus){window.scrollTo(0,0);(next==='overview'?main:title).focus({preventScroll:true});}}
 function currentMode(){return by('division-mode').value==='buzzer'?'buzzer':'qualifying';}
 document.querySelectorAll('.workspace-sidebar [data-work]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();navigate(a.dataset.work);}));
-for(const [selector,target] of [['.bee-primary',null],['#bee-qualifying','qualifying'],['#bee-buzzer','buzzer'],['#bee-competition','competition'],['#bee-daily-revision','daily-revision'],['#bee-reports','reports'],['#bee-planner','planner'],['.bee-secondary-link a','study']])document.querySelector(selector).addEventListener('click',e=>{e.preventDefault();navigate(target||currentMode());});
+for(const [selector,target] of [['.bee-primary',null],['#bee-qualifying','qualifying'],['#bee-buzzer','buzzer'],['#bee-competition','competition'],['#bee-daily-revision','daily-revision'],['#bee-reports','reports'],['#bee-planner','planner'],['#bee-preparation','preparation'],['.bee-secondary-link a','study']])document.querySelector(selector).addEventListener('click',e=>{e.preventDefault();navigate(target||currentMode());});
 document.querySelectorAll('.workspace-subjects [data-subject]').forEach(b=>b.addEventListener('click',()=>{const sel=by('division-subject'),opt=[...sel.options].find(o=>o.value.toLowerCase()===b.dataset.subject.toLowerCase());if(opt){sel.value=opt.value;sel.dispatchEvent(new Event('change',{bubbles:true}));}navigate(currentMode());}));
 by('division-mode').addEventListener('change',()=>{if(page==='qualifying'||page==='buzzer')navigate(currentMode(),{focus:false,mode:false});});
 // Topic practice uses the existing quiz engine; reveal its workspace before delegated action runs.
@@ -4927,6 +4965,102 @@ if(header&&typeof ResizeObserver!=='undefined')new ResizeObserver(size).observe(
 window.addEventListener('resize',size);
 window.BeeMobileMenu={sync};
 sync();size();
+})();
+</script>
+<script id="preparation-core">
+(() => {
+'use strict';
+// Read-only analysis of the accepted bank and existing local learning records.
+const C=globalThis.BeeMasteryCore,R=globalThis.BeeRevisionCore;
+const SCOPES=['main','Elementary','Middle School','Junior Varsity','Varsity'];
+const SUBJECTS=['Science','Geography'];
+const formatName=f=>f==='buzzer'?'Solo buzzer':f==='qualifying_exam'?'Qualifying practice':'Multiple choice';
+const allowedRef=r=>r&&typeof r.url==='string'&&/^https:\/\/iacompetitionsasia\.com\//.test(r.url)&&typeof r.source_id==='string'&&typeof r.page==='number'&&r.page>0;
+function references(q){return [...(Array.isArray(q.source_refs)?q.source_refs:[]),...(Array.isArray(q.sources)?q.sources:[]),...(Array.isArray(q.clues)?q.clues.flatMap(c=>Array.isArray(c.sources)?c.sources:[]):[])].filter(allowedRef);}
+function analyze({main=[],division=[],scope,subject,mastery={},revision={},legacy={},missed=new Set(),now=Date.now()}){
+ if(!SCOPES.includes(scope)||!SUBJECTS.includes(subject))return null;
+ const items=R.catalog(main,division,scope,subject);
+ const revisionRows=R.analyze(items,revision,mastery,legacy,missed,now).rows;
+ const rows=revisionRows.map(q=>({...q,e:C.evidence(q,mastery,legacy)||(q.r?{last:q.r.last,score:q.r.last==='correct'?1:0}:null),ref:references(q.raw).length>0}));
+ const topics=Array.from(new Set(rows.map(q=>q.topic))).map(topic=>{
+  const group=rows.filter(q=>q.topic===topic), seen=group.filter(q=>q.e);
+  return {topic,available:group.length,seen:seen.length,correct:seen.filter(q=>q.e.last==='correct').length,
+   weak:group.filter(q=>['missed','previous','due'].includes(q.status)).length,referenced:group.filter(q=>q.ref).length,
+   score:seen.length?Math.round(100*seen.reduce((total,q)=>total+q.e.score,0)/seen.length):null};
+ }).sort((a,b)=>b.weak-a.weak||a.seen/a.available-b.seen/b.available||a.topic.localeCompare(b.topic));
+ const seen=rows.filter(q=>q.e), n=seen.length, total=rows.length;
+ const accuracy=n?Math.round(100*seen.filter(q=>q.e.last==='correct').length/n):null;
+ const coverage=total?Math.round(n*100/total):null;
+ const readiness=n>=5&&n/total>=.25?Math.round(.6*accuracy+.4*coverage):null;
+ return {scope,subject,rows,topics,available:total,seen:n,coverage,accuracy,readiness,
+  referenced:rows.filter(q=>q.ref).length,weak:rows.filter(q=>['missed','previous','due'].includes(q.status)).length,
+  formats:Object.fromEntries(['quiz','qualifying_exam','buzzer'].map(f=>[f,rows.filter(q=>q.format===f).length]))};
+}
+function plan(a,stage,requestedFormat='auto',limit=5){
+ if(!a||!['coverage','weak','recall'].includes(stage)||!['auto','quiz','qualifying_exam','buzzer'].includes(requestedFormat))return [];
+ const matches=q=>stage==='coverage'?q.status==='new'&&!q.e:stage==='weak'?['missed','due','previous'].includes(q.status):q.status==='scheduled'&&q.e?.last==='correct';
+ const priority={missed:0,previous:1,due:2,new:3,scheduled:4};
+ const eligible=a.rows.filter(q=>matches(q)&&(requestedFormat==='auto'||q.format===requestedFormat));
+ const topicOrder=new Map(a.topics.map((t,i)=>[t.topic,i]));
+ eligible.sort((x,y)=>priority[x.status]-priority[y.status]||(topicOrder.get(x.topic)-topicOrder.get(y.topic))||
+  (x.e?.score??0)-(y.e?.score??0)||String(x.id).localeCompare(String(y.id),'en',{numeric:true}));
+ if(!eligible.length)return [];
+ const first=eligible[0], unique=new Set();
+ // One bank, subject and format per session; weak-topic challenges use one topic.
+ return eligible.filter(q=>q.format===first.format&&(stage!=='weak'||q.topic===first.topic))
+  .filter(q=>{const k=q.bank==='main'?q.hk??q.id:q.id;if(unique.has(k))return false;unique.add(k);return true;})
+  .slice(0,Number.isInteger(limit)?Math.max(1,Math.min(5,limit)):5);
+}
+globalThis.BeePreparationCore={analyze,plan,references,SCOPES,SUBJECTS,formatName};
+})();
+</script>
+<script id="preparation-ui">
+(() => {
+'use strict';
+const C=window.BeePreparationCore, D=window.BeeAdaptiveDivision, E=id=>document.getElementById('prep-'+id),panel=document.getElementById('preparation-panel');
+const node=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n;};
+const stat=(label,value)=>{const n=node('div',undefined,'sp-stat');n.append(node('span',label),node('strong',String(value)));return n;};
+let current=null,planned=[],busy=false;
+function render(){
+ if(panel.hasAttribute('data-workspace-hidden')||busy)return;
+ const scope=E('scope').value,subject=E('subject').value,stage=E('stage').value;
+ E('format').disabled=scope==='main';
+ const a=C.analyze({main:ALL,division:D.catalog(),scope,subject,mastery:window.BeeAdaptive?.snapshot()?.records||{},
+  revision:window.BeeRevision?.snapshot()?.records||{},legacy:D.legacy(),missed:new Set(store.get().missed||[])});
+ current=a;
+ if(!a){E('start').disabled=true;return;}
+ const format=scope==='main'?'quiz':E('format').value;
+ planned=C.plan(a,stage,format,Math.min(5,COUNT()));
+ E('stats').replaceChildren(stat('Bank entries tried',a.seen+' / '+a.available),stat('Latest-answer accuracy',a.accuracy===null?'—':a.accuracy+'%'),
+  stat('Practice readiness',a.readiness===null?'Limited evidence':a.readiness+'/100'),stat('Registered study-guide references',a.referenced+' / '+a.available));
+ E('status').textContent=!a.available?'No matching questions loaded. Retry the general bank from Study Hub.':a.readiness===null?'Readiness needs at least 5 tried entries and 25% bank coverage.':'Readiness combines 60% latest-answer accuracy and 40% bank-entry coverage.';
+ const arena=window.BeeCompetitionCore.pool(ALL,D.catalog(),subject,scope==='main'?'general':scope);
+ E('formats').textContent=scope==='main'?a.formats.quiz+' general multiple-choice entries · '+arena.length+' distinct eligible arena tossups. General bank is not division-rated.':a.formats.qualifying_exam+' qualifying entries · '+a.formats.buzzer+' buzzer entries · '+arena.length+' distinct eligible arena tossups.';
+ E('topics').replaceChildren(...a.topics.map(t=>{
+  const card=node('article',undefined,'prep-topic');
+  card.append(node('h3',t.topic),node('p',t.seen+' / '+t.available+' entries tried · '+(t.score===null?'No mastery evidence':t.score+'% recent recall')),
+   node('p',t.weak+' review needed · '+t.referenced+' with recorded references','sp-muted'));
+  const bar=node('progress');bar.max=t.available;bar.value=t.seen;bar.setAttribute('aria-label',t.topic+' entries tried');card.append(bar);return card;
+ }));
+ E('next').textContent=planned.length?planned.length+' '+C.formatName(planned[0].format).toLowerCase()+' question'+(planned.length===1?'':'s')+' · '+(stage==='weak'?planned[0].topic:'selected subject and bank'):'No matching set. Choose another stage, bank or format.';
+ E('start').disabled=!planned.length;E('start').textContent=planned.length?'Start '+planned.length+'-question set':'No set available';
+ E('arena').disabled=!arena.length;
+}
+function launch(){
+ if(busy)return;render();if(!planned.length)return;
+ const first=planned[0],items=planned.slice(),scope=current.scope,subject=current.subject;
+ busy=true;
+ try{
+  if(scope==='main'){document.querySelector('[data-work="study"]').click();start(items.map(q=>q.raw),subject+' • Competition preparation','quiz',true);}
+  else{document.querySelector('[data-work="'+(first.format==='buzzer'?'buzzer':'qualifying')+'"]').click();D.start(scope,subject,'',first.format,items.map(q=>q.id));}
+ }finally{busy=false;}
+}
+for(const id of ['scope','subject','stage','format'])E(id).addEventListener('change',render);
+E('refresh').addEventListener('click',render);E('start').addEventListener('click',launch);
+E('arena').addEventListener('click',()=>{render();if(!current||E('arena').disabled)return;document.querySelector('[data-work="competition"]').click();const scope=document.getElementById('comp-scope'),subject=document.getElementById('comp-subject');scope.value=current.scope==='main'?'general':current.scope;subject.value=current.subject;scope.dispatchEvent(new Event('change',{bubbles:true}));subject.dispatchEvent(new Event('change',{bubbles:true}));});
+new MutationObserver(render).observe(panel,{attributes:true,attributeFilter:['data-workspace-hidden']});
+window.addEventListener('focus',render);window.addEventListener('storage',render);
+window.BeePreparation={refresh:render,snapshot:()=>current,planned:()=>planned.slice()};
 })();
 </script>
 </body>
