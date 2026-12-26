@@ -1,0 +1,63 @@
+# subject then five groups of six (standard, high-frequency, flashcards, good-to-know, practice-specific); source|page|locator format
+Science
+Mathematics|SF|10|Fact 178|A circular tabletop has radius 3 cm. What is its area in square centimetres?|9π|3π|6π|18π|Area is π times the square of the radius, giving 9π.
+Computer Science|S2|2|Computer Science 2|A digital sensor stores one of two states, 0 or 1. What is this single unit of information called?|Bit|Byte|Pixel|File|A bit represents a binary digit, either zero or one.
+Physics|SF|10|Fact 168|Two carts have equal masses. One moves at twice the speed of the other. How does its momentum magnitude compare?|Twice as large|Four times as large|Half as large|The same|Momentum is mass multiplied by velocity; at fixed mass, doubling speed doubles the magnitude.
+Earth Science|S2|2|Earth Science 9|Sediment accumulates where a river slows as it enters a lake, gradually producing a new landform. What is it?|Delta|Fault|Dune|Trench|Deposited river sediment can build a delta at a river mouth.
+Astronomy|S2|1|Astronomy 3|A probe travelling outward past Mars encounters the main asteroid belt before reaching which planet?|Jupiter|Saturn|Neptune|Earth|The main belt lies in the region between Mars and Jupiter.
+Chemistry|S2|2|Chemistry 4|A student pours muddy water through paper that retains the suspended particles. Which separation method is this?|Filtration|Evaporation|Chromatography|Distillation|Filtration uses a porous barrier to separate suspended solids from a fluid.
+Biology|S1|1|Biology & Anatomy 5|Food leaving the stomach first enters which long digestive organ before reaching the large intestine?|Small intestine|Esophagus|Pancreas|Liver|The small intestine connects the stomach to the large intestine.
+Physics|S1|2|Physics 2|A book slides to a stop on a desk even though the desk is level. Which force most directly opposes the sliding?|Friction|Buoyancy|Tension|Electrostatic attraction|Friction opposes relative motion between contacting surfaces.
+Astronomy|S2|1|Astronomy 4|Which object is a cloud of interstellar material rather than a single planet or star?|Nebula|Comet nucleus|White dwarf|Rocky planet|A nebula contains gas, dust, or both in interstellar space.
+Chemistry|S2|2|Chemistry 2|During a redox reaction, an atom loses an electron. What happened to that atom?|Oxidation|Reduction|Condensation|Neutralization|Loss of electrons is oxidation.
+Mathematics|S2|2|Mathematics 2|A fair six-sided die is rolled once. What is the chance of rolling a 2 or a 5?|1/3|1/6|1/2|2/3|Two of the six equally likely outcomes meet the condition.
+Computer Science|S1|2|Computer Science 1|A raster image is magnified until its individual colored squares are visible. What are those image units?|Pixels|Vectors|Bits per second|Frequencies|A raster image is represented as an array of pixels.
+Mathematics|SF|10|Fact 183|What mathematical notation expresses the product 4 × 3 × 2 × 1?|4!|4²|√4|2⁴|Four factorial is the product of the positive integers up to four.
+Computer Science|S2|2|Computer Science 1|A phone sends audio wirelessly to nearby earbuds without a cable. Which short-range technology is commonly used?|Bluetooth|Ethernet|HDMI|USB|Bluetooth supports short-range wireless communication between compatible devices.
+Physics|SF|9|Fact 165|Which SI base unit is used to express mass, not force?|Kilogram|Newton|Joule|Pascal|The kilogram is the SI base unit for mass.
+Earth Science|S1|2|Earth Science 2|An aircraft uses a narrow band of fast upper-atmosphere winds to shorten its flight time. What is that band?|Jet stream|Ocean current|Tidal bore|Sea breeze|Jet streams are fast-moving currents of air high in the atmosphere.
+Biology|S2|1|Biology & Anatomy 4|Which green plant pigment participates in capturing energy from light?|Chlorophyll|Melanin|Hemoglobin|Keratin|Chlorophyll absorbs light used in photosynthesis.
+Chemistry|SF|6|Fact 94|Dry ice changes directly from solid to gas. Which process is illustrated?|Sublimation|Melting|Freezing|Condensation|Sublimation bypasses the liquid phase.
+Mathematics|S2|2|Mathematics 3|After joining the ends of a paper strip with one half-twist, what surface results?|Möbius strip|Sphere|Cylinder|Cone|A Möbius strip has one continuous side and one boundary edge.
+Biology|S2|1|Biology & Anatomy 2|Which gland in the neck is especially associated with regulation of metabolism?|Thyroid|Adrenal|Pancreas|Pituitary|The thyroid produces hormones that help regulate metabolic activity.
+Astronomy|S1|1|Astronomy 5|A mission carrying the name Chang'e belongs to which country's lunar exploration program?|China|Japan|India|Russia|Chang'e is the name of China's lunar mission series.
+Physics|SF|9|Fact 160|A long bar rests across a fulcrum and is used to raise a heavy object. Which simple machine is the bar acting as?|Lever|Pulley|Wedge|Screw|A lever pivots about a fulcrum, allowing a force to be applied at a distance.
+Chemistry|SF|5|Fact 82|A manufacturer mixes copper and zinc to make brass. To which class of materials does brass belong?|Alloy|Pure element|Noble gas|Ceramic|An alloy combines elements, at least one of which is a metal.
+Earth Science|SF|8|Fact 134|Which type of seismic body wave cannot propagate through the liquid outer core?|S wave|P wave|Both P and S waves|Neither P nor S waves|Shear or S waves cannot travel through liquids.
+Physics|SF|6|Fact 95|A force of 12 N is spread evenly over 3 m². What pressure does it produce?|4 Pa|36 Pa|15 Pa|9 Pa|Pressure equals force divided by area, so 12 ÷ 3 = 4 Pa.
+Chemistry|S1|1|Chemistry 2|A sample has mass 20 g and volume 5 cm³. What is its density?|4 g/cm³|100 g/cm³|25 g/cm³|15 g/cm³|Density is mass divided by volume.
+Mathematics|SF|10|Fact 177|Which term describes a rectangular arrangement of numbers with rows and columns used in algebra?|Matrix|Scalar|Prime number|Ray|A matrix organizes entries into rows and columns.
+Biology|SF|1|Fact 8|Which process reduces chromosome number during the formation of reproductive cells?|Meiosis|Mitosis|Respiration|Transpiration|Meiosis reduces chromosome number, producing haploid cells.
+Astronomy|S1|1|Astronomy 2|An observer tracks a famous periodic comet that returns roughly every three quarters of a century. Which comet is it?|Halley's Comet|Hale-Bopp|Encke's Comet|Hyakutake|Halley's Comet returns at intervals of about 75–76 years.
+Earth Science|S2|2|Earth Science 7|A molecule consists of three oxygen atoms bound together. Which substance is it?|Ozone|Water|Methane|Nitrogen|Ozone has the molecular formula O₃.
+Geography
+World Capitals & Urban Centers|G2|2|Europe 5|A visitor plans to explore the Rijksmuseum. In which Dutch city should they reserve accommodation?|Amsterdam|Rotterdam|Utrecht|The Hague|The Rijksmuseum is located in Amsterdam.
+Straits & Canals|GF|2|Fact 42|A ship leaves the Mediterranean for the Atlantic through the narrow passage beside southern Spain. Which passage is it?|Strait of Gibraltar|Strait of Hormuz|Bosporus|Cook Strait|The Strait of Gibraltar connects the Atlantic Ocean and Mediterranean Sea.
+Islands & Archipelagos|G1|1|Asia 5|A trip visits Indonesian, Malaysian and Bruneian territory without leaving the same island. Which island is this?|Borneo|Java|Luzon|Sumatra|Borneo is divided among Indonesia, Malaysia and Brunei.
+Mountains & Volcanoes|G2|2|Europe 6|A mountain expedition photographs the Matterhorn from the Italian side. Which country shares its border at the peak?|Switzerland|Austria|France|Germany|The Matterhorn sits on the border between Italy and Switzerland.
+Cultural Geography|G1|2|US & Canada 1|A Mardi Gras itinerary focuses on a Louisiana city known for its celebrations. Which city?|New Orleans|Baton Rouge|Houston|Savannah|New Orleans is famous for its Mardi Gras festivities.
+Rivers & Lakes|G2|1|Asia 9|A map of Baghdad shows which major river running through the city?|Tigris|Euphrates|Jordan|Nile|Baghdad lies on the Tigris.
+World Capitals & Urban Centers|NC|2|Level 2: Canada|A Canadian civics trip visits the federal capital rather than the country's largest city. Where is it going?|Ottawa|Toronto|Vancouver|Montreal|Ottawa is Canada's federal capital.
+Straits & Canals|GF|2|Fact 34|Which artificial waterway lets a vessel pass between the Red Sea and the Mediterranean without circling Africa?|Suez Canal|Panama Canal|Kiel Canal|Corinth Canal|The Suez Canal links those two seas.
+Rivers & Lakes|G1|1|Asia 10|A limnology team wants to study the world's deepest freshwater lake. Which destination should it choose?|Lake Baikal|Lake Victoria|Lake Geneva|Lake Erie|Lake Baikal in Siberia is the deepest lake in the world.
+Physical Geography|GF|3|Fact 54|Which desert lies on the Pacific side of northern Chile?|Atacama|Kalahari|Thar|Gobi|The Atacama occupies a long dry region in northern Chile.
+Islands & Archipelagos|GF|1|Fact 8|A researcher requests a permit from Ecuador for work on a Pacific island group. Which group is the likely destination?|Galápagos|Canary Islands|Azores|Falkland Islands|The Galápagos Islands are part of Ecuador.
+World Capitals & Urban Centers|NC|2|Level 2: Australia|Which purpose-built Australian capital is distinct from both Sydney and Melbourne?|Canberra|Perth|Adelaide|Hobart|Canberra is the national capital of Australia.
+World Capitals & Urban Centers|NC|3|Level 5: Oman|Which city is the national capital of Oman?|Muscat|Doha|Kuwait City|Manama|Muscat is Oman's capital.
+Islands & Archipelagos|GF|1|Fact 7|Sapporo is a major city on which Japanese island?|Hokkaido|Shikoku|Kyushu|Okinawa|Sapporo is located on Hokkaido.
+World Capitals & Urban Centers|RC|4|California|Which city is the state capital of California, rather than Los Angeles?|Sacramento|San Diego|San Francisco|Fresno|California's seat of state government is Sacramento.
+Cultural Geography|G2|2|Latin America 3|From which Caribbean country did reggae develop?|Jamaica|Barbados|Cuba|Grenada|Reggae developed in Jamaica.
+Rivers & Lakes|GF|2|Fact 31|The Volga drains into which inland sea?|Caspian Sea|Black Sea|Baltic Sea|North Sea|The Volga empties into the Caspian Sea.
+World Capitals & Urban Centers|NC|3|Level 5: Laos|Which city is the capital of Laos?|Vientiane|Hanoi|Phnom Penh|Naypyidaw|Vientiane is the capital of Laos.
+Cultural Geography|GF|4|Fact 95|Which country's national flag depicts Angkor Wat?|Cambodia|Thailand|Vietnam|Laos|The temple complex Angkor Wat is represented on Cambodia's flag.
+World Capitals & Urban Centers|RC|3|Goa|A quiz card asks for the seat of Goa's state government. What should be written on the reverse?|Panaji|Mumbai|Jaipur|Patna|Panaji is the capital of Goa.
+Physical Geography|G2|1|Oceania 1|A traveler looking for Bondi Beach should head toward which Australian city?|Sydney|Brisbane|Darwin|Adelaide|Bondi Beach is in Sydney.
+World Capitals & Urban Centers|RC|1|Sichuan|Which city serves as the provincial capital of Sichuan?|Chengdu|Wuhan|Nanjing|Hangzhou|Chengdu is the capital of Sichuan province.
+Cultural Geography|G1|1|Asia 6|A heritage tour includes Hagia Sophia. In which city does the tour stop?|Istanbul|Ankara|Izmir|Athens|Hagia Sophia stands in Istanbul.
+Physical Geography|GF|4|Fact 97|Old Faithful is a geyser located within which United States national park?|Yellowstone|Yosemite|Zion|Everglades|Old Faithful is one of Yellowstone's geothermal features.
+World Capitals & Urban Centers|NC|3|Level 4: Cambodia|A flight to Cambodia's national capital has which city as its destination?|Phnom Penh|Siem Reap|Battambang|Sihanoukville|Phnom Penh is Cambodia's capital.
+Rivers & Lakes|G1|1|Europe 2|Which major river would a boat navigating through Vienna be on?|Danube|Rhine|Seine|Thames|The Danube runs through Vienna.
+Islands & Archipelagos|G1|2|US & Canada 2|A map labels Canada's large island immediately west of Greenland. What is its name?|Baffin Island|Vancouver Island|Newfoundland|Prince Edward Island|Baffin Island is located west of Greenland in the Canadian Arctic.
+World Capitals & Urban Centers|RC|4|New York|Where is the state legislature seated as the capital of New York State?|Albany|Buffalo|New York City|Rochester|Albany is the capital of New York State.
+Straits & Canals|GF|1|Fact 3|Which channel must a ferry cross on a direct trip between New Zealand's North and South islands?|Cook Strait|Bass Strait|Torres Strait|Bering Strait|Cook Strait separates New Zealand's two main islands.
+World Capitals & Urban Centers|G2|2|Europe 3|A trip to Bulgaria's national capital ends in which city?|Sofia|Plovdiv|Varna|Burgas|Sofia is Bulgaria's capital.
