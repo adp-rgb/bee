@@ -1,0 +1,111 @@
+=== JavaScript regression and revision ===
+✔ official bonus boundaries all 30 question positions (10.533351ms)
+✔ division scope is exact and general full rounds have enough unique prompts (30.339291ms)
+✔ no answering before buzz; repeated buzz and repeated answer cannot score (2.138599ms)
+✔ explicit aliases matched but partial guess not accepted (0.375023ms)
+✔ first incorrect interruption not penalized and locks player (0.281685ms)
+✔ second incorrect interruption without penalty (0.274454ms)
+✔ third incorrect early interruption deducts point with four eligible players (0.214626ms)
+✔ three player exception no penalty (0.731568ms)
+✔ third answer after all reading no penalty (0.314212ms)
+✔ post-reading wrong player stays locked and answer window restarts (0.347061ms)
+✔ timeout is an incorrect response and locks player (0.216428ms)
+✔ opponent correct before player buzz is unanswered not wrong (0.44791ms)
+✔ no buzz before any disclosed words; no skipping or repeated exhaustion (0.349464ms)
+✔ full round cap and bonus only after six net points (0.160617ms)
+✔ short drill never grants full round bonus (0.100077ms)
+✔ report separates accuracy, early misses, unresolved knowledge and timing (0.176841ms)
+✔ bot scheduling consumes each trigger at most once (0.184481ms)
+✔ full rounds reject insufficient bank and unsupported timing settings (0.756374ms)
+✔ all original quiz types and stable banks execute actual application load and scoring (163.657068ms)
+✔ tossup wrong attempts only recorded once at terminal outcome and revisiting cannot double count (17.137015ms)
+✔ division qualifying, buzzer, skip, revision and legacy data retention (17.279009ms)
+✔ mastery workspace switches bank, subjects and starts real recommended sessions (31.404555ms)
+✔ old navigation, study, settings and reset remain connected (14.818125ms)
+✔ arena actual UI progressive read, timed buzz, lockout, report, no existing storage writes (27.164642ms)
+✔ general bank, timeout, local audio fallback, and hidden-page clock pause (35.282555ms)
+✔ daily revision general plan uses real ordered quiz and records exactly one terminal answer (53.426693ms)
+✔ upgrade reads earlier mastery and legacy missed hashes without modifying prior storage (43.556664ms)
+✔ division revision routes exact chosen qualifying or buzzer IDs, records skip and preserves other divisions (25.863325ms)
+✔ competition stays session-only and malformed revision storage does not disrupt accepted scoring (13.635158ms)
+✔ flashcards and tossup retries schedule one outcome, not multiple guesses (23.216072ms)
+✔ cold start has no fabricated evidence or writes (2.164367ms)
+✔ recent window is bounded, total is preserved and reload reconstructs (1.116524ms)
+✔ repetition of one question cannot establish mastery (0.518123ms)
+✔ weak identification and recovery to mastered (0.730265ms)
+✔ mastered requires 50% coverage, latest miss prevents mastery (0.566855ms)
+✔ weak recommendation wins over unattempted and ranked items prioritize misses (10.817269ms)
+✔ legacy main missed hash guides practice without invented mastery (0.297017ms)
+✔ division legacy snapshot is read-only and replaced by real recent evidence (0.621125ms)
+✔ namespaced IDs and division filters cannot mix evidence (0.627034ms)
+✔ main reset preserves division evidence and old storage keys (1.421403ms)
+✔ storage access denied: usable in memory with warning (0.369634ms)
+✔ malformed or newer schema cannot be overwritten (0.276727ms)
+✔ quota failure does not lose current-session evidence (0.186385ms)
+✔ invalid inputs rejected and empty recommendation safe (0.114549ms)
+✔ sequential writes from separate instances do not lose preceding records (0.272641ms)
+✔ interval ladder starts at one day and progresses only at due times, capped at 30 (2.648751ms)
+✔ early correct does not postpone review, even after repeated same-day successes (0.726419ms)
+✔ wrong at due date counts failed recall and resets interval immediately (1.281928ms)
+✔ skipped answer is due now; never counts as correct (0.497362ms)
+✔ backwards clock does not advance or postpone a spaced success (0.25145ms)
+✔ earlier mastery bounded history uses recorded timestamps, not aggregate counts (0.750485ms)
+✔ earlier division snapshot preserves due date but fabricates no timestamps or review attempts (0.416163ms)
+✔ old missed hash is a recommendation and not an invented attempt (2.094534ms)
+✔ persistent new record read after reload, no write on view or seed (0.91017ms)
+✔ save reads preceding writer sequentially, bank namespaces separate (1.154139ms)
+✔ main reset preserves division records (1.505887ms)
+✔ bad JSON and newer data are preserved and session-only warning shown (0.596368ms)
+✔ quota and denied-storage failures keep current practice in memory (1.06633ms)
+✔ invalid IDs or outcomes cannot create records (0.292871ms)
+✔ catalog filters exact banks, subjects and four divisions (12.730697ms)
+✔ plan prioritizes misses then due before new; never future; deduplicates identical main prompt hashes (13.36448ms)
+✔ daily goal counts distinct attempted questions, and still allows due work beyond goal (0.61803ms)
+✔ day rollover resets daily count and due date is honored exactly (0.44797ms)
+✔ review filters and one-format batches never mix formats or send new items to due-only (0.858324ms)
+✔ daily cap and seven-day calendar count scheduled questions, no invented spaced accuracy (1.247007ms)
+✔ topic report uses actual scheduled attempts and coverage (0.38686ms)
+✔ legacy snapshot without a due date is suggested immediately but not marked overdue or counted as spaced recall (0.316356ms)
+ℹ tests 67
+ℹ suites 0
+ℹ pass 67
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 897.839867
+=== Bank tests ===
+test_coverage (test_bank.BankTests.test_coverage) ... ok
+test_duplicate_id (test_bank.BankTests.test_duplicate_id) ... ok
+test_new_sources (test_bank.BankTests.test_new_sources) ... ok
+test_reject_invalid (test_bank.BankTests.test_reject_invalid) ... ok
+test_stable_ids (test_bank.BankTests.test_stable_ids) ... ok
+test_topics (test_bank.BankTests.test_topics) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.015s
+
+OK
+=== Prior integrity ===
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.009s
+
+OK
+=== Offline pipeline ===
+Destructive regeneration disabled for existing student question IDs.
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.042s
+
+OK
+✅ Generated topics.json | Science: 150 | Geography: 150 | Total: 300
+=== Validation ===
+Counter({('Geography', 'standard'): 30, ('Geography', 'high-frequency'): 30, ('Geography', 'flashcards'): 30, ('Geography', 'good-to-know'): 30, ('Geography', 'practice-specific'): 30, ('Science', 'standard'): 30, ('Science', 'flashcards'): 30, ('Science', 'high-frequency'): 30, ('Science', 'good-to-know'): 30, ('Science', 'practice-specific'): 30})
+Repeated exact texts beyond first: 22
+=== V2.4.0 baseline preservation ===
+PASS: 31 unchanged baseline files, 4 expected changed files, and 4 byte-identical protected inline script payloads
+=== Python source compilation ===
+PASS
+=== Real browser attempt (BLOCKED, NOT PASS) ===
+[pid=61][err] /usr/bin/chromium: 153: exec: /usr/lib/chromium/chromium: not found

@@ -1,0 +1,22 @@
+{
+  "verified_on":"2026-12-26",
+  "publisher":"International Academic Competitions (IAC Asia)",
+  "access":"Publicly accessible official study guides; rights reserved. Link-only attribution; no permission to republish documents or official question wording verified.",
+  "scope":"Independent original practice using individual factual concepts and original scenarios, not official questions, no substantial reproduction or archive access. No paid sources.",
+  "resource_pages":{
+    "Science":"https://iacompetitionsasia.com/science-bee-resources/",
+    "Geography":"https://iacompetitionsasia.com/geography-bee-practice-materials/",
+    "General":"https://iacompetitionsasia.com/resources/",
+    "Copyright facts vs expression":"https://www.copyright.gov/what-is-copyright/"
+  },
+  "sources":{
+    "S1":{"title":"2026–27 Science Bee Asia Study Guide, Set 1","url":"https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf","subject":"Science"},
+    "S2":{"title":"2026–27 Science Bee Asia Study Guide, Set 2","url":"https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Science-Question-Set-2-Asia.pdf","subject":"Science"},
+    "SF":{"title":"200 Science Facts to Know!","url":"https://iacompetitionsasia.com/wp-content/uploads/2021/11/200-Science-Facts-to-Know.pdf","subject":"Science"},
+    "G1":{"title":"2026–27 Geography Bee Asia Study Guide, Set 1","url":"https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-Fall-Geography-Bee-Study-Guide-Asia.pdf","subject":"Geography"},
+    "G2":{"title":"2026–27 Geography Bee Asia Study Guide, Set 2","url":"https://iacompetitionsasia.com/wp-content/uploads/2026/11/2026-2027-Regional-Tournament-Study-Guide-%E2%80%93-Geography-Question-Set-2-Asia.pdf","subject":"Geography"},
+    "GF":{"title":"100 Geography Facts to Know!","url":"https://iacompetitionsasia.com/wp-content/uploads/2021/11/100-Geography-Facts-to-Know.pdf","subject":"Geography"},
+    "NC":{"title":"IAC Asia Subject Study Guide 1: National Capitals","url":"https://iacompetitionsasia.com/wp-content/uploads/2025/03/IAC-Asia-Subject-Study-Guide-1-National-Capitals.pdf","subject":"Geography"},
+    "RC":{"title":"IAC Asia Subject Study Guide 2: Regional Capitals","url":"https://iacompetitionsasia.com/wp-content/uploads/2025/03/IAC-Asia-Subject-Study-Guide-2-Regional-Capitals.pdf","subject":"Geography"}
+  }
+}

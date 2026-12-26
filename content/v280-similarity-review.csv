@@ -1,0 +1,14 @@
+new_id,comparison_id,token_jaccard,disposition
+348,343,0.667,Reviewed: similar capital-question wording; different geographic entity and answer
+2026-27-v280-geography-elementary-qualifying_exam-01,343,0.7,Reviewed: similar capital-question wording; different geographic entity and answer
+2026-27-v280-geography-elementary-qualifying_exam-01,348,0.6,Reviewed: similar capital-question wording; different geographic entity and answer
+2026-27-v280-geography-middle-school-qualifying_exam-02,343,0.667,Reviewed: similar capital-question wording; different geographic entity and answer
+2026-27-v280-geography-middle-school-qualifying_exam-02,348,0.75,Reviewed: similar capital-question wording; different geographic entity and answer
+2026-27-v280-geography-middle-school-qualifying_exam-02,2026-27-v280-geography-elementary-qualifying_exam-01,0.6,Reviewed: similar capital-question wording; different geographic entity and answer
+2026-27-v280-geography-junior-varsity-qualifying_exam-01,348,0.6,Reviewed: similar capital-question wording; different geographic entity and answer
+2026-27-v280-geography-junior-varsity-qualifying_exam-01,2026-27-v280-geography-middle-school-qualifying_exam-02,0.6,Reviewed: similar capital-question wording; different geographic entity and answer
+2026-27-v280-geography-varsity-qualifying_exam-01,352,0.636,Reviewed: similar capital-question wording; different geographic entity and answer
+2026-27-v280-geography-varsity-qualifying_exam-02,343,0.778,Reviewed: similar capital-question wording; different geographic entity and answer
+2026-27-v280-geography-varsity-qualifying_exam-02,348,0.667,Reviewed: similar capital-question wording; different geographic entity and answer
+2026-27-v280-geography-varsity-qualifying_exam-02,2026-27-v280-geography-elementary-qualifying_exam-01,0.7,Reviewed: similar capital-question wording; different geographic entity and answer
+2026-27-v280-geography-varsity-qualifying_exam-02,2026-27-v280-geography-middle-school-qualifying_exam-02,0.667,Reviewed: similar capital-question wording; different geographic entity and answer

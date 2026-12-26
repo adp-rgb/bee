@@ -1,0 +1,27 @@
+bank,subject,division,mode_or_format,v270,added,v280
+main,Geography,,flashcards,30,6,36
+main,Geography,,good-to-know,30,6,36
+main,Geography,,high-frequency,30,6,36
+main,Geography,,practice-specific,30,6,36
+main,Geography,,standard,30,6,36
+main,Science,,flashcards,30,6,36
+main,Science,,good-to-know,30,6,36
+main,Science,,high-frequency,30,6,36
+main,Science,,practice-specific,30,6,36
+main,Science,,standard,30,6,36
+division,Geography,Elementary,buzzer,3,2,5
+division,Geography,Elementary,qualifying_exam,3,2,5
+division,Geography,Junior Varsity,buzzer,3,2,5
+division,Geography,Junior Varsity,qualifying_exam,3,2,5
+division,Geography,Middle School,buzzer,3,2,5
+division,Geography,Middle School,qualifying_exam,3,2,5
+division,Geography,Varsity,buzzer,3,2,5
+division,Geography,Varsity,qualifying_exam,3,2,5
+division,Science,Elementary,buzzer,3,2,5
+division,Science,Elementary,qualifying_exam,3,2,5
+division,Science,Junior Varsity,buzzer,3,2,5
+division,Science,Junior Varsity,qualifying_exam,3,2,5
+division,Science,Middle School,buzzer,3,2,5
+division,Science,Middle School,qualifying_exam,3,2,5
+division,Science,Varsity,buzzer,3,2,5
+division,Science,Varsity,qualifying_exam,3,2,5

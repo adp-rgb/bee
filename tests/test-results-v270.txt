@@ -1,0 +1,169 @@
+BeeProject V2.7.0 regression run
+✔ official bonus boundaries all 30 question positions (9.304486ms)
+✔ division scope is exact and general full rounds have enough unique prompts (76.45429ms)
+✔ no answering before buzz; repeated buzz and repeated answer cannot score (3.674159ms)
+✔ explicit aliases matched but partial guess not accepted (2.592702ms)
+✔ first incorrect interruption not penalized and locks player (1.046575ms)
+✔ second incorrect interruption without penalty (1.589061ms)
+✔ third incorrect early interruption deducts point with four eligible players (0.409332ms)
+✔ three player exception no penalty (2.408632ms)
+✔ third answer after all reading no penalty (1.065472ms)
+✔ post-reading wrong player stays locked and answer window restarts (0.699242ms)
+✔ timeout is an incorrect response and locks player (0.990855ms)
+✔ opponent correct before player buzz is unanswered not wrong (2.999951ms)
+✔ no buzz before any disclosed words; no skipping or repeated exhaustion (0.28941ms)
+✔ full round cap and bonus only after six net points (1.168693ms)
+✔ short drill never grants full round bonus (0.237471ms)
+✔ report separates accuracy, early misses, unresolved knowledge and timing (1.419766ms)
+✔ bot scheduling consumes each trigger at most once (0.339724ms)
+✔ full rounds reject insufficient bank and unsupported timing settings (3.23571ms)
+✔ all original quiz types and stable banks execute actual application load and scoring (255.853554ms)
+✔ tossup wrong attempts only recorded once at terminal outcome and revisiting cannot double count (29.319347ms)
+✔ division qualifying, buzzer, skip, revision and legacy data retention (34.561368ms)
+✔ mastery workspace switches bank, subjects and starts real recommended sessions (66.202581ms)
+✔ old navigation, study, settings and reset remain connected (34.697208ms)
+✔ arena actual UI progressive read, timed buzz, lockout, report, no existing storage writes (36.24954ms)
+✔ general bank, timeout, local audio fallback, and hidden-page clock pause (35.721494ms)
+✔ daily revision general plan uses real ordered quiz and records exactly one terminal answer (67.848476ms)
+✔ upgrade reads earlier mastery and legacy missed hashes without modifying prior storage (51.231696ms)
+✔ division revision routes exact chosen qualifying or buzzer IDs, records skip and preserves other divisions (34.626492ms)
+✔ competition stays session-only and malformed revision storage does not disrupt accepted scoring (38.589004ms)
+✔ flashcards and tossup retries schedule one outcome, not multiple guesses (16.011702ms)
+✔ reports navigation, actual quiz and flashcard evidence, period filters and print handler (38.42803ms)
+✔ actual due revision result is tagged spaced once; early answer does not count as due (19.176953ms)
+✔ division results isolated by scope; arena summary is session-only and does not affect dated history (46.649627ms)
+✔ upgrade reports earlier coverage without backdating history, and general reset preserves division events (16.060496ms)
+✔ actual backup download, validate file selection and explicit restore with reload (37.985254ms)
+✔ invalid backup selection is rejected and cannot mutate progress; report corruption does not block scoring (30.114883ms)
+✔ planner cold state has balanced 10 questions, no invented date or storage mutation (36.567129ms)
+✔ planner preferences persist, countdown reflects local date, past date pauses and clear resumes (91.412742ms)
+✔ planner launches an exact general set, scoring updates plan on return and report history exactly once (106.873858ms)
+✔ planner launches exact division buzzer and never introduces other subjects or divisions (53.921818ms)
+✔ planner read-only upgrade uses earlier weak mastery and missed review records (73.778149ms)
+✔ planner print handler, invalid date rejection, malformed preferences do not disrupt scoring (76.625843ms)
+✔ mobile menu opens and closes, active link and announced state update across every workspace (42.229666ms)
+✔ mobile Escape and outside click collapse, desktop resize resets state without hiding navigation model (19.257801ms)
+✔ mobile menu also closes on planner programmatic study launch (35.621934ms)
+✔ reports export v2 with planner preferences, legacy import keeps current settings (46.91738ms)
+✔ cold start has no fabricated evidence or writes (7.243699ms)
+✔ recent window is bounded, total is preserved and reload reconstructs (1.146207ms)
+✔ repetition of one question cannot establish mastery (4.089452ms)
+✔ weak identification and recovery to mastered (3.510035ms)
+✔ mastered requires 50% coverage, latest miss prevents mastery (2.137509ms)
+✔ weak recommendation wins over unattempted and ranked items prioritize misses (25.463869ms)
+✔ legacy main missed hash guides practice without invented mastery (0.287035ms)
+✔ division legacy snapshot is read-only and replaced by real recent evidence (0.498339ms)
+✔ namespaced IDs and division filters cannot mix evidence (0.370243ms)
+✔ main reset preserves division evidence and old storage keys (7.739538ms)
+✔ storage access denied: usable in memory with warning (2.70997ms)
+✔ malformed or newer schema cannot be overwritten (0.300845ms)
+✔ quota failure does not lose current-session evidence (0.218009ms)
+✔ invalid inputs rejected and empty recommendation safe (0.724423ms)
+✔ sequential writes from separate instances do not lose preceding records (0.290314ms)
+✔ default settings read without writing and actual local preferences persist (2.473913ms)
+✔ unknown or malformed preference records retained, new settings session-only (0.48178ms)
+✔ quota failure never breaks planning or overwrites prior values (0.387651ms)
+✔ settings schema rejects out of range, invalid dates and extra keys (0.732613ms)
+✔ countdown handles local day, today, tomorrow, past, unset, phase (0.32833ms)
+✔ calendar transition uses calendar dates including year rollover (0.232193ms)
+✔ today budget exactly reflects study duration and caps at 10-question launch (24.482234ms)
+✔ balanced subjects within daily budget and completed progress (4.8773ms)
+✔ scarce subject spills remaining capacity into available subject (0.850255ms)
+✔ scope and subject filters isolate all four divisions plus main (1.4812ms)
+✔ missed then due then new, weak topic before unrelated new in same subject (1.53372ms)
+✔ already completed distinct prompts count only once, no same-day repeat (0.380628ms)
+✔ duplicate covered scheduled prompt does not become a new question via duplicate ID (0.371531ms)
+✔ scheduled reviews not offered before actual due time; weekly estimate uses known dates (0.390841ms)
+✔ weekly forecast never double-assigns a prompt or exceeds budget (4.239341ms)
+✔ competition date stops forecast on later days and past date pauses scheduling (0.626838ms)
+✔ daily goal already met: no extra assigned even if missed, forecast refreshes tomorrow (0.211971ms)
+✔ division launch cannot mix subject or format, even when competing for same schedule (0.184328ms)
+✔ milestone metrics count real evidence, not generic earlier hash suggestions (0.168485ms)
+✔ new backup v2 includes planner, restores validated preferences, rejects bad settings (1.113904ms)
+✔ legacy V2.6 v1 backup preserves current planner settings and restores seven earlier keys (0.256728ms)
+✔ v2 rollback includes planner settings on failed restore (1.044741ms)
+✔ cold start yields zero attempts, unknown accuracy and no writes (13.316173ms)
+✔ history records terminal outcomes only and reloads without rewriting prior data (1.346896ms)
+✔ invalid bank, format, ID and outcome are rejected with no save (1.631045ms)
+✔ history cap keeps latest 5000 outcomes and counts dropped by bank (172.129891ms)
+✔ sequential writers and general reset preserve division history (2.029401ms)
+✔ corrupt/newer report storage is never overwritten, new attempts stay in memory (2.077978ms)
+✔ quota failure leaves current evidence in memory (0.574702ms)
+✔ spaced evidence requires previous correct, known due, and chronological result (1.22125ms)
+✔ period uses local calendar boundaries; future records excluded; today/7/30 days (2.59582ms)
+✔ subject and division filtering cannot misattribute main or other division IDs (1.040234ms)
+✔ accuracy counts skips; buzzer excludes skips; spaced accuracy has exact denominator (1.036691ms)
+✔ repeat answers count attempts but not distinct questions; subject/topic totals reconcile (14.214208ms)
+✔ earlier evidence yields snapshot coverage and due without fictitious dated events (1.100565ms)
+✔ unknown removed question ID is omitted and counted (0.805345ms)
+✔ backup round-trip all allowlisted records preserves old raw data and ignores unrelated origin keys (2.467925ms)
+✔ absent backup keys are null and restoration explicitly removes stale allowed records only (0.494023ms)
+✔ unsupported envelope, extra key and oversized text are rejected (1.103072ms)
+✔ reject invalid nested shapes and malicious keys; source remains unchanged (2.245791ms)
+✔ validation precedes any mutation of destination (0.362511ms)
+✔ failed save rolls back all changed values and verifies recovery (0.705424ms)
+✔ rollback failure is explicitly distinguished from successful recovery (0.308777ms)
+✔ real catalogs preserve all 300 plus 48 question IDs (17.313971ms)
+✔ interval ladder starts at one day and progresses only at due times, capped at 30 (4.813595ms)
+✔ early correct does not postpone review, even after repeated same-day successes (2.925285ms)
+✔ wrong at due date counts failed recall and resets interval immediately (0.308364ms)
+✔ skipped answer is due now; never counts as correct (0.465518ms)
+✔ backwards clock does not advance or postpone a spaced success (2.575174ms)
+✔ earlier mastery bounded history uses recorded timestamps, not aggregate counts (2.343769ms)
+✔ earlier division snapshot preserves due date but fabricates no timestamps or review attempts (2.56404ms)
+✔ old missed hash is a recommendation and not an invented attempt (7.211117ms)
+✔ persistent new record read after reload, no write on view or seed (5.028369ms)
+✔ save reads preceding writer sequentially, bank namespaces separate (3.785424ms)
+✔ main reset preserves division records (7.677257ms)
+✔ bad JSON and newer data are preserved and session-only warning shown (4.193169ms)
+✔ quota and denied-storage failures keep current practice in memory (2.419245ms)
+✔ invalid IDs or outcomes cannot create records (0.225017ms)
+✔ catalog filters exact banks, subjects and four divisions (18.881372ms)
+✔ plan prioritizes misses then due before new; never future; deduplicates identical main prompt hashes (30.904121ms)
+✔ daily goal counts distinct attempted questions, and still allows due work beyond goal (2.34804ms)
+✔ day rollover resets daily count and due date is honored exactly (0.766311ms)
+✔ review filters and one-format batches never mix formats or send new items to due-only (1.299914ms)
+✔ daily cap and seven-day calendar count scheduled questions, no invented spaced accuracy (3.474722ms)
+✔ topic report uses actual scheduled attempts and coverage (1.023218ms)
+✔ legacy snapshot without a due date is suggested immediately but not marked overdue or counted as spaced recall (0.706735ms)
+ℹ tests 127
+ℹ suites 0
+ℹ pass 127
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2071.861854
+test_coverage (test_bank.BankTests.test_coverage) ... ok
+test_duplicate_id (test_bank.BankTests.test_duplicate_id) ... ok
+test_new_sources (test_bank.BankTests.test_new_sources) ... ok
+test_reject_invalid (test_bank.BankTests.test_reject_invalid) ... ok
+test_stable_ids (test_bank.BankTests.test_stable_ids) ... ok
+test_topics (test_bank.BankTests.test_topics) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.018s
+
+OK
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.007s
+
+OK
+Destructive regeneration disabled for existing student question IDs.
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.034s
+
+OK
+✅ Generated topics.json | Science: 150 | Geography: 150 | Total: 300
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.026s
+
+OK
+Counter({('Geography', 'standard'): 30, ('Geography', 'high-frequency'): 30, ('Geography', 'flashcards'): 30, ('Geography', 'good-to-know'): 30, ('Geography', 'practice-specific'): 30, ('Science', 'standard'): 30, ('Science', 'flashcards'): 30, ('Science', 'high-frequency'): 30, ('Science', 'good-to-know'): 30, ('Science', 'practice-specific'): 30})
+Repeated exact texts beyond first: 22
+PASS: 42 unchanged baseline files, 7 expected changed files, and 7 byte-identical protected inline script payloads
+PASS Python compilation and all browser smoke-test syntax
+BLOCKED rendered browser: local Chromium executable absent; remote browser could not reach local test server (connection refused). No deployment or browser installation.

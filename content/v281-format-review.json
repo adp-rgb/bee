@@ -1,0 +1,1634 @@
+{
+  "method": "Explicit format-only review of legacy ID 1–190 clue-style name-this prompts; no fact/rights certification. IDs 191–360 excluded from typed/general Bee Round; unknown and changed records fail closed. Fingerprints FNV-1a over subject, prompt, key separated by NUL. Alias lists reviewed per answer and bound to item ID.",
+  "main_reviewed": [
+    {
+      "id": 1,
+      "signature": "3ed9f87f",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 2,
+      "signature": "a3c0ab0d",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 3,
+      "signature": "9ad74e9f",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Atacama"
+      ]
+    },
+    {
+      "id": 4,
+      "signature": "4cc633af",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 5,
+      "signature": "aa7f1442",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Alborz",
+        "Elburz",
+        "Elburz Mountains"
+      ]
+    },
+    {
+      "id": 6,
+      "signature": "e8ae4c26",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 7,
+      "signature": "1726dcea",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 8,
+      "signature": "f79b6bb0",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Baikal"
+      ]
+    },
+    {
+      "id": 9,
+      "signature": "7c4f763e",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 10,
+      "signature": "45a0a5a3",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Hormuz Strait"
+      ]
+    },
+    {
+      "id": 11,
+      "signature": "7634b5b3",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 12,
+      "signature": "63adb221",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 13,
+      "signature": "2dcdfd51",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Atacama"
+      ]
+    },
+    {
+      "id": 14,
+      "signature": "455d8b95",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 15,
+      "signature": "be88a9cd",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Mt. Kilimanjaro",
+        "Mt Kilimanjaro",
+        "Kilimanjaro"
+      ]
+    },
+    {
+      "id": 16,
+      "signature": "54807ea0",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Amazon"
+      ]
+    },
+    {
+      "id": 17,
+      "signature": "80fed8dd",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 18,
+      "signature": "b43e250c",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 19,
+      "signature": "dbe36d6a",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Alborz Mountains",
+        "Elburz",
+        "Elburz Mountains"
+      ]
+    },
+    {
+      "id": 20,
+      "signature": "307af20b",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 21,
+      "signature": "9c87f954",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 22,
+      "signature": "50324856",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 23,
+      "signature": "0ad95b9b",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Atacama"
+      ]
+    },
+    {
+      "id": 24,
+      "signature": "220ce929",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 25,
+      "signature": "eba136b2",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 26,
+      "signature": "f50f7cfe",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Alborz",
+        "Elburz",
+        "Elburz Mountains"
+      ]
+    },
+    {
+      "id": 27,
+      "signature": "6895d6f9",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 28,
+      "signature": "fbcae875",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Danube"
+      ]
+    },
+    {
+      "id": 29,
+      "signature": "c950a67b",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 30,
+      "signature": "3653e1f8",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Hormuz Strait"
+      ]
+    },
+    {
+      "id": 31,
+      "signature": "7cd1de00",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Atacama"
+      ]
+    },
+    {
+      "id": 32,
+      "signature": "7074aeb5",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Baikal"
+      ]
+    },
+    {
+      "id": 33,
+      "signature": "6eb1baf3",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Rhine"
+      ]
+    },
+    {
+      "id": 34,
+      "signature": "566aae6e",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Mt. Kilimanjaro",
+        "Mt Kilimanjaro",
+        "Kilimanjaro"
+      ]
+    },
+    {
+      "id": 35,
+      "signature": "f7add7b2",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Malacca Strait"
+      ]
+    },
+    {
+      "id": 36,
+      "signature": "e42046d5",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Amazon"
+      ]
+    },
+    {
+      "id": 37,
+      "signature": "0b972b6d",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 38,
+      "signature": "cbcecf7a",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Victoria Lake"
+      ]
+    },
+    {
+      "id": 39,
+      "signature": "63e32e12",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Gobi"
+      ]
+    },
+    {
+      "id": 40,
+      "signature": "8ae68776",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Galápagos"
+      ]
+    },
+    {
+      "id": 41,
+      "signature": "49f187ce",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Atacama"
+      ]
+    },
+    {
+      "id": 42,
+      "signature": "c18ce992",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Baikal"
+      ]
+    },
+    {
+      "id": 43,
+      "signature": "441c3f31",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Mt. Kilimanjaro",
+        "Mt Kilimanjaro",
+        "Kilimanjaro"
+      ]
+    },
+    {
+      "id": 44,
+      "signature": "e46a8bee",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 45,
+      "signature": "7059cab8",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Amazon"
+      ]
+    },
+    {
+      "id": 46,
+      "signature": "beef377e",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 47,
+      "signature": "68fb266f",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Sahara"
+      ]
+    },
+    {
+      "id": 48,
+      "signature": "6febefc6",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Nile"
+      ]
+    },
+    {
+      "id": 49,
+      "signature": "b7c3757c",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Himalayan Mountains"
+      ]
+    },
+    {
+      "id": 50,
+      "signature": "549aeaed",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 51,
+      "signature": "2dcdfd51",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Atacama"
+      ]
+    },
+    {
+      "id": 52,
+      "signature": "51e8b2bf",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 53,
+      "signature": "e51ecd32",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 54,
+      "signature": "b5139c6b",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 55,
+      "signature": "8c7c4d80",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Yangtze",
+        "Chang Jiang",
+        "Changjiang"
+      ]
+    },
+    {
+      "id": 56,
+      "signature": "455d8b95",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 57,
+      "signature": "55c0c0a2",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 58,
+      "signature": "dbe36d6a",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Alborz Mountains",
+        "Elburz",
+        "Elburz Mountains"
+      ]
+    },
+    {
+      "id": 59,
+      "signature": "6a3226d0",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 60,
+      "signature": "c41dbc10",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Ladoga"
+      ]
+    },
+    {
+      "id": 61,
+      "signature": "195dbc4b",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 62,
+      "signature": "aa7f1442",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Alborz",
+        "Elburz",
+        "Elburz Mountains"
+      ]
+    },
+    {
+      "id": 63,
+      "signature": "08425a84",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 64,
+      "signature": "2dcdfd51",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Atacama"
+      ]
+    },
+    {
+      "id": 65,
+      "signature": "e69c8900",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 66,
+      "signature": "7870ae6c",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 67,
+      "signature": "571d401d",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Nile"
+      ]
+    },
+    {
+      "id": 68,
+      "signature": "3521f317",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 69,
+      "signature": "24ed3c8b",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 70,
+      "signature": "2e72742f",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 71,
+      "signature": "a459b9d5",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 72,
+      "signature": "a50fcff3",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Alborz",
+        "Elburz",
+        "Elburz Mountains"
+      ]
+    },
+    {
+      "id": 73,
+      "signature": "09f277c7",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Atacama"
+      ]
+    },
+    {
+      "id": 74,
+      "signature": "c26eb7bf",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 75,
+      "signature": "daa5c260",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 76,
+      "signature": "63adb221",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 77,
+      "signature": "4c6bb857",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Mississippi"
+      ]
+    },
+    {
+      "id": 78,
+      "signature": "51e8b2bf",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 79,
+      "signature": "3bd10c5f",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Hormuz Strait"
+      ]
+    },
+    {
+      "id": 80,
+      "signature": "46cac8ee",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Himalayan Mountains"
+      ]
+    },
+    {
+      "id": 81,
+      "signature": "195dbc4b",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 82,
+      "signature": "aa7f1442",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Alborz",
+        "Elburz",
+        "Elburz Mountains"
+      ]
+    },
+    {
+      "id": 83,
+      "signature": "a61a3907",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Galapagos"
+      ]
+    },
+    {
+      "id": 84,
+      "signature": "d48aa8ba",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 85,
+      "signature": "ec42c245",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Atacama"
+      ]
+    },
+    {
+      "id": 86,
+      "signature": "3c074fba",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 87,
+      "signature": "63adb221",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 88,
+      "signature": "25c07109",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Zambezi"
+      ]
+    },
+    {
+      "id": 89,
+      "signature": "51e8b2bf",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 90,
+      "signature": "455d8b95",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 91,
+      "signature": "455d8b95",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 92,
+      "signature": "9e3e7a79",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Alborz",
+        "Elburz",
+        "Elburz Mountains"
+      ]
+    },
+    {
+      "id": 93,
+      "signature": "61457a64",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Natron"
+      ]
+    },
+    {
+      "id": 94,
+      "signature": "a64b3db8",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Atacama"
+      ]
+    },
+    {
+      "id": 95,
+      "signature": "0d670b8c",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 96,
+      "signature": "fd352d0e",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 97,
+      "signature": "e2e00add",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 98,
+      "signature": "ef6bf55d",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Danube"
+      ]
+    },
+    {
+      "id": 99,
+      "signature": "784283a3",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Andes"
+      ]
+    },
+    {
+      "id": 100,
+      "signature": "d59c6c22",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Gobi"
+      ]
+    },
+    {
+      "id": 101,
+      "signature": "455d8b95",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 102,
+      "signature": "f4a35b8e",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Baikal"
+      ]
+    },
+    {
+      "id": 103,
+      "signature": "6b680808",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Andes"
+      ]
+    },
+    {
+      "id": 104,
+      "signature": "0ab24c79",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Atacama"
+      ]
+    },
+    {
+      "id": 105,
+      "signature": "1c966f37",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Bosporus",
+        "Bosphorus",
+        "Bosphorus Strait"
+      ]
+    },
+    {
+      "id": 106,
+      "signature": "2ec37fa2",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 107,
+      "signature": "fa6a8c4f",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Mt. Kilimanjaro",
+        "Mt Kilimanjaro",
+        "Kilimanjaro"
+      ]
+    },
+    {
+      "id": 108,
+      "signature": "d2fbbb00",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Rhine"
+      ]
+    },
+    {
+      "id": 109,
+      "signature": "d1e97bf8",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 110,
+      "signature": "79201a8d",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Malacca Strait"
+      ]
+    },
+    {
+      "id": 111,
+      "signature": "27701454",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 112,
+      "signature": "1621f4e5",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 113,
+      "signature": "12c3dfe1",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 114,
+      "signature": "216866fd",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Urals"
+      ]
+    },
+    {
+      "id": 115,
+      "signature": "407b02c8",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Gibraltar Strait"
+      ]
+    },
+    {
+      "id": 116,
+      "signature": "5d1fa00f",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 117,
+      "signature": "63b9daa0",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 118,
+      "signature": "d5d378c5",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Baikal"
+      ]
+    },
+    {
+      "id": 119,
+      "signature": "590c3a90",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 120,
+      "signature": "2b8bcd06",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 121,
+      "signature": "43cede85",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 122,
+      "signature": "260ac46d",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 123,
+      "signature": "fa27ea2b",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Baikal"
+      ]
+    },
+    {
+      "id": 124,
+      "signature": "e33e93d8",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Atacama"
+      ]
+    },
+    {
+      "id": 125,
+      "signature": "ce97c6a4",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Alborz",
+        "Elburz",
+        "Elburz Mountains"
+      ]
+    },
+    {
+      "id": 126,
+      "signature": "4a35a4b1",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 127,
+      "signature": "398eae6c",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 128,
+      "signature": "0cc45d2c",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 129,
+      "signature": "d6517306",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Gibraltar Strait"
+      ]
+    },
+    {
+      "id": 130,
+      "signature": "2e45c060",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 131,
+      "signature": "fabf491d",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 132,
+      "signature": "192e5566",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Baikal"
+      ]
+    },
+    {
+      "id": 133,
+      "signature": "afc9f60e",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Mt. Kilimanjaro",
+        "Mt Kilimanjaro",
+        "Kilimanjaro"
+      ]
+    },
+    {
+      "id": 134,
+      "signature": "3d7ef095",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Galápagos"
+      ]
+    },
+    {
+      "id": 135,
+      "signature": "0a6276cd",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 136,
+      "signature": "aae914e6",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Atacama"
+      ]
+    },
+    {
+      "id": 137,
+      "signature": "f83be9fa",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 138,
+      "signature": "39d299e3",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Amazon"
+      ]
+    },
+    {
+      "id": 139,
+      "signature": "3bc8af24",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 140,
+      "signature": "ff532c7d",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Malacca Strait"
+      ]
+    },
+    {
+      "id": 141,
+      "signature": "63adb221",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 142,
+      "signature": "3c33c368",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Volga River"
+      ]
+    },
+    {
+      "id": 143,
+      "signature": "09f277c7",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Atacama"
+      ]
+    },
+    {
+      "id": 144,
+      "signature": "455d8b95",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 145,
+      "signature": "2f6307a2",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Mt. Kilimanjaro",
+        "Mt Kilimanjaro",
+        "Kilimanjaro"
+      ]
+    },
+    {
+      "id": 146,
+      "signature": "fe6bcf41",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 147,
+      "signature": "b7a25675",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Baikal"
+      ]
+    },
+    {
+      "id": 148,
+      "signature": "48ec72f1",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 149,
+      "signature": "33640908",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Gibraltar Strait"
+      ]
+    },
+    {
+      "id": 150,
+      "signature": "c7b59024",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "Galápagos"
+      ]
+    },
+    {
+      "id": 151,
+      "signature": "78c94581",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "mitochondria"
+      ]
+    },
+    {
+      "id": 152,
+      "signature": "ef0370d6",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 153,
+      "signature": "f0b7b3f4",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 154,
+      "signature": "a15fce9f",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 155,
+      "signature": "84848287",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 156,
+      "signature": "449eeb77",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "deoxyribonucleic acid"
+      ]
+    },
+    {
+      "id": 157,
+      "signature": "ef94474a",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "black hole"
+      ]
+    },
+    {
+      "id": 158,
+      "signature": "d37e6c03",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 159,
+      "signature": "231a2bb6",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "enzyme"
+      ]
+    },
+    {
+      "id": 160,
+      "signature": "07f52b69",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 161,
+      "signature": "0febb36a",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "mitochondria"
+      ]
+    },
+    {
+      "id": 162,
+      "signature": "ee8a70bd",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 163,
+      "signature": "a67707a1",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 164,
+      "signature": "3fa7314a",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 165,
+      "signature": "3d69316f",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 166,
+      "signature": "dfd28c78",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 167,
+      "signature": "0182684b",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "deoxyribonucleic acid"
+      ]
+    },
+    {
+      "id": 168,
+      "signature": "612dcd3d",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 169,
+      "signature": "20101cf2",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 170,
+      "signature": "f35fdadc",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 171,
+      "signature": "06c77c64",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "mitochondria"
+      ]
+    },
+    {
+      "id": 172,
+      "signature": "442ec4c2",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 173,
+      "signature": "bc893968",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 174,
+      "signature": "a15fce9f",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 175,
+      "signature": "84848287",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 176,
+      "signature": "208c20a5",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "deoxyribonucleic acid"
+      ]
+    },
+    {
+      "id": 177,
+      "signature": "78fc8b25",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 178,
+      "signature": "2e31f600",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 179,
+      "signature": "f570a05f",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 180,
+      "signature": "6d54b5a7",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "enzyme"
+      ]
+    },
+    {
+      "id": 181,
+      "signature": "24570b91",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 182,
+      "signature": "f5c9a2fe",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 183,
+      "signature": "9ac2e408",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "mitochondrion"
+      ]
+    },
+    {
+      "id": 184,
+      "signature": "a30320f6",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 185,
+      "signature": "a15fce9f",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 186,
+      "signature": "81354ed7",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": [
+        "deoxyribonucleic acid"
+      ]
+    },
+    {
+      "id": 187,
+      "signature": "71e886bc",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 188,
+      "signature": "b5e5d75b",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 189,
+      "signature": "59e8305d",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    },
+    {
+      "id": 190,
+      "signature": "33703ee6",
+      "format": "legacy_tossup",
+      "answer_type": "text",
+      "aliases": []
+    }
+  ],
+  "division_supplemental_aliases": [
+    {
+      "id": "2026-27-geography-middle-school-tossup",
+      "answer": "Hokkaido",
+      "aliases": [
+        "Hokkaidō"
+      ]
+    },
+    {
+      "id": "2026-27-science-fact-144-tossup",
+      "answer": "Sun",
+      "aliases": [
+        "the Sun"
+      ]
+    },
+    {
+      "id": "2026-27-science-fact-151-tossup",
+      "answer": "Solar eclipse",
+      "aliases": [
+        "eclipse of the sun"
+      ]
+    },
+    {
+      "id": "2026-27-science-fact-134-tossup",
+      "answer": "P waves",
+      "aliases": [
+        "primary wave",
+        "P-wave",
+        "P-waves"
+      ]
+    },
+    {
+      "id": "2026-27-geography-fact-32-tossup",
+      "answer": "Danube River",
+      "aliases": [
+        "Danube"
+      ]
+    },
+    {
+      "id": "2026-27-geography-fact-23-tossup",
+      "answer": "Lake Titicaca",
+      "aliases": [
+        "Titicaca"
+      ]
+    },
+    {
+      "id": "2026-27-geography-fact-40-tossup",
+      "answer": "Yellow River",
+      "aliases": [
+        "Huang He",
+        "Huanghe"
+      ]
+    },
+    {
+      "id": "2026-27-geography-fact-17-tossup",
+      "answer": "Canary Islands",
+      "aliases": [
+        "Canaries"
+      ]
+    },
+    {
+      "id": "2026-27-v280-science-junior-varsity-buzzer-01",
+      "answer": "Metamorphic rock",
+      "aliases": [
+        "metamorphic rocks"
+      ]
+    },
+    {
+      "id": "2026-27-v280-geography-middle-school-buzzer-01",
+      "answer": "Bosporus",
+      "aliases": [
+        "Bosphorus",
+        "Bosporus Strait",
+        "Bosphorus Strait"
+      ]
+    },
+    {
+      "id": "2026-27-v280-geography-junior-varsity-buzzer-02",
+      "answer": "Mekong",
+      "aliases": [
+        "Mekong River"
+      ]
+    },
+    {
+      "id": "2026-27-v280-geography-varsity-buzzer-02",
+      "answer": "Cape of Good Hope",
+      "aliases": [
+        "the Cape of Good Hope"
+      ]
+    }
+  ]
+}
