@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "366a2fde5251355cf7c9d99f6c74b77c0acc7d037d60c716ad4f39f9a3cf6f13",
+  "unchanged": {
+    "bee-main/.env.example": "95cbc28349c2bcdef4048fe4e29e1126ed8a0319b307ae2153be181ab712efe2",
+    "bee-main/.github/workflows/ai-agent.yml": "8edfa9f416b4c6c9efdcd58da49eb72ce25994d0aa902ab77b8b33271c1b84c4",
+    "bee-main/.github/workflows/build-css.yml": "6b1feff3738d334ac9657c3fd6536145ebb10ecf8be3ab5ca98e85484a934470",
+    "bee-main/.github/workflows/jekyll-gh-pages.yml": "fd3d53d4ebbbfc6b7616ca857a63e157aaabcdc6dba0673e622894358db033f8",
+    "bee-main/QA_V2.2.1.txt": "c87885e11cca96894094599e1b7002af935d6724a063870c25ad6f02e5d5c9b0",
+    "bee-main/QA_V2.3.0.txt": "6f5286c3b73c35cc34d371a87131dc6ee32685c5a46fe631be750d857a095584",
+    "bee-main/README.md": "2eb701388f079b93fed74a968321b65edc2ea1d96ea4bb8e9736d8053017ffe1",
+    "bee-main/RELEASE_V2.3.0.md": "ec4d16d561e4139375915edbed6fb09ab2384d4357ffa4517a991162ca8ea821",
+    "bee-main/agent.py": "5cf480d58800d8ff60f957e4f01931233836ee38665a294e23c12ba4fe57f61d",
+    "bee-main/bee-foundation.css": "7c505799d7bb9f83c99c34435d11be314e1de114a9a8bf7203dd18137d041bfe",
+    "bee-main/build_topics.py": "14cd356a7f923b6461d54d193667bf391a0a31ff8a1b01d31a61ab2875282dfe",
+    "bee-main/fetch_web_data.py": "9ca15f8aefbedfd4d038273605616a8312c8eb97951666cb25042a1a6222027f",
+    "bee-main/quizzes.json": "184f162a7c456bc11df56a942fb75356a3c3526f4bdc81f3e10ecfdb14740f1a",
+    "bee-main/requirements.txt": "15fd75162782c8fc0d9a4de3bd4daf83be0ce6bb0d5666362e8f473624c5f2a4",
+    "bee-main/rules.json": "2a59d8e0c84a9ccbe581968ced0bd918906eb79dc03dc51e212dadcd1c2783aa",
+    "bee-main/run_pipeline.sh": "87587f750af6a5b65cdd9c6166d346a2c0e761c6d69d545e03a3292433f66684",
+    "bee-main/setup_tailwind.py": "6047224aba90b8499ac58b420a2012387df45c6db534142df4780fd23038c778",
+    "bee-main/src/input.css": "cc1a7ad0d019ddb1d32d0ecb588ba0ac26ce41d8625dd6c366348b25f83a28ec",
+    "bee-main/test_bank.py": "2d26b87085588bdcae73418bd4ad268f12d9f39b933b405f4499293b3f36e209",
+    "bee-main/tests/baseline_manifest.json": "e2beb62420cc3065d64e947aba454f082b0fa12d4af33792e3219e58283393e9",
+    "bee-main/tests/test-results.txt": "3398da970f28c1af4a2bdc7236b305a651e3f1cbe240d71d590ab3657ae3983c",
+    "bee-main/tests/test_mastery.cjs": "5ed2229c79c3cc7a4a1f586e834ccff3e9b31208543a20b767b16cf2d29b848f",
+    "bee-main/tests/test_pipeline_offline.py": "cd8070e6f24dab39315961591acfe6b64830bcd1ddca9e96cff7e5406b196e86",
+    "bee-main/topics.html": "7591bebc93c6ca0573b8464f2e43ac0cd80eacad624f5bc9c615687f2c3bb89f",
+    "bee-main/topics.json": "a508527b946a3b7b0a437dcafe158c9651f4c5f21f9feb8ed99c5a52cc17dae0",
+    "bee-main/validate_bank.py": "8911a98081205e7fff513391ec6116f3bb29c74426cb34475fa465b0aa614bb7"
+  },
+  "changed": {
+    "bee-main/index.html": {
+      "baseline_sha256": "281bc9341e6fed4ea60cd3dd9e14faecfda6015db79b33ca82ddac59277f3c90",
+      "v240_sha256": "7d2de32348316079e97d9beabdcdd8dcc7674027c2938952100d168fd5d22adc"
+    },
+    "bee-main/tests/test_integration.cjs": {
+      "baseline_sha256": "384dc5747b2783e7f5cc5a406232b2951ffa13f416e392438a121214ce7c8297",
+      "v240_sha256": "30c18f7a2e97407af9fbb28ce353af1ee0cc9892549575e698710dd7131ea76b"
+    },
+    "bee-main/tests/test_integrity.py": {
+      "baseline_sha256": "43377a5e0e9cb6fb75f53a5cbae872248df780043088da5f3290f1a48d92921a",
+      "v240_sha256": "0689f4913d494856733037a40204fd218ed2ee01e6cac3df6431de3ab09bbdea"
+    }
+  }
+}

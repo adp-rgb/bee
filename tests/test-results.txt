@@ -1,0 +1,67 @@
+Bee Prep V2.3.0 QA execution — 2026-12-19 JST
+v24.24.0
+Python 3.12.16
+--- JavaScript core and integration tests ---
+✔ all original quiz types and stable banks execute actual application load and scoring (54.713762ms)
+✔ tossup wrong attempts only recorded once at terminal outcome and revisiting cannot double count (6.828807ms)
+✔ division qualifying, buzzer, skip, revision and legacy data retention (10.245374ms)
+✔ mastery workspace switches bank, subjects and starts real recommended sessions (19.390521ms)
+✔ old navigation, study, settings and reset remain connected (8.348666ms)
+✔ cold start has no fabricated evidence or writes (2.367444ms)
+✔ recent window is bounded, total is preserved and reload reconstructs (1.007502ms)
+✔ repetition of one question cannot establish mastery (0.685895ms)
+✔ weak identification and recovery to mastered (1.117044ms)
+✔ mastered requires 50% coverage, latest miss prevents mastery (0.761137ms)
+✔ weak recommendation wins over unattempted and ranked items prioritize misses (11.645226ms)
+✔ legacy main missed hash guides practice without invented mastery (0.315617ms)
+✔ division legacy snapshot is read-only and replaced by real recent evidence (0.542343ms)
+✔ namespaced IDs and division filters cannot mix evidence (0.404549ms)
+✔ main reset preserves division evidence and old storage keys (1.768017ms)
+✔ storage access denied: usable in memory with warning (0.373222ms)
+✔ malformed or newer schema cannot be overwritten (0.374224ms)
+✔ quota failure does not lose current-session evidence (0.213516ms)
+✔ invalid inputs rejected and empty recommendation safe (0.144744ms)
+✔ sequential writes from separate instances do not lose preceding records (0.279784ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 271.800456
+--- Original bank tests ---
+test_coverage (test_bank.BankTests.test_coverage) ... ok
+test_duplicate_id (test_bank.BankTests.test_duplicate_id) ... ok
+test_new_sources (test_bank.BankTests.test_new_sources) ... ok
+test_reject_invalid (test_bank.BankTests.test_reject_invalid) ... ok
+test_stable_ids (test_bank.BankTests.test_stable_ids) ... ok
+test_topics (test_bank.BankTests.test_topics) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.010s
+
+OK
+--- Bank validation ---
+Counter({('Geography', 'standard'): 30, ('Geography', 'high-frequency'): 30, ('Geography', 'flashcards'): 30, ('Geography', 'good-to-know'): 30, ('Geography', 'practice-specific'): 30, ('Science', 'standard'): 30, ('Science', 'flashcards'): 30, ('Science', 'high-frequency'): 30, ('Science', 'good-to-know'): 30, ('Science', 'practice-specific'): 30})
+Repeated exact texts beyond first: 22
+--- Immutable artifacts ---
+test_division_bank (__main__.Integrity.test_division_bank) ... ok
+test_ids_and_resource_links (__main__.Integrity.test_ids_and_resource_links) ... ok
+test_unchanged_baseline_files (__main__.Integrity.test_unchanged_baseline_files) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.005s
+
+OK
+--- Offline AI pipeline full-bank path ---
+test_full_bank_offline_no_model_call (__main__.Pipeline.test_full_bank_offline_no_model_call) ... Destructive regeneration disabled for existing student question IDs.
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.020s
+
+OK
+✅ Generated topics.json | Science: 150 | Geography: 150 | Total: 300
+--- Python compilation ---
+PASS: Python compilation

@@ -1,0 +1,31 @@
+{
+  "baseline_zip_sha256": "5bea630b6e40081b5e3362047059d754fb9396cd55894b25a7b43eb63f570a85",
+  "unchanged": {
+    ".env.example": "95cbc28349c2bcdef4048fe4e29e1126ed8a0319b307ae2153be181ab712efe2",
+    ".github/workflows/ai-agent.yml": "8edfa9f416b4c6c9efdcd58da49eb72ce25994d0aa902ab77b8b33271c1b84c4",
+    ".github/workflows/build-css.yml": "6b1feff3738d334ac9657c3fd6536145ebb10ecf8be3ab5ca98e85484a934470",
+    ".github/workflows/jekyll-gh-pages.yml": "fd3d53d4ebbbfc6b7616ca857a63e157aaabcdc6dba0673e622894358db033f8",
+    "QA_V2.2.1.txt": "c87885e11cca96894094599e1b7002af935d6724a063870c25ad6f02e5d5c9b0",
+    "README.md": "2eb701388f079b93fed74a968321b65edc2ea1d96ea4bb8e9736d8053017ffe1",
+    "agent.py": "5cf480d58800d8ff60f957e4f01931233836ee38665a294e23c12ba4fe57f61d",
+    "bee-foundation.css": "7c505799d7bb9f83c99c34435d11be314e1de114a9a8bf7203dd18137d041bfe",
+    "build_topics.py": "14cd356a7f923b6461d54d193667bf391a0a31ff8a1b01d31a61ab2875282dfe",
+    "fetch_web_data.py": "9ca15f8aefbedfd4d038273605616a8312c8eb97951666cb25042a1a6222027f",
+    "quizzes.json": "184f162a7c456bc11df56a942fb75356a3c3526f4bdc81f3e10ecfdb14740f1a",
+    "requirements.txt": "15fd75162782c8fc0d9a4de3bd4daf83be0ce6bb0d5666362e8f473624c5f2a4",
+    "rules.json": "2a59d8e0c84a9ccbe581968ced0bd918906eb79dc03dc51e212dadcd1c2783aa",
+    "run_pipeline.sh": "87587f750af6a5b65cdd9c6166d346a2c0e761c6d69d545e03a3292433f66684",
+    "setup_tailwind.py": "6047224aba90b8499ac58b420a2012387df45c6db534142df4780fd23038c778",
+    "src/input.css": "cc1a7ad0d019ddb1d32d0ecb588ba0ac26ce41d8625dd6c366348b25f83a28ec",
+    "test_bank.py": "2d26b87085588bdcae73418bd4ad268f12d9f39b933b405f4499293b3f36e209",
+    "topics.html": "7591bebc93c6ca0573b8464f2e43ac0cd80eacad624f5bc9c615687f2c3bb89f",
+    "topics.json": "a508527b946a3b7b0a437dcafe158c9651f4c5f21f9feb8ed99c5a52cc17dae0",
+    "validate_bank.py": "8911a98081205e7fff513391ec6116f3bb29c74426cb34475fa465b0aa614bb7"
+  },
+  "division_payload": "1bafd1d60775f0bee82c4d4fb04d924ff62f61dca9b308d1803191bc1855a9b5",
+  "external_links": [
+    "https://iacompetitionsasia.com/science-bee-resources/",
+    "https://iacompetitionsasia.com/geography-bee-practice-materials/",
+    "https://iacompetitions.com/resources/"
+  ]
+}

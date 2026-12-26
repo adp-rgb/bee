@@ -1,0 +1,60 @@
+{
+  "baseline_zip_sha256": "1b1191e0357ca6bc787f61906a80ec83e6c3eaacea30709064cb04c0db7f40bc",
+  "unchanged": {
+    "build_topics.py": "14cd356a7f923b6461d54d193667bf391a0a31ff8a1b01d31a61ab2875282dfe",
+    "topics.json": "a508527b946a3b7b0a437dcafe158c9651f4c5f21f9feb8ed99c5a52cc17dae0",
+    "agent.py": "5cf480d58800d8ff60f957e4f01931233836ee38665a294e23c12ba4fe57f61d",
+    "test_bank.py": "2d26b87085588bdcae73418bd4ad268f12d9f39b933b405f4499293b3f36e209",
+    ".github/workflows/build-css.yml": "6b1feff3738d334ac9657c3fd6536145ebb10ecf8be3ab5ca98e85484a934470",
+    ".github/workflows/ai-agent.yml": "8edfa9f416b4c6c9efdcd58da49eb72ce25994d0aa902ab77b8b33271c1b84c4",
+    ".github/workflows/jekyll-gh-pages.yml": "fd3d53d4ebbbfc6b7616ca857a63e157aaabcdc6dba0673e622894358db033f8",
+    "tests/test_mastery.cjs": "5ed2229c79c3cc7a4a1f586e834ccff3e9b31208543a20b767b16cf2d29b848f",
+    "tests/v240-baseline-manifest.json": "1e94c54fd1f41cc98222d8f4e5db1465ae5de28f6ef2238f22fd45051ae4ff13",
+    "tests/baseline_manifest.json": "e2beb62420cc3065d64e947aba454f082b0fa12d4af33792e3219e58283393e9",
+    "tests/test_pipeline_offline.py": "cd8070e6f24dab39315961591acfe6b64830bcd1ddca9e96cff7e5406b196e86",
+    "tests/test_competition.cjs": "8df696600f34330d604115ebd89efbe87e0e4e1989e27a9507c63c52e19a30ff",
+    "tests/test-results.txt": "3398da970f28c1af4a2bdc7236b305a651e3f1cbe240d71d590ab3657ae3983c",
+    "tests/test-results-v240.txt": "2d03cef0ad6525f7b4700d315c87193296e53979a3ee64479ca06a0983a6582c",
+    "README.md": "2eb701388f079b93fed74a968321b65edc2ea1d96ea4bb8e9736d8053017ffe1",
+    ".env.example": "95cbc28349c2bcdef4048fe4e29e1126ed8a0319b307ae2153be181ab712efe2",
+    "fetch_web_data.py": "9ca15f8aefbedfd4d038273605616a8312c8eb97951666cb25042a1a6222027f",
+    "run_pipeline.sh": "87587f750af6a5b65cdd9c6166d346a2c0e761c6d69d545e03a3292433f66684",
+    "RELEASE_V2.3.0.md": "ec4d16d561e4139375915edbed6fb09ab2384d4357ffa4517a991162ca8ea821",
+    "requirements.txt": "15fd75162782c8fc0d9a4de3bd4daf83be0ce6bb0d5666362e8f473624c5f2a4",
+    "quizzes.json": "184f162a7c456bc11df56a942fb75356a3c3526f4bdc81f3e10ecfdb14740f1a",
+    "RELEASE_V2.4.0.md": "6e17ca704ae07727685db94fb74e9da80e5132d3f8472a1445a6e8b219fb33be",
+    "setup_tailwind.py": "6047224aba90b8499ac58b420a2012387df45c6db534142df4780fd23038c778",
+    "validate_bank.py": "8911a98081205e7fff513391ec6116f3bb29c74426cb34475fa465b0aa614bb7",
+    "QA_V2.4.0.md": "f07cc2babf3b24fe6d2bc26d666ecb8dab4ac7f6742b5183339b6376a911a9ba",
+    "src/input.css": "cc1a7ad0d019ddb1d32d0ecb588ba0ac26ce41d8625dd6c366348b25f83a28ec",
+    "topics.html": "7591bebc93c6ca0573b8464f2e43ac0cd80eacad624f5bc9c615687f2c3bb89f",
+    "QA_V2.3.0.txt": "6f5286c3b73c35cc34d371a87131dc6ee32685c5a46fe631be750d857a095584",
+    "rules.json": "2a59d8e0c84a9ccbe581968ced0bd918906eb79dc03dc51e212dadcd1c2783aa",
+    "QA_V2.2.1.txt": "c87885e11cca96894094599e1b7002af935d6724a063870c25ad6f02e5d5c9b0",
+    "bee-foundation.css": "7c505799d7bb9f83c99c34435d11be314e1de114a9a8bf7203dd18137d041bfe"
+  },
+  "changed": {
+    "tests/test_integrity.py": {
+      "baseline_sha256": "0689f4913d494856733037a40204fd218ed2ee01e6cac3df6431de3ab09bbdea",
+      "v250_sha256": "d7efd84bb0164d92761c886ecad8f6ab3b9f2c70e80fd9d2371f280815cc4c48"
+    },
+    "tests/test_competition_browser.cjs": {
+      "baseline_sha256": "1588ce639857b169bbdffcd4c6a460d981964004637f5be611d60d1f1d6490a6",
+      "v250_sha256": "63e7c9ba48f248ba314c9ab552881db3efd1ef75ca072b792a4ea0fc8598ff5f"
+    },
+    "tests/test_integration.cjs": {
+      "baseline_sha256": "30c18f7a2e97407af9fbb28ce353af1ee0cc9892549575e698710dd7131ea76b",
+      "v250_sha256": "d1abc840d634faedce8ba7e09dc1d0d53cf9c35b94a042682195aed4fbad63ef"
+    },
+    "index.html": {
+      "baseline_sha256": "7d2de32348316079e97d9beabdcdd8dcc7674027c2938952100d168fd5d22adc",
+      "v250_sha256": "90a543149e697c19a80cb0f6f3e05812de34ef9a149a047c45d086052af6abc4"
+    }
+  },
+  "protected_inline_scripts": {
+    "division-bank": "1bafd1d60775f0bee82c4d4fb04d924ff62f61dca9b308d1803191bc1855a9b5",
+    "mastery-core": "eb25aa995699c6118770aebbb4cbebedf5a026025286ad0091b8a0a82c7505a8",
+    "competition-core": "edbede2af712d9ae71ab7326f8d06fe1d0202e7c61a2c5878de97ebbcb7b4420",
+    "competition-ui": "3da664c39b74e8caf7ae4eb7e0c7948585e374119c9ec7f92ce78904b02c66d5"
+  }
+}

@@ -1,0 +1,80 @@
+=== JavaScript regression and competition ===
+✔ official bonus boundaries all 30 question positions (1.562347ms)
+✔ division scope is exact and general full rounds have enough unique prompts (22.249317ms)
+✔ no answering before buzz; repeated buzz and repeated answer cannot score (0.961379ms)
+✔ explicit aliases matched but partial guess not accepted (0.296077ms)
+✔ first incorrect interruption not penalized and locks player (0.269528ms)
+✔ second incorrect interruption without penalty (0.294725ms)
+✔ third incorrect early interruption deducts point with four eligible players (0.364108ms)
+✔ three player exception no penalty (0.225563ms)
+✔ third answer after all reading no penalty (1.049409ms)
+✔ post-reading wrong player stays locked and answer window restarts (0.48797ms)
+✔ timeout is an incorrect response and locks player (0.23068ms)
+✔ opponent correct before player buzz is unanswered not wrong (0.403265ms)
+✔ no buzz before any disclosed words; no skipping or repeated exhaustion (0.221647ms)
+✔ full round cap and bonus only after six net points (0.396335ms)
+✔ short drill never grants full round bonus (0.171383ms)
+✔ report separates accuracy, early misses, unresolved knowledge and timing (0.190982ms)
+✔ bot scheduling consumes each trigger at most once (0.195208ms)
+✔ full rounds reject insufficient bank and unsupported timing settings (0.299522ms)
+✔ all original quiz types and stable banks execute actual application load and scoring (63.718817ms)
+✔ tossup wrong attempts only recorded once at terminal outcome and revisiting cannot double count (14.582464ms)
+✔ division qualifying, buzzer, skip, revision and legacy data retention (11.91135ms)
+✔ mastery workspace switches bank, subjects and starts real recommended sessions (22.032763ms)
+✔ old navigation, study, settings and reset remain connected (12.901803ms)
+✔ arena actual UI progressive read, timed buzz, lockout, report, no existing storage writes (16.495125ms)
+✔ general bank, timeout, local audio fallback, and hidden-page clock pause (11.1804ms)
+✔ cold start has no fabricated evidence or writes (1.87574ms)
+✔ recent window is bounded, total is preserved and reload reconstructs (0.843595ms)
+✔ repetition of one question cannot establish mastery (0.567087ms)
+✔ weak identification and recovery to mastered (0.687956ms)
+✔ mastered requires 50% coverage, latest miss prevents mastery (0.537094ms)
+✔ weak recommendation wins over unattempted and ranked items prioritize misses (11.658437ms)
+✔ legacy main missed hash guides practice without invented mastery (0.37889ms)
+✔ division legacy snapshot is read-only and replaced by real recent evidence (0.712121ms)
+✔ namespaced IDs and division filters cannot mix evidence (0.445458ms)
+✔ main reset preserves division evidence and old storage keys (1.666751ms)
+✔ storage access denied: usable in memory with warning (0.420681ms)
+✔ malformed or newer schema cannot be overwritten (0.36593ms)
+✔ quota failure does not lose current-session evidence (0.21703ms)
+✔ invalid inputs rejected and empty recommendation safe (0.156451ms)
+✔ sequential writes from separate instances do not lose preceding records (0.381633ms)
+ℹ tests 40
+ℹ suites 0
+ℹ pass 40
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 352.114692
+=== Bank tests ===
+test_coverage (test_bank.BankTests.test_coverage) ... ok
+test_duplicate_id (test_bank.BankTests.test_duplicate_id) ... ok
+test_new_sources (test_bank.BankTests.test_new_sources) ... ok
+test_reject_invalid (test_bank.BankTests.test_reject_invalid) ... ok
+test_stable_ids (test_bank.BankTests.test_stable_ids) ... ok
+test_topics (test_bank.BankTests.test_topics) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.011s
+
+OK
+=== Prior integrity ===
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.006s
+
+OK
+=== Offline pipeline ===
+Destructive regeneration disabled for existing student question IDs.
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.024s
+
+OK
+✅ Generated topics.json | Science: 150 | Geography: 150 | Total: 300
+=== Validation ===
+Counter({('Geography', 'standard'): 30, ('Geography', 'high-frequency'): 30, ('Geography', 'flashcards'): 30, ('Geography', 'good-to-know'): 30, ('Geography', 'practice-specific'): 30, ('Science', 'standard'): 30, ('Science', 'flashcards'): 30, ('Science', 'high-frequency'): 30, ('Science', 'good-to-know'): 30, ('Science', 'practice-specific'): 30})
+Repeated exact texts beyond first: 22
+=== Python source compilation ===
+PASS
