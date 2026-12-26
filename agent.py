@@ -1,16 +1,26 @@
 #!/usr/bin/env python3
-"""Academic Bee question generator.
+"""BeeProject V2.8.1 offline compatibility entry point.
 
-Fills quizzes.json with pyramidal tossups for every (subject, mode) pair.
-Re-running is safe: existing questions are kept and only the gaps are filled.
-
-    export GEMINI_API_KEY=...
-    python agent.py                       # fill every gap up to 30 per subject/mode
-    python agent.py --no-scrape           # use PDFs already in ./data
-    python agent.py --subjects Science    # only one subject
-    python agent.py --fresh               # ignore the existing quizzes.json
+Direct execution validates the reviewed bank without research dependencies.
+The historical generation implementation is retained for import-only regression
+fixtures; it is not a supported production entry point.
 """
 from __future__ import annotations
+
+# V2.8.1: retain the historical implementation below for forensic/import-only
+# regression fixtures. Direct execution cannot enter scraping, model, or ChromaDB paths.
+if __name__ == "__main__":
+    import sys as _sys
+    import subprocess as _subprocess
+    from pathlib import Path as _Path
+    if _sys.argv[1:] in (["--help"], ["-h"]):
+        print("BeeProject V2.8.1: python agent.py runs reviewed-bank offline validation only. Generation is disabled.")
+        raise SystemExit(0)
+    if _sys.argv[1:]:
+        print("Generation arguments are disabled for the reviewed bank. Use bash run_pipeline.sh.", file=_sys.stderr)
+        raise SystemExit(2)
+    raise SystemExit(_subprocess.call(["bash", str(_Path(__file__).resolve().with_name("run_pipeline.sh"))]))
+
 
 import argparse
 import json

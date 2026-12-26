@@ -7,5 +7,7 @@ python3 validate_bank.py
 python3 -m unittest -v test_bank.py
 python3 tests/test_integrity.py
 python3 tests/test_content_quality.py
-python3 tests/verify_v280_baseline.py
+python3 tests/verify_v281_baseline.py
+python3 tests/test_v281_integrity.py
+python3 tests/test_responsive_contract.py
 echo "Reviewed bank validated locally. No files committed, pushed, or deployed."
