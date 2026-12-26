@@ -247,6 +247,65 @@ html{scroll-padding-top:100px}.workspace-layout [id]{scroll-margin-top:12px}head
  #reports-panel:not([data-workspace-hidden]),#reports-panel:not([data-workspace-hidden]) .pr-print-area,#reports-panel:not([data-workspace-hidden]) .pr-card{display:block!important;color:#17242a!important;background:#fff!important;max-width:100%!important;box-shadow:none!important}
  .pr-card{border:1px solid #a3adb1;margin:0 0 12px;padding:12px;border-radius:5px}.pr-card>*{margin-bottom:8px}.pr-muted,.pr-table th,.pr-stat span{color:#3d4d54!important}.pr-stat,.pr-arena{background:#f1f5f4!important;color:#17242a!important;border:1px solid #b5c3c1;break-inside:avoid}.pr-stat strong{color:#145c52!important}.pr-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.pr-table-wrap{overflow:visible!important}.pr-table{table-layout:fixed;width:100%;font-size:9pt}.pr-table th:first-child,.pr-table td:first-child{width:30%;min-width:0}.pr-table th,.pr-table td{padding:4px;overflow-wrap:anywhere;border-bottom:1px solid #b5c3c1}.pr-table tr,.pr-trend-row{break-inside:avoid}.pr-table thead{display:table-header-group}.pr-card h2{break-after:avoid}.pr-track,.pr-correct,.pr-other{-webkit-print-color-adjust:exact;print-color-adjust:exact}.pr-trend-row{margin-bottom:4px}
 }
+</style><style id="planner-css">
+/* Mobile disclosure uses the existing single navigation tree; desktop layout unchanged. */
+#bee-menu-toggle{display:none}
+@media screen and (max-width:900px){
+ body>header{position:sticky;top:0;z-index:40;background:#102329}
+ .workspace-sidebar{position:sticky;top:var(--bee-mobile-header,90px);z-index:30;margin-bottom:12px;padding:6px 10px;border-radius:12px;min-width:0}
+ #bee-menu-toggle{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:48px;background:transparent;border:0;color:#eaf4f5;font:inherit;text-align:left;font-weight:700;padding:4px 6px;cursor:pointer}
+ #bee-menu-toggle .mobile-menu-left{display:flex;align-items:center;gap:10px;min-width:0}
+ #bee-menu-toggle .mobile-menu-lines{font-size:1.35rem;color:#80edca;flex-shrink:0}
+ #bee-menu-label{overflow-wrap:anywhere}
+ #bee-menu-toggle:focus-visible,.workspace-sidebar a:focus-visible{outline:3px solid #80edca;outline-offset:2px}
+ .workspace-sidebar nav{display:none;max-height:min(55vh,430px);overflow-y:auto;overscroll-behavior:contain;padding:6px 2px 4px}
+ .workspace-sidebar[data-menu-open] nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+ .workspace-sidebar a{min-width:0;min-height:48px;white-space:normal;overflow-wrap:anywhere;font-size:14px;padding:10px}
+ .workspace-layout{min-width:0;max-width:100%}
+ .workspace-layout #bee-main{min-width:0;max-width:100%;overflow-wrap:anywhere}
+ .workspace-layout #bee-main>*{min-width:0;max-width:100%}
+ .workspace-layout #bee-main :is(.card,.opt,.comp-card,.rv-card,.pr-card){min-width:0;max-width:100%}
+ .workspace-layout #bee-main .mastery-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .workspace-layout [id]{scroll-margin-top:calc(var(--bee-mobile-header,90px) + 56px)}
+ html{scroll-padding-top:calc(var(--bee-mobile-header,90px) + 56px)}
+ #bee-main :is(input,select,textarea){max-width:100%;min-width:0}
+ #bee-main .pr-table-wrap{max-width:100%;overflow-x:auto}
+}
+@media screen and (max-width:480px){.workspace-sidebar[data-menu-open] nav{grid-template-columns:1fr}.workspace-layout{padding:8px}.workspace-layout .bee-hero{padding:16px}.workspace-stats>div{min-width:0;overflow-wrap:anywhere}}
+.sp-panel{display:grid;gap:16px;min-width:0;color:#eaf4f5;color-scheme:dark}
+.sp-card{min-width:0;display:grid;gap:14px;background:#11272d;border:1px solid #36555c;border-radius:18px;padding:clamp(14px,3vw,24px)}
+.sp-card h2{font-size:1.2rem;font-weight:750}.sp-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.sp-muted{color:#abc2c2;font-size:.875rem;line-height:1.55;overflow-wrap:anywhere}
+.sp-config{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(165px,100%),1fr));gap:12px;align-items:end}
+.sp-config label{display:grid;gap:6px;font-size:.875rem;font-weight:650;min-width:0}
+.sp-panel :is(button,select,input){color:#eaf4f5;background:#173239;border:1px solid #466970;border-radius:9px;padding:9px 12px;font:inherit;min-height:44px;max-width:100%;min-width:0}
+.sp-config :is(select,input){width:100%;box-sizing:border-box}
+.sp-button{justify-self:start;font-weight:700!important;cursor:pointer}
+.sp-panel :is(button,select,input):focus-visible{outline:3px solid #80edca;outline-offset:3px}
+.sp-panel .sp-primary{background:#80edca;color:#092321;border-color:#80edca}.sp-panel button:disabled{opacity:.45;cursor:not-allowed}
+.sp-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(124px,100%),1fr));gap:10px}
+.sp-stat,.sp-day{padding:12px;background:#142d34;border:1px solid #36555c;border-radius:12px;min-width:0;overflow-wrap:anywhere}
+.sp-stat span{display:block;font-size:.8rem;color:#abc2c2}.sp-stat strong{display:block;font-size:1.4rem;color:#80edca;font-variant-numeric:tabular-nums}
+.sp-list,.sp-milestones{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.sp-list li,.sp-milestones li{border-bottom:1px solid #36555c;padding:8px 0;display:grid;gap:4px;min-width:0}
+.sp-week{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr))}
+.sp-day h3{font-size:.95rem;font-weight:700;color:#80edca}.sp-day p{font-size:.82rem;line-height:1.5}.sp-day ul{margin:4px 0 0;padding-left:16px;font-size:.82rem}
+@media screen and (max-width:480px){.sp-config,.sp-week{grid-template-columns:1fr}.sp-head>button,.sp-config>button,.sp-primary{width:100%}.sp-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{
+ body:has(#planner-panel:not([data-workspace-hidden])){background:#fff!important;color:#17242a!important}
+ body:has(#planner-panel:not([data-workspace-hidden]))>header,body:has(#planner-panel:not([data-workspace-hidden]))>.bee-skip,body:has(#planner-panel:not([data-workspace-hidden])) .workspace-sidebar,body:has(#planner-panel:not([data-workspace-hidden])) #bee-main> :not(#planner-panel),body:has(#planner-panel:not([data-workspace-hidden])) .sp-no-print{display:none!important}
+ body:has(#planner-panel:not([data-workspace-hidden])) .workspace-layout,body:has(#planner-panel:not([data-workspace-hidden])) #bee-main{display:block!important;width:100%!important;max-width:none!important;padding:0!important;margin:0!important}
+ #planner-panel:not([data-workspace-hidden]){display:block!important;color:#17242a!important;background:#fff!important;max-width:100%!important}
+ #planner-panel .sp-card{display:block;background:#fff;color:#17242a;border:1px solid #a3adb1;border-radius:5px;margin:0 0 10px;padding:10px;box-shadow:none}
+ #planner-panel .sp-no-print{display:none!important}
+ #planner-panel .sp-card>*{margin-bottom:7px}
+ #planner-panel :is(.sp-muted,.sp-stat span){color:#38494e!important}
+ #planner-panel :is(.sp-stat,.sp-day){background:#f1f5f4;color:#17242a;border:1px solid #b5c3c1;break-inside:avoid}
+ #planner-panel :is(.sp-stat strong,.sp-day h3){color:#145c52}
+ #planner-panel .sp-week{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #planner-panel .sp-milestones li{break-inside:avoid}
+ #planner-panel h2{break-after:avoid}
+}
 </style></head>
 <body class="bg-slate-900 text-slate-100 min-h-screen font-sans antialiased">
 
@@ -258,7 +317,7 @@ html{scroll-padding-top:100px}.workspace-layout [id]{scroll-margin-top:12px}head
         <div class="p-2 bg-amber-500 rounded-lg text-xl leading-none" aria-hidden="true">🐝</div>
         <div>
           <h1 class="text-lg sm:text-xl font-bold tracking-wide text-white leading-tight">Bee Prep</h1>
-          <p class="text-xs text-slate-400">Science &amp; Geography Training <span class="bee-release">V2.6.0</span></p>
+          <p class="text-xs text-slate-400">Science &amp; Geography Training <span class="bee-release">V2.7.0</span></p>
         </div>
       </div>
       <button data-act="settings" aria-controls="settings" aria-expanded="false" aria-label="Settings" class="sm:hidden btn !py-1.5"><svg class="bee-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M3.95631 10.5829L3.03254 9.07084C2.74505 8.60024 2.7389 8.00978 3.01652 7.5333L3.63533 6.47124C3.90953 6.00064 4.41721 5.71571 4.96162 5.7269L6.69131 5.76245C6.92616 5.76728 7.15379 5.68727 7.34333 5.54846C7.79531 5.21745 8.28334 4.93276 8.80042 4.70139C9.01191 4.60675 9.19222 4.45165 9.30469 4.24903L10.1203 2.77965C10.3847 2.30328 10.8865 2.00781 11.4312 2.00781H12.6937C13.2384 2.00781 13.7403 2.30329 14.0047 2.77966L14.8202 4.24902C14.9327 4.45165 15.113 4.60675 15.3245 4.70139C15.8416 4.93274 16.3296 5.2174 16.7815 5.54838C16.9711 5.68718 17.1987 5.76718 17.4336 5.76235L19.1634 5.72676C19.7078 5.71557 20.2155 6.00049 20.4897 6.47111L21.1085 7.53314C21.3862 8.00963 21.38 8.60009 21.0925 9.07068L20.1687 10.5828C20.0481 10.7803 20.002 11.0134 20.0235 11.2439C20.0707 11.7486 20.0707 12.267 20.0235 12.7717C20.002 13.0022 20.0481 13.2353 20.1687 13.4329L21.0924 14.9448C21.3799 15.4154 21.3861 16.0058 21.1084 16.4823L20.4896 17.5444C20.2154 18.015 19.7077 18.2999 19.1633 18.2887L17.4338 18.2531C17.1989 18.2483 16.9713 18.3283 16.7817 18.4671C16.3297 18.7982 15.8416 19.0829 15.3245 19.3142C15.113 19.4089 14.9327 19.564 14.8202 19.7666L14.0047 21.236C13.7403 21.7123 13.2384 22.0078 12.6937 22.0078H11.4312C10.8866 22.0078 10.3847 21.7123 10.1203 21.236L9.30468 19.7665C9.19222 19.5639 9.01191 19.4088 8.80042 19.3142C8.28329 19.0828 7.79519 18.798 7.34316 18.467C7.15362 18.3282 6.92597 18.2482 6.69111 18.253L4.96175 18.2886C4.41733 18.2998 3.90963 18.0148 3.63543 17.5442L3.01663 16.4822C2.739 16.0057 2.74515 15.4152 3.03264 14.9446L3.95631 13.4327C4.07699 13.2351 4.12309 13.002 4.10154 12.7715C4.05437 12.267 4.05438 11.7486 4.10154 11.244C4.12308 11.0135 4.07699 10.7805 3.95631 10.5829Z" stroke="currentColor" stroke-width="1.5"/><circle cx="12.0625" cy="12.0078" r="3.5" stroke="currentColor" stroke-width="1.5"/></svg></button>
@@ -273,7 +332,7 @@ html{scroll-padding-top:100px}.workspace-layout [id]{scroll-margin-top:12px}head
   </div>
 </header>
 
-<div class="workspace-layout"><aside class="workspace-sidebar" aria-label="Student workspace"><p class="workspace-kicker">LEARNING WORKSPACE</p><nav aria-label="Workspace navigation"><a href="#bee-main" data-work="overview">Overview</a><a href="#division-panel" data-work="qualifying">Qualifying practice</a><a href="#division-panel" data-work="buzzer">Solo buzzer</a><a href="#competition-panel" data-work="competition">Competition arena</a><a href="#bee-library" data-work="study">Study Hub</a><a href="#view-study" data-work="topics">Topic explorer</a><a href="#daily-revision-panel" data-work="daily-revision">Daily revision</a><a href="#division-setup" data-work="revision">Revision &amp; progress</a><a href="#mastery-panel" data-work="mastery">Topic mastery</a><a href="#reports-panel" data-work="reports">Reports</a><a href="#workspace-resources" data-work="resources">Official IAC resources</a></nav><p class="workspace-note">2026–27 IAC Asia<br>Science &amp; Geography</p></aside><main id="bee-main" tabindex="-1" class="bee-shell mx-auto px-3 sm:px-4 py-6 space-y-6">
+<div class="workspace-layout"><aside id="bee-sidebar" class="workspace-sidebar" aria-label="Student workspace"><button id="bee-menu-toggle" type="button" aria-controls="bee-workspace-nav" aria-expanded="false" aria-label="Toggle workspace menu"><span class="mobile-menu-left"><span class="mobile-menu-lines" aria-hidden="true">☰</span><span id="bee-menu-label">Overview</span></span><span aria-hidden="true">▾</span></button><p class="workspace-kicker">LEARNING WORKSPACE</p><nav id="bee-workspace-nav" aria-label="Workspace navigation"><a href="#bee-main" data-work="overview">Overview</a><a href="#division-panel" data-work="qualifying">Qualifying practice</a><a href="#division-panel" data-work="buzzer">Solo buzzer</a><a href="#competition-panel" data-work="competition">Competition arena</a><a href="#bee-library" data-work="study">Study Hub</a><a href="#view-study" data-work="topics">Topic explorer</a><a href="#daily-revision-panel" data-work="daily-revision">Daily revision</a><a href="#division-setup" data-work="revision">Revision &amp; progress</a><a href="#mastery-panel" data-work="mastery">Topic mastery</a><a href="#reports-panel" data-work="reports">Reports</a><a href="#planner-panel" data-work="planner">Study planner</a><a href="#workspace-resources" data-work="resources">Official IAC resources</a></nav><p class="workspace-note">2026–27 IAC Asia<br>Science &amp; Geography</p></aside><main id="bee-main" tabindex="-1" class="bee-shell mx-auto px-3 sm:px-4 py-6 space-y-6">
   <h1 id="workspace-page-title" class="workspace-page-title" hidden tabindex="-1"></h1><section class="bee-hero" aria-labelledby="bee-hero-title">
     <p class="season">2026–27 IAC Asia · Science &amp; Geography</p>
     <h2 id="bee-hero-title">Your student workspace</h2>
@@ -289,6 +348,7 @@ html{scroll-padding-top:100px}.workspace-layout [id]{scroll-margin-top:12px}head
       <a href="#division-panel" id="bee-buzzer"><svg class="bee-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M5.22576 11.3294L12.224 2.34651C12.7713 1.64397 13.7972 2.08124 13.7972 3.01707V9.96994C13.7972 10.5305 14.1995 10.985 14.6958 10.985H18.0996C18.8729 10.985 19.2851 12.0149 18.7742 12.6706L11.776 21.6535C11.2287 22.356 10.2028 21.9188 10.2028 20.9829V14.0301C10.2028 13.4695 9.80048 13.015 9.3042 13.015H5.90035C5.12711 13.015 4.71494 11.9851 5.22576 11.3294Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg><span>Solo buzzer</span><small>Reveal clues one at a time and buzz when you know the answer.</small></a>
       <a href="#competition-panel" id="bee-competition"><span aria-hidden="true">⚡</span>Competition arena<small>Timed tossups and practice rivals</small></a>
       <a href="#daily-revision-panel" id="bee-daily-revision"><span aria-hidden="true">↻</span>Daily revision<small>Spaced review and personalized study plans</small></a>
+      <a href="#planner-panel" id="bee-planner"><span aria-hidden="true">▦</span>Study planner<small>Daily schedule and competition preparation</small></a>
       <a href="#reports-panel" id="bee-reports"><span aria-hidden="true">▤</span>Performance reports<small>Learning trends and progress backup</small></a>
     </nav>
     <p class="bee-secondary-link"><a href="#bee-library"><svg class="bee-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M7.99978 3.5H6.60021C4.43183 3.5 3.34764 3.5 2.67399 4.17362C2.00034 4.84724 2.00029 5.93144 2.00021 8.09982L2 13.3998C1.99992 15.5684 1.99987 16.6526 2.67353 17.3263C3.34719 18 4.43146 18 6.6 18H8.95042C10.4329 18 11.7092 19.0464 11.9999 20.5V5.5C11.0556 4.24097 9.99989 3.5 7.99978 3.5Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M16.0001 3.5H17.3997C19.5681 3.5 20.6523 3.5 21.3259 4.17362C21.9996 4.84724 21.9996 5.93144 21.9997 8.09982L21.9999 13.3998C22 15.5684 22 16.6526 21.3264 17.3263C20.6527 18 19.5684 18 17.3999 18H15.0495C13.567 18 12.2907 19.0464 12 20.5V5.5C12.9443 4.24097 14 3.5 16.0001 3.5Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg><span>Study tools</span></a></p>
@@ -370,6 +430,38 @@ html{scroll-padding-top:100px}.workspace-layout [id]{scroll-margin-top:12px}head
   </div>
 </section>
 
+<section id="planner-panel" class="sp-panel" data-workspace-hidden aria-labelledby="sp-heading">
+ <div class="sp-card">
+  <div class="sp-head"><div><h2 id="sp-heading">Competition preparation</h2><p id="sp-context" class="sp-muted"></p></div><button id="sp-print" class="sp-button sp-no-print" type="button">Print weekly plan</button></div>
+  <div class="sp-config sp-no-print">
+   <label>Question bank<select id="sp-scope"><option value="main">General bank</option><option>Elementary</option><option>Middle School</option><option>Junior Varsity</option><option>Varsity</option></select></label>
+   <label>Subjects<select id="sp-subject"><option value="both">Science &amp; Geography</option><option>Science</option><option>Geography</option></select></label>
+   <label>Daily study time<select id="sp-minutes"><option value="10">10 minutes</option><option value="20" selected>20 minutes</option><option value="30">30 minutes</option><option value="45">45 minutes</option><option value="60">60 minutes</option></select></label>
+   <label>Competition date (optional)<input id="sp-date" type="date" min="2000-01-01" max="9999-12-31"></label>
+   <button id="sp-clear-date" class="sp-button" type="button">Clear date</button>
+  </div>
+  <p id="sp-storage" class="sp-muted sp-no-print" role="status"></p>
+  <div class="sp-stats" id="sp-stats"></div>
+  <p id="sp-countdown" class="sp-muted"></p>
+ </div>
+ <div class="sp-card sp-no-print">
+  <div class="sp-head"><h2>Today's practice</h2><button id="sp-refresh" class="sp-button" type="button">Refresh plan</button></div>
+  <p id="sp-today-note" class="sp-muted"></p>
+  <ol class="sp-list" id="sp-today"></ol>
+  <button id="sp-start" class="sp-primary sp-button" type="button" disabled>Start next set</button>
+  <p id="sp-next-note" class="sp-muted"></p>
+ </div>
+ <div class="sp-card" id="sp-week-card">
+  <h2>Seven-day study schedule</h2><p class="sp-muted">Rolling estimate using currently known due dates and new questions; no assumed future answers. Dates after the competition are not scheduled. Two minutes per question is a planning estimate, not a timer.</p>
+  <div class="sp-week" id="sp-week"></div>
+ </div>
+ <div class="sp-card">
+  <h2>Preparation milestones</h2>
+  <ul class="sp-milestones" id="sp-milestones"></ul>
+  <p class="sp-muted">Milestones are practice goals, not official qualification thresholds. The general bank is not division-rated. Coverage uses distinct prompts; older learning evidence may be incomplete.</p>
+ </div>
+</section>
+
 <section id="reports-panel" class="pr-panel" data-workspace-hidden aria-labelledby="pr-heading">
  <div id="pr-print-area" class="pr-print-area">
   <div class="pr-card pr-intro">
@@ -388,7 +480,7 @@ html{scroll-padding-top:100px}.workspace-layout [id]{scroll-margin-top:12px}head
   <div class="pr-card"><h2>Revision &amp; competition practice</h2><div id="pr-indicators" class="pr-stats"></div><p id="pr-revision-note" class="pr-muted"></p><div class="pr-arena" id="pr-arena"></div><p class="pr-muted">Practice indicators are not official qualification scores or predictions of competition readiness. Arena summaries are available in this tab only and are not added to saved history.</p></div>
   <div class="pr-card"><h2>Earlier learning evidence</h2><p id="pr-legacy" class="pr-muted"></p><p class="pr-muted">Prior aggregate progress lacks a full dated event history, so it is not fabricated into the activity chart. The coverage snapshot uses the existing mastery and revision records.</p></div>
  </div>
- <div class="pr-card pr-noprint"><h2>Local progress backup &amp; restore</h2><p class="pr-muted">Download a JSON copy of saved progress and settings for all subjects and banks (not just the current filter). Keep it private. Restore replaces the listed BeeProject data; close other BeeProject tabs and download a current copy first. Only saved data is included; unsaved session records and Arena results are not backed up.</p>
+ <div class="pr-card pr-noprint"><h2>Local progress backup &amp; restore</h2><p class="pr-muted">Download a JSON copy of saved progress and settings (including Study planner preferences) for all subjects and banks (not just the current filter). Keep it private. Restore replaces the listed BeeProject data; close other BeeProject tabs and download a current copy first. Only saved data is included; unsaved session records and Arena results are not backed up.</p>
   <div class="pr-actions"><button type="button" class="pr-primary" id="pr-backup">Download backup</button><label class="pr-file">Choose backup (.json)<input id="pr-import" type="file" accept=".json,application/json"></label></div>
   <p id="pr-preview" role="status" class="pr-muted">No backup selected.</p><button id="pr-restore" type="button" disabled>Replace saved data and reload</button><p id="pr-backup-status" role="status" class="pr-muted"></p>
  </div>
@@ -597,7 +689,7 @@ async function load() {
     if (!ALL.length) throw new Error('No valid questions found in quizzes.json');
     renderHome(); renderSettings(); showStudy(ALL[0].topic);
     switchTab(document.querySelector('.workspace-layout')?.dataset.page === 'topics' ? 'study' : 'quizzes');
-    window.BeeAdaptive?.refresh();window.BeeCompetition?.refresh();window.BeeRevision?.refresh();window.BeeReports?.refresh();
+    window.BeeAdaptive?.refresh();window.BeeCompetition?.refresh();window.BeeRevision?.refresh();window.BeeReports?.refresh();window.BeePlanner?.refresh();
   } catch (e) {
     $('err-msg').textContent = 'Could not load questions: ' + e.message + '. Serve the site over http(s) (e.g. GitHub Pages) with quizzes.json next to index.html.';
     $('err').classList.remove('hidden');
@@ -773,7 +865,7 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-act]
 $('study-q').addEventListener('input', renderStudy);
 document.addEventListener('keydown', e => {
   if (e.defaultPrevented || e.isComposing || e.repeat || $('division-panel').contains(e.target) || e.target.closest('select, textarea, input, [contenteditable]')) return;
-  if (['mastery','competition','daily-revision','reports'].includes(document.querySelector('.workspace-layout')?.dataset.page) || !S || $('quiz').classList.contains('hidden') || e.target.matches('input') || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (['mastery','competition','daily-revision','reports','planner'].includes(document.querySelector('.workspace-layout')?.dataset.page) || !S || $('quiz').classList.contains('hidden') || e.target.matches('input') || e.metaKey || e.ctrlKey || e.altKey) return;
   const k = e.key.toLowerCase();
   if (/^[1-4]$/.test(k)) pick(+k - 1);
   else if (k === 'r') S.mode === 'flashcards' ? ACT.flip() : ACT.reveal();
@@ -2676,13 +2768,13 @@ SOFTWARE.
 const layout=document.querySelector('.workspace-layout'), main=by('bee-main'), title=by('workspace-page-title');
 const overview=[...main.querySelectorAll(':scope > .bee-hero,:scope > .workspace-overview,:scope > .workspace-subjects,:scope > .bee-mode-section')];
 const panel=by('division-panel'), resources=by('workspace-resources'), library=by('bee-library'), quizzes=by('view-quizzes'), topics=by('view-study');
-const names={overview:'Overview',qualifying:'Qualifying practice',buzzer:'Solo buzzer',revision:'Revision & progress','daily-revision':'Daily revision',mastery:'Topic mastery',reports:'Reports',competition:'Competition arena',study:'Study Hub',topics:'Topic explorer',resources:'Official IAC resources'};
+const names={overview:'Overview',qualifying:'Qualifying practice',buzzer:'Solo buzzer',revision:'Revision & progress','daily-revision':'Daily revision',mastery:'Topic mastery',reports:'Reports',planner:'Study planner',competition:'Competition arena',study:'Study Hub',topics:'Topic explorer',resources:'Official IAC resources'};
 let page='overview';
 function show(el,on){el.toggleAttribute('data-workspace-hidden',!on);}
-function navigate(next,{focus=true,mode=true}={}){if(!names[next])return;if(page==='competition'&&next!=='competition')window.BeeCompetition?.leave();page=next;layout.dataset.page=next;const practice=['qualifying','buzzer','revision'].includes(next);overview.forEach(el=>show(el,next==='overview'));show(panel,practice);show(resources,next==='resources');show(library,next==='study');show(quizzes,next==='study');show(topics,next==='topics');show(by('mastery-panel'),next==='mastery');show(by('daily-revision-panel'),next==='daily-revision');show(by('reports-panel'),next==='reports');show(by('competition-panel'),next==='competition');if(next==='competition')window.BeeCompetition?.enter();if(practice){panel.open=true;if(mode&&next!=='revision'){const sel=by('division-mode');sel.value=next==='buzzer'?'buzzer':'qualifying_exam';sel.dispatchEvent(new Event('change',{bubbles:true}));}}if(next==='resources')resources.open=true;if(next==='study'||next==='topics')switchTab(next==='topics'?'study':'quizzes');title.hidden=next==='overview';title.textContent=names[next];document.querySelectorAll('.workspace-sidebar [data-work]').forEach(a=>{if(a.dataset.work===next)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});if(focus){window.scrollTo(0,0);(next==='overview'?main:title).focus({preventScroll:true});}}
+function navigate(next,{focus=true,mode=true}={}){if(!names[next])return;if(page==='competition'&&next!=='competition')window.BeeCompetition?.leave();page=next;layout.dataset.page=next;const practice=['qualifying','buzzer','revision'].includes(next);overview.forEach(el=>show(el,next==='overview'));show(panel,practice);show(resources,next==='resources');show(library,next==='study');show(quizzes,next==='study');show(topics,next==='topics');show(by('mastery-panel'),next==='mastery');show(by('daily-revision-panel'),next==='daily-revision');show(by('reports-panel'),next==='reports');show(by('planner-panel'),next==='planner');show(by('competition-panel'),next==='competition');if(next==='competition')window.BeeCompetition?.enter();if(practice){panel.open=true;if(mode&&next!=='revision'){const sel=by('division-mode');sel.value=next==='buzzer'?'buzzer':'qualifying_exam';sel.dispatchEvent(new Event('change',{bubbles:true}));}}if(next==='resources')resources.open=true;if(next==='study'||next==='topics')switchTab(next==='topics'?'study':'quizzes');title.hidden=next==='overview';title.textContent=names[next];document.querySelectorAll('.workspace-sidebar [data-work]').forEach(a=>{if(a.dataset.work===next)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});window.BeeMobileMenu?.sync();if(focus){window.scrollTo(0,0);(next==='overview'?main:title).focus({preventScroll:true});}}
 function currentMode(){return by('division-mode').value==='buzzer'?'buzzer':'qualifying';}
 document.querySelectorAll('.workspace-sidebar [data-work]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();navigate(a.dataset.work);}));
-for(const [selector,target] of [['.bee-primary',null],['#bee-qualifying','qualifying'],['#bee-buzzer','buzzer'],['#bee-competition','competition'],['#bee-daily-revision','daily-revision'],['#bee-reports','reports'],['.bee-secondary-link a','study']])document.querySelector(selector).addEventListener('click',e=>{e.preventDefault();navigate(target||currentMode());});
+for(const [selector,target] of [['.bee-primary',null],['#bee-qualifying','qualifying'],['#bee-buzzer','buzzer'],['#bee-competition','competition'],['#bee-daily-revision','daily-revision'],['#bee-reports','reports'],['#bee-planner','planner'],['.bee-secondary-link a','study']])document.querySelector(selector).addEventListener('click',e=>{e.preventDefault();navigate(target||currentMode());});
 document.querySelectorAll('.workspace-subjects [data-subject]').forEach(b=>b.addEventListener('click',()=>{const sel=by('division-subject'),opt=[...sel.options].find(o=>o.value.toLowerCase()===b.dataset.subject.toLowerCase());if(opt){sel.value=opt.value;sel.dispatchEvent(new Event('change',{bubbles:true}));}navigate(currentMode());}));
 by('division-mode').addEventListener('change',()=>{if(page==='qualifying'||page==='buzzer')navigate(currentMode(),{focus:false,mode:false});});
 // Topic practice uses the existing quiz engine; reveal its workspace before delegated action runs.
@@ -3327,12 +3419,80 @@ window.BeeRevision={
 };
 })();
 </script>
+<script id="planner-core">
+// V2.7.0 — deterministic, local study planning. No network, no invented results.
+(() => {
+'use strict';
+const KEY='bee-planner-v1', SCOPES=['main','Elementary','Middle School','Junior Varsity','Varsity'], SUBJECTS=['Science','Geography'], MINUTES=[10,20,30,45,60], COST=2;
+const defaults=()=>({version:1,scope:'main',subject:'both',minutes:20,eventDate:''});
+function dateNumber(s){
+ if(typeof s!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(s)||s<'2000-01-01'||s>'9999-12-31')return null;
+ const t=Date.parse(s+'T00:00:00Z');return Number.isFinite(t)&&new Date(t).toISOString().slice(0,10)===s?t/86400000:null;
+}
+function day(at){const d=new Date(at);return String(d.getFullYear()).padStart(4,'0')+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
+function offset(at,n,end=false){const d=new Date(at);d.setDate(d.getDate()+n);d.setHours(end?23:0,end?59:0,end?59:0,end?999:0);return +d;}
+function decode(raw){
+ if(raw===null)return defaults();
+ const v=JSON.parse(raw);
+ if(!v||typeof v!=='object'||Array.isArray(v)||Object.keys(v).length!==5||!Object.keys(defaults()).every(k=>Object.hasOwn(v,k))||v.version!==1||!SCOPES.includes(v.scope)||!['both',...SUBJECTS].includes(v.subject)||!MINUTES.includes(v.minutes)||(v.eventDate!==''&&dateNumber(v.eventDate)===null))throw Error('Unsupported study planner settings.');
+ return {version:1,scope:v.scope,subject:v.subject,minutes:v.minutes,eventDate:v.eventDate};
+}
+function create(getStorage){
+ let current=defaults(),warning='',sessionOnly=false;
+ function read(){if(!sessionOnly){try{current=decode(getStorage().getItem(KEY));}catch{sessionOnly=true;warning='Saved planner settings are unavailable or unsupported. Changes stay in this tab without overwriting saved data.';}}return {...current};}
+ function save(v){const checked=decode(JSON.stringify(v));read();current=checked;if(!sessionOnly){try{getStorage().setItem(KEY,JSON.stringify(checked));}catch{sessionOnly=true;warning='Planner settings could not be saved. Changes stay in this tab.';}}return {...current};}
+ return {read,save,warning:()=>warning};
+}
+function countdown(eventDate,now){return eventDate===''?null:dateNumber(eventDate)-dateNumber(day(now));}
+function phase(days){return days===null?'No competition date set':days<0?'Competition date passed':days===0?'Competition day':days<=7?'Final review':days<=21?'Focused preparation':'Build foundations';}
+const identity=q=>q.bank==='main'?'main:'+q.subject+':'+(q.hk||q.id):'division:'+q.id;
+function build(settings,rows,now){
+ const s=decode(JSON.stringify(settings)), subjects=s.subject==='both'?SUBJECTS:[s.subject], target=Math.floor(s.minutes/COST), daysLeft=countdown(s.eventDate,now);
+ // Inputs come from revision analyze + existing mastery. No write and no assumed future success.
+ const selected=rows.filter(q=>subjects.includes(q.subject)&&q.scope===s.scope);
+ const distinct=new Map();for(const q of selected){
+  const k=identity(q),p=distinct.get(k);
+  // Prefer a recorded outcome today so identical prompt variants cannot inflate the goal.
+  const rank=x=>x.doneToday?0:({missed:1,previous:2,due:3,new:5,scheduled:4}[x.status]??6);
+  if(!p||rank(q)<rank(p))distinct.set(k,q);
+ }
+ const pool=[...distinct.values()], completed=Object.fromEntries(subjects.map(x=>[x,pool.filter(q=>q.subject===x&&q.doneToday).length]));
+ const done=Object.values(completed).reduce((a,b)=>a+b,0), assigned=new Set(), week=[];
+ const urgency=(q,limit)=>q.status==='missed'||q.status==='previous'?0:q.r&&q.r.due<=limit?1:q.status==='new'?2:3;
+ const cmp=(a,b,limit)=>urgency(a,limit)-urgency(b,limit)||Number(!!b.weak)-Number(!!a.weak)||(a.r?.due??0)-(b.r?.due??0)||String(a.id).localeCompare(String(b.id),'en',{numeric:true});
+ for(let i=0;i<7;i++){
+  const date=day(offset(now,i)),limit=i===0?now:offset(now,i,true), capacity=i===0?Math.max(0,target-done):target;
+  const counts=Object.fromEntries(subjects.map(x=>[x,i===0?completed[x]:0])),items=[];
+  if(daysLeft===null||i<=daysLeft){
+   const candidates=pool.filter(q=>!assigned.has(identity(q))&&!(i===0&&q.doneToday)&&(q.status!=='scheduled'||q.r?.due<=limit));
+   // Balance the subjects where possible, then review urgency and weak topics within that subject.
+   const buckets=Object.fromEntries(subjects.map(x=>[x,candidates.filter(q=>q.subject===x).sort((a,b)=>cmp(a,b,limit))]));
+   while(items.length<capacity){
+    const available=subjects.filter(x=>buckets[x].length).sort((a,b)=>counts[a]-counts[b]||urgency(buckets[a][0],limit)-urgency(buckets[b][0],limit)||((subjects.indexOf(a)+i)%subjects.length)-((subjects.indexOf(b)+i)%subjects.length));
+    if(!available.length)break;
+    const sub=available[0],q=buckets[sub].shift();assigned.add(identity(q));counts[sub]++;
+    items.push({...q,reason:urgency(q,limit)===0?'Retry missed':urgency(q,limit)===1?'Due review':q.weak?'Weak topic':'New question'});
+   }
+  }
+  week.push({date,items,minutes:items.length*COST,counts,afterEvent:daysLeft!==null&&i>daysLeft});
+ }
+ const today=week[0],first=today.items[0],next=first?today.items.filter(q=>q.subject===first.subject&&q.format===first.format).slice(0,10):[];
+ const covered=pool.filter(q=>q.r||q.covered).length,
+ due=pool.filter(q=>['missed','previous','due'].includes(q.status)).length,
+ weakTopics=new Set(pool.filter(q=>q.weak).map(q=>q.subject+'|'+q.topic)).size,
+ buzzer=pool.filter(q=>q.buzzerEvidence).length;
+ return {target,done,daysLeft,phase:phase(daysLeft),week,today,next,available:pool.length,covered,due,weakTopics,buzzer,remaining:Math.max(0,target-done)};
+}
+globalThis.BeePlannerCore={KEY,SCOPES,SUBJECTS,MINUTES,COST,defaults,dateNumber,day,offset,decode,create,countdown,phase,build};
+})();
+</script>
 <script id="report-core">
 // Bee Prep V2.6.0 — bounded dated practice evidence, reporting and explicit local backups.
 (() => {
 'use strict';
 const KEY='bee-report-v1', MAX=5000, BACKUP_MAX=2*1024*1024;
-const KEYS=Object.freeze(['bee-progress','bee-selected-division','bee-division-practice-v1','bee-adaptive-v1','bee-revision-v1','bee-revision-target-v1',KEY]);
+const LEGACY_KEYS=Object.freeze(['bee-progress','bee-selected-division','bee-division-practice-v1','bee-adaptive-v1','bee-revision-v1','bee-revision-target-v1',KEY]);
+const PLAN_KEY='bee-planner-v1', KEYS=Object.freeze([...LEGACY_KEYS,PLAN_KEY]);
 const DIVISIONS=['Elementary','Middle School','Junior Varsity','Varsity'];
 const MODES={main:['quiz','flashcards','tossup'],division:['qualifying_exam','buzzer']};
 const outcomes=['correct','wrong','skipped'];
@@ -3405,15 +3565,15 @@ function summarize(data,rows,{subject='all',scope='all',days=7,now=Date.now(),ma
 }
 function backupBlob(storage,now=Date.now()){
  const records=Object.create(null);for(const k of KEYS)records[k]=storage.getItem(k);
- return {format:'bee-progress-backup',version:1,createdAt:now,records};
+ return {format:'bee-progress-backup',version:2,createdAt:now,records};
 }
 function validateBackup(input,validators){
  if(typeof input==='string'){if(input.length>BACKUP_MAX)throw Error('Backup exceeds the 2 MB limit.');input=JSON.parse(input);}
- if(!exact(input,['format','version','createdAt','records'])||input.format!=='bee-progress-backup'||input.version!==1||!time(input.createdAt)||!exact(input.records,KEYS))throw Error('Not a supported BeeProject progress backup.');
- const records=Object.create(null);
- for(const k of KEYS){const raw=input.records[k];if(raw!==null&&(typeof raw!=='string'||raw.length>BACKUP_MAX))throw Error('Invalid backup record: '+k);records[k]=raw;}
+ if(!exact(input,['format','version','createdAt','records'])||input.format!=='bee-progress-backup'||![1,2].includes(input.version)||!time(input.createdAt)||!exact(input.records,input.version===1?LEGACY_KEYS:KEYS))throw Error('Not a supported BeeProject progress backup.');
+ const keys=input.version===1?LEGACY_KEYS:KEYS,records=Object.create(null);
+ for(const k of keys){const raw=input.records[k];if(raw!==null&&(typeof raw!=='string'||raw.length>BACKUP_MAX))throw Error('Invalid backup record: '+k);records[k]=raw;}
  if(JSON.stringify(input).length>BACKUP_MAX)throw Error('Backup exceeds the 2 MB limit.');
- for(const k of KEYS){
+ for(const k of keys){
   const raw=records[k];if(raw===null)continue;
   try{
    if(k==='bee-selected-division'){if(!DIVISIONS.includes(raw))throw Error();}
@@ -3429,6 +3589,7 @@ function validateBackup(input,validators){
       (own(r,'streak')&&(!count(r.streak)||r.streak>5))||(own(r,'dueAt')&&!time(r.dueAt)))throw Error();
     }
    }else if(k===KEY)decode(raw);
+   else if(k===PLAN_KEY)globalThis.BeePlannerCore.decode(raw);
    else{
     // Existing decoders validate their own versioned schemas; require known fields only.
     const v=JSON.parse(raw);if(!exact(v,['version','records'])||!obj(v.records)||Object.keys(v.records).length>5000)throw Error();
@@ -3442,21 +3603,21 @@ function validateBackup(input,validators){
    }
   }catch{throw Error('Invalid or unsupported saved data: '+k);}
  }
- return {format:input.format,version:1,createdAt:input.createdAt,records};
+ return {format:input.format,version:input.version,createdAt:input.createdAt,records};
 }
 function restore(storage,backup,validators){
  const checked=validateBackup(backup,validators);
- const old=backupBlob(storage).records;
+ const keys=checked.version===1?LEGACY_KEYS:KEYS,old=Object.fromEntries(keys.map(k=>[k,storage.getItem(k)]));
  const apply=(k,value)=>value===null?storage.removeItem(k):storage.setItem(k,value);
  try{
-  const order=KEYS.filter(k=>old[k]!==checked.records[k]).sort((a,b)=>((checked.records[a]?.length||0)-(old[a]?.length||0))-((checked.records[b]?.length||0)-(old[b]?.length||0)));
+  const order=keys.filter(k=>old[k]!==checked.records[k]).sort((a,b)=>((checked.records[a]?.length||0)-(old[a]?.length||0))-((checked.records[b]?.length||0)-(old[b]?.length||0)));
   for(const k of order)apply(k,checked.records[k]);
-  for(const k of KEYS)if(storage.getItem(k)!==checked.records[k])throw Error('Verification failed');
+  for(const k of keys)if(storage.getItem(k)!==checked.records[k])throw Error('Verification failed');
  }catch(e){
   let rollback=true;
-  const rollbackOrder=[...KEYS];try{rollbackOrder.sort((a,b)=>((old[a]?.length||0)-(storage.getItem(a)?.length||0))-((old[b]?.length||0)-(storage.getItem(b)?.length||0)));}catch{rollback=false;}
+  const rollbackOrder=[...keys];try{rollbackOrder.sort((a,b)=>((old[a]?.length||0)-(storage.getItem(a)?.length||0))-((old[b]?.length||0)-(storage.getItem(b)?.length||0)));}catch{rollback=false;}
   for(const k of rollbackOrder)try{if(storage.getItem(k)!==old[k])apply(k,old[k]);}catch{rollback=false;}
-  try{if(KEYS.some(k=>storage.getItem(k)!==old[k]))rollback=false;}catch{rollback=false;}
+  try{if(keys.some(k=>storage.getItem(k)!==old[k]))rollback=false;}catch{rollback=false;}
   const err=Error(rollback?'Restore failed; previous saved values were restored.':'Restore failed and rollback could not be verified. Stop using this tab and recover from a known good backup.');err.rollback=rollback;throw err;
  }
  return true;
@@ -3516,14 +3677,14 @@ async function choose(){
   if(file.size>C.BACKUP_MAX)throw Error('Backup exceeds 2 MB.');
   const checked=C.validateBackup(await file.text(),validators);if(request!==selection)return;
   pending=checked;
-  const n=C.KEYS.filter(k=>checked.records[k]!==null).length;
-  E('preview').textContent='Validated backup · '+C.localDay(checked.createdAt)+' · '+n+'/'+C.KEYS.length+' saved records present. Restore replaces all listed BeeProject keys, including clearing absent records.';
+  const keys=Object.keys(checked.records),n=keys.filter(k=>checked.records[k]!==null).length;
+  E('preview').textContent='Validated backup · '+C.localDay(checked.createdAt)+' · '+n+'/'+keys.length+' saved records present. Restore replaces all listed BeeProject keys, including clearing absent records.'+(checked.version===1?' Older backup: current Study planner preferences are retained.':'');
   E('restore').disabled=false;
  }catch(e){if(request===selection)E('preview').textContent='Backup rejected: '+e.message;}
 }
 function restore(){
  if(!pending||restoring)return;
- if(!confirm('Replace all saved BeeProject progress and settings with this backup, then reload? Current saved data will be replaced. Close other BeeProject tabs first.'))return;
+ if(!confirm('Replace the saved BeeProject progress and settings listed in this backup, then reload? Current listed data will be replaced. Close other BeeProject tabs first.'))return;
  restoring=true;E('restore').disabled=true;
  try{C.restore(localStorage,pending,validators);}
  catch(e){restoring=false;pending=null;E('preview').textContent='Choose a backup again before attempting another restore.';E('backup-status').textContent=e.message;return;}
@@ -3547,5 +3708,91 @@ window.BeeReports={
  refresh(){try{render();}catch{}}
 };
 })();
-</script></body>
+</script>
+<script id="planner-ui">
+(() => {
+'use strict';
+const C=window.BeePlannerCore,R=window.BeeRevisionCore,M=window.BeeMasteryCore,division=window.BeeAdaptiveDivision;
+const E=id=>document.getElementById('sp-'+id),panel=document.getElementById('planner-panel'), engine=C.create(()=>localStorage);
+const node=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n;};
+const formatLabel=f=>f==='buzzer'?'Solo buzzer':f==='qualifying_exam'?'Qualifying practice':'Multiple choice';
+let current=null,busy=false;
+const visible=()=>!panel.hasAttribute('data-workspace-hidden');
+function readFields(){return {version:1,scope:E('scope').value,subject:E('subject').value,minutes:Number(E('minutes').value),eventDate:E('date').value};}
+function fields(s){E('scope').value=s.scope;E('subject').value=s.subject;E('minutes').value=String(s.minutes);E('date').value=s.eventDate;}
+function rows(s,now){
+ const mastery=window.BeeAdaptive?.snapshot()?.records||{},revision=window.BeeRevision?.snapshot()?.records||{},legacy=division.legacy(),missed=new Set(store.get().missed||[]);
+ const subjects=s.subject==='both'?C.SUBJECTS:[s.subject];
+ return subjects.flatMap(subject=>{
+  const items=R.catalog(ALL,division.catalog(),s.scope,subject),a=R.analyze(items,revision,mastery,legacy,missed,now);
+  const weak=new Set(M.summarize(items,mastery,legacy,now).filter(x=>x.status==='Weak'||x.status==='Review suggested').map(x=>x.topic));
+  return a.rows.map(q=>{const m=mastery[R.key(q.bank,q.id)],l=q.bank==='division'?legacy[q.id]:null;return {...q,doneToday:q.doneToday&&q.r?.lastAt<=now,subject,scope:s.scope,weak:weak.has(q.topic),covered:!!m,buzzerEvidence:!!(m?.recent?.some(r=>['buzzer','tossup'].includes(r.mode)&&r.outcome!=='skipped')||(q.format==='buzzer'&&l&&l.skipped!==true&&l.buzzClue!=null))};});
+ });
+}
+function stat(label,value){const d=node('div',undefined,'sp-stat');d.append(node('span',label),node('strong',String(value)));return d;}
+function render(){
+ if(!visible()||busy)return;
+ const now=Date.now(),s=engine.read(),p=C.build(s,rows(s,now),now);current=p;
+ fields(s);
+ E('context').textContent=(s.subject==='both'?'Science & Geography':s.subject)+' · '+(s.scope==='main'?'General bank (not division-rated)':s.scope)+' · '+s.minutes+' min/day · '+C.day(now);
+ E('stats').replaceChildren(stat('Competition countdown',p.daysLeft===null?'Not set':p.daysLeft<0?'Passed':p.daysLeft===0?'Today':p.daysLeft+' days'),stat('Daily goal',p.done+' / '+p.target),stat('Planned today',p.today.items.length),stat('Estimated time left',p.today.minutes+' min'));
+ E('countdown').textContent=p.phase+(s.eventDate?' · '+s.eventDate:'')+'. '+(p.daysLeft!==null&&p.daysLeft<0?'Set a new competition date or clear the date to resume planning.':'Current results automatically update the plan when you return.');
+ E('storage').textContent=engine.warning()||'Preferences saved on this device when changed.';
+ E('today-note').textContent=!p.available?'No matching questions available yet. If the general bank fails to load, go to Study Hub and retry.':p.daysLeft!==null&&p.daysLeft<0?'No schedule after the competition date.':p.done>=p.target?'Daily goal achieved. Use Daily revision for extra due reviews.':p.today.items.length?'Review missed and due questions first within each subject. Completed distinct prompts count toward the daily goal.':'No new or due questions available right now. Check the coming days or use another bank.';
+ E('today').replaceChildren(...p.today.items.map(q=>{const li=node('li');li.append(node('strong',q.subject+' · '+q.topic),node('span',q.reason+' · '+formatLabel(q.format),'sp-muted'));return li;}));
+ E('start').disabled=!p.next.length;
+ E('start').textContent=p.next.length?'Start '+p.next.length+' '+p.next[0].subject+' question'+(p.next.length===1?'':'s'):'No planned set now';
+ E('next-note').textContent=p.next.length?formatLabel(p.next[0].format)+' · Return to Study planner after the set. Review missed questions again through Daily revision.':'';
+ E('week').replaceChildren(...p.week.map((d,i)=>{
+  const card=node('article',undefined,'sp-day');
+  card.append(node('h3',d.date+(i===0?' · Today':'')),node('p',d.afterEvent?'After competition — no plan':d.items.length+' question'+(d.items.length===1?'':'s')+' · est. '+d.minutes+' min'));
+  if(d.items.length){const groups=new Map();for(const q of d.items){const k=q.subject+' · '+q.topic;groups.set(k,(groups.get(k)||0)+1);}
+   const list=node('ul');for(const [k,n] of groups)list.append(node('li',k+' ('+n+')'));card.append(list);
+  }else if(!d.afterEvent)card.append(node('p','No additional estimated work.'));
+  return card;
+ }));
+ const milestone=(label,detail,achieved)=>{const li=node('li');li.append(node('strong',(achieved?'Complete · ':'In progress · ')+label),node('span',detail,'sp-muted'));return li;};
+ E('milestones').replaceChildren(milestone('Cover half of the available prompts',p.covered+' / '+p.available+' distinct prompts covered',p.available>0&&p.covered>=Math.ceil(p.available/2)),milestone('Clear due and missed reviews',p.due+' outstanding · '+p.weakTopics+' weak / review-suggested topic(s)',p.covered>0&&p.due===0),milestone('Practice buzzer-style answers',p.buzzer+' distinct prompts with saved buzzer/tossup evidence',p.buzzer>0),milestone('Reach today’s study goal',p.done+' / '+p.target+' distinct prompts completed today',p.done>=p.target));
+}
+function save(){try{engine.save(readFields());render();}catch{E('storage').textContent='Please enter a valid competition date (2000–9999) and study preference.';}}
+function launch(){
+ if(busy)return;render();const items=current?.next||[];if(!items.length)return;
+ const first=items[0];busy=true;
+ try{
+  if(first.scope==='main'){document.querySelector('[data-work="study"]').click();start(items.map(q=>q.raw),first.subject+' • Study planner','quiz',true);}
+  else{document.querySelector('[data-work="'+(first.format==='buzzer'?'buzzer':'qualifying')+'"]').click();division.start(first.scope,first.subject,'',first.format,items.map(q=>q.id));}
+ }finally{busy=false;}
+}
+fields(engine.read());
+for(const id of ['scope','subject','minutes','date'])E(id).addEventListener('change',save);
+E('clear-date').addEventListener('click',()=>{E('date').value='';save();});
+E('refresh').addEventListener('click',render);
+E('print').addEventListener('click',()=>{render();if(typeof window.print==='function')window.print();});
+E('start').addEventListener('click',launch);
+new MutationObserver(render).observe(panel,{attributes:true,attributeFilter:['data-workspace-hidden']});
+window.addEventListener('focus',render);window.addEventListener('storage',e=>{if(e.key===null||[C.KEY,R.KEY,M.KEY,'bee-progress','bee-division-practice-v1'].includes(e.key))render();});
+window.BeePlanner={refresh(){try{render();}catch{}},snapshot:()=>current};
+})();
+</script>
+<script id="mobile-menu">
+(() => {
+'use strict';
+const menu=document.getElementById('bee-menu-toggle'),sidebar=document.getElementById('bee-sidebar'),label=document.getElementById('bee-menu-label'),links=[...document.querySelectorAll('.workspace-sidebar [data-work]')],mq=matchMedia('(max-width:900px)');
+function setOpen(open,focus=false){const active=!!open&&mq.matches;sidebar.toggleAttribute('data-menu-open',active);menu.setAttribute('aria-expanded',String(active));if(focus&&mq.matches)menu.focus();}
+function sync(){const active=links.find(a=>a.getAttribute('aria-current')==='page');label.textContent=active?.textContent?.trim()||'Overview';menu.setAttribute('aria-label','Toggle workspace menu: '+label.textContent);setOpen(false);}
+menu.addEventListener('click',()=>setOpen(!sidebar.hasAttribute('data-menu-open')));
+for(const a of links)a.addEventListener('click',sync);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&sidebar.hasAttribute('data-menu-open')){e.preventDefault();setOpen(false,true);}});
+document.addEventListener('click',e=>{if(sidebar.hasAttribute('data-menu-open')&&!sidebar.contains(e.target))setOpen(false);});
+if(typeof mq.addEventListener==='function')mq.addEventListener('change',()=>setOpen(false));
+else if(typeof mq.addListener==='function')mq.addListener(()=>setOpen(false));
+const header=document.querySelector('body > header');
+function size(){if(header)document.documentElement.style.setProperty('--bee-mobile-header',Math.ceil(header.getBoundingClientRect().height)+'px');}
+if(header&&typeof ResizeObserver!=='undefined')new ResizeObserver(size).observe(header);
+window.addEventListener('resize',size);
+window.BeeMobileMenu={sync};
+sync();size();
+})();
+</script>
+</body>
 </html>
