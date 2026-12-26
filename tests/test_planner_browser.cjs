@@ -11,7 +11,7 @@ const root=path.join(__dirname,'..');
   const menu=page.locator('#bee-menu-toggle'),nav=page.locator('#bee-workspace-nav');
   const go=async name=>{if(await menu.isVisible()&&await menu.getAttribute('aria-expanded')!=='true')await menu.click();await nav.locator('[data-work="'+name+'"]').click();assert.equal(await nav.locator('[aria-current=page]').getAttribute('data-work'),name);};
   await page.goto('http://127.0.0.1:'+server.address().port+'/');await page.waitForFunction(()=>ALL.length===360);
-  assert.equal(await page.locator('.bee-release').textContent(),'V2.9.0');assert.equal(await menu.isVisible(),false);assert.equal(await nav.isVisible(),true);
+  assert.equal(await page.locator('.bee-release').textContent(),'V3.0.0');assert.equal(await menu.isVisible(),false);assert.equal(await nav.isVisible(),true);
   await go('planner');assert.equal(await page.locator('#sp-week .sp-day').count(),7);
   await page.selectOption('#sp-minutes','10');await page.selectOption('#sp-subject','Science');await page.locator('#sp-date').fill(await page.evaluate(()=>BeePlannerCore.day(BeePlannerCore.offset(Date.now(),2))));
   assert.match(await page.locator('#sp-countdown').textContent(),/Final review/);
@@ -21,7 +21,7 @@ const root=path.join(__dirname,'..');
   for(const width of [768,390,320]){
    await page.setViewportSize({width,height:844});assert.equal(await menu.isVisible(),true);assert.equal(await nav.isVisible(),false);
    await menu.click();assert.equal(await nav.isVisible(),true);assert.equal(await menu.getAttribute('aria-expanded'),'true');await menu.press('Escape');assert.equal(await nav.isVisible(),false);
-   for(const name of ['overview','qualifying','buzzer','competition','study','topics','daily-revision','revision','mastery','reports','planner','preparation','resources']){
+   for(const name of ['overview','qualifying','buzzer','competition','study','topics','daily-revision','revision','mastery','reports','planner','preparation','journey','mock','resources']){
     await go(name);assert.equal(await nav.isVisible(),false);assert.equal(await menu.getAttribute('aria-expanded'),'false');
     assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true,'page overflow '+width+' '+name);
    }

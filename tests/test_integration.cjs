@@ -39,6 +39,8 @@ async function fixture(seed={}){
   opts('pr-subject',['all','Science','Geography']);opts('pr-scope',['all','main','Elementary','Middle School','Junior Varsity','Varsity']);opts('pr-days',['1','7','30'],'7');
   opts('sp-scope',['main','Elementary','Middle School','Junior Varsity','Varsity']);opts('sp-subject',['both','Science','Geography']);opts('sp-minutes',['10','20','30','45','60'],'20');
   opts('prep-scope',['main','Elementary','Middle School','Junior Varsity','Varsity']);opts('prep-subject',['Science','Geography']);opts('prep-stage',['coverage','weak','recall']);opts('prep-format',['auto','qualifying_exam','buzzer']);
+  opts('j-scope',['main','Elementary','Middle School','Junior Varsity','Varsity']);opts('j-subject',['Science','Geography']);opts('j-format',['auto','qualifying_exam','buzzer']);opts('j-size',['5','10']);opts('mock-subject',['Science','Geography']);
+  by('supplement-bank').textContent=JSON.stringify(JSON.parse(fs.readFileSync(path.join(root,'content/v300-supplement.json'),'utf8')));
   for(const id of ['comp-play','comp-results','comp-response','comp-feedback'])by(id).hidden=true;
   by('division-bank').textContent=JSON.stringify(bank);by('mastery-panel').setAttribute('data-workspace-hidden','');
   for(const id of ['quiz','results','view-study','settings'])by(id).classList.add('hidden');
@@ -276,7 +278,7 @@ test('planner print handler, invalid date rejection, malformed preferences do no
 });
 test('mobile menu opens and closes, active link and announced state update across every workspace',async()=>{
  const f=await fixture();assert.equal(f.by('bee-menu-toggle').getAttribute('aria-expanded'),'false');
- for(const name of ['overview','qualifying','buzzer','competition','study','topics','daily-revision','revision','mastery','reports','planner','resources']){
+ for(const name of ['overview','qualifying','buzzer','competition','study','topics','daily-revision','revision','mastery','reports','planner','preparation','journey','mock','resources']){
   f.click('bee-menu-toggle');assert.equal(f.by('bee-sidebar').hasAttribute('data-menu-open'),true);assert.equal(f.by('bee-menu-toggle').getAttribute('aria-expanded'),'true');
   f.go(name);assert.equal(f.layout.dataset.page,name);assert.equal(f.by('bee-sidebar').hasAttribute('data-menu-open'),false);assert.equal(f.by('bee-menu-toggle').getAttribute('aria-expanded'),'false');assert.equal(f.nav.filter(n=>n.getAttribute('aria-current')==='page').length,1);assert.equal(f.nav.find(n=>n.getAttribute('aria-current')==='page').dataset.work,name);
   assert.match(f.by('bee-menu-toggle').getAttribute('aria-label'),new RegExp(name));
@@ -374,4 +376,69 @@ test('V2.9 preparation mobile menu and desktop transition, source filters and no
  assert.equal(f.by('bee-menu-label').textContent,'preparation');assert.equal(f.by('preparation-panel').hasAttribute('data-workspace-hidden'),false);
  f.select('prep-stage','weak');assert.equal(f.by('prep-start').disabled,true);
  f.resize(false);assert.equal(f.by('bee-menu-toggle').getAttribute('aria-expanded'),'false');f.go('overview');assert.equal(f.by('preparation-panel').hasAttribute('data-workspace-hidden'),true);
+});
+
+test('V3 journey derives next action without writing, preserves scope and updates accepted evidence',async()=>{
+ const f=await fixture({'bee-progress':'{"asked":4,"correct":3,"missed":[]}'});
+ const before=Object.fromEntries(f.values);f.go('journey');
+ assert.deepEqual(Object.fromEntries(f.values),before);assert.equal(f.run('BeeJourney.snapshot().available'),180);
+ assert.equal(f.run('BeeJourney.recommendation().items.length'),5);
+ f.select('j-size','10');assert.equal(f.run('BeeJourney.recommendation().items.length'),10);
+ const ids=JSON.parse(f.run('JSON.stringify(BeeJourney.recommendation().items.map(q=>q.id))'));
+ f.click('j-start');assert.equal(f.layout.dataset.page,'study');assert.deepEqual(JSON.parse(f.run('JSON.stringify(S.qs.map(q=>q.id))')),ids);
+ f.run('pick((S.qs[0].ans+1)%4);closeQuiz()');f.go('journey');
+ assert.equal(f.run('BeeJourney.snapshot().seen'),1);assert.equal(f.run('BeeJourney.recommendation().items[0].id'),ids[0]);
+ f.select('j-scope','Elementary');f.select('j-subject','Geography');f.select('j-format','buzzer');
+ assert.equal(f.run('BeeJourney.snapshot().available'),10);assert.equal(f.run('BeeJourney.recommendation().items.length'),5);
+ f.click('j-start');assert.equal(f.layout.dataset.page,'buzzer');assert.equal(f.by('division-division').value,'Elementary');assert.equal(f.by('division-subject').value,'Geography');
+});
+test('V3 journey handoffs exact bank and subject, planner settings stay intact and no arena autostart',async()=>{
+ const f=await fixture();f.go('journey');f.select('j-scope','Varsity');f.select('j-subject','Geography');
+ f.click('j-prep');assert.equal(f.layout.dataset.page,'preparation');assert.equal(f.by('prep-scope').value,'Varsity');assert.equal(f.by('prep-subject').value,'Geography');
+ f.go('journey');f.click('j-revision');assert.equal(f.by('rv-scope').value,'Varsity');assert.equal(f.by('rv-subject').value,'Geography');
+ f.go('journey');f.click('j-reports');assert.equal(f.by('pr-scope').value,'Varsity');assert.equal(f.by('pr-subject').value,'Geography');
+ f.go('journey');f.click('j-arena');assert.equal(f.layout.dataset.page,'competition');assert.equal(f.by('comp-scope').value,'Varsity');assert.equal(f.by('comp-subject').value,'Geography');assert.equal(f.by('comp-play').hidden,true);
+ const plan=f.values.get('bee-planner-v1');f.go('journey');f.click('j-planner');assert.equal(f.values.get('bee-planner-v1'),plan);
+});
+test('V3 supplemental drill question, answer reveal and official link are separate local session',async()=>{
+ const f=await fixture();f.go('journey');const initial=Object.fromEntries(f.values);
+ assert.equal(f.by('j-supp-topics').children.length,2);f.by('j-supp-topics').children[0].click();
+ assert.equal(f.by('j-supp-quiz').hidden,false);assert.equal(f.by('j-supp-feedback').hidden,true);
+ const first=JSON.parse(fs.readFileSync(path.join(root,'content/v300-supplement.json'),'utf8')).items[0];
+ f.by('j-supp-options').children[first.answer].click();assert.equal(f.by('j-supp-feedback').hidden,false);
+ assert.equal(f.by('j-supp-result').textContent,'Correct');assert.match(f.by('j-supp-source').children[0].getAttribute('href'),/^https:\/\/iacompetitionsasia\.com\//);
+ f.click('j-supp-next');assert.equal(f.by('j-supp-feedback').hidden,true);
+ f.select('j-scope','Varsity');assert.equal(f.by('j-supp-card').hidden,true);assert.equal(f.by('j-supp-quiz').hidden,true);
+ assert.deepEqual(Object.fromEntries(f.values),initial);
+});
+test('V3 mock answers remain unstored until submission, changed answer and blanks scored once',async()=>{
+ const f=await fixture({'bee-progress':'{"asked":2,"correct":1,"missed":[]}'});
+ f.go('mock');f.select('mock-subject','Geography');f.click('mock-start');
+ assert.equal(f.run('BeeJourney.mockSnapshot().rows.length'),50);assert.equal(f.by('mock-live').hidden,false);
+ assert.equal(f.by('mock-timer').textContent,'20:00');assert.equal(f.by('mock-progress').textContent,'Question 1 of 50 · 0 answered');
+ const s=JSON.parse(f.run('JSON.stringify(BeeJourney.mockSnapshot())'));
+ f.by('mock-options').children[(s.rows[0].correct+1)%4].click();
+ f.by('mock-options').children[s.rows[0].correct].click();f.click('mock-next');
+ f.by('mock-options').children[(s.rows[1].correct+1)%4].click();f.click('mock-next');f.by('mock-options').children[s.rows[2].correct].click();f.click('mock-clear');
+ assert.equal(f.state('bee-progress').asked,2);assert.equal(f.state('bee-report-v1'),null);
+ f.click('mock-submit');assert.equal(f.by('mock-results').hidden,false);assert.deepEqual(JSON.parse(f.run('JSON.stringify([BeeJourney.mockSnapshot().result.right,BeeJourney.mockSnapshot().result.wrong,BeeJourney.mockSnapshot().result.blank])')),[1,1,48]);
+ assert.equal(f.state('bee-progress').asked,4);assert.equal(f.state('bee-progress').correct,2);
+ assert.equal(f.state('bee-report-v1').events.length,2);assert.ok(f.state('bee-report-v1').events.every(x=>x.bank==='main'&&x.mode==='quiz'));
+ f.click('mock-submit');f.advance(1200001);assert.equal(f.state('bee-report-v1').events.length,2);
+ f.click('mock-journey');assert.equal(f.layout.dataset.page,'journey');assert.equal(f.by('j-scope').value,'main');assert.equal(f.by('j-subject').value,'Geography');assert.equal(f.run('BeeJourney.snapshot().seen'),2);
+});
+test('V3 mock timer continues across navigation, auto-grades on expiry; no hidden old quiz keyboard scoring',async()=>{
+ const f=await fixture();f.go('study');f.run("ACT.mode({cat:'Science',mode:'standard'})");assert.equal(f.by('quiz').classList.contains('hidden'),false);
+ f.go('mock');f.click('mock-start');
+ const s=JSON.parse(f.run('JSON.stringify(BeeJourney.mockSnapshot())'));f.by('mock-options').children[s.rows[0].correct].click();f.go('journey');
+ f.doc.dispatchEvent({type:'keydown',key:'1',target:f.by('j-start'),preventDefault(){},stopImmediatePropagation(){}});
+ assert.equal(f.state('bee-progress'),null);
+ f.advance(1200000);assert.equal(f.run('BeeJourney.mockSnapshot().result.reason'),'time expired');assert.equal(f.state('bee-progress').asked,1);
+ f.go('mock');assert.equal(f.by('mock-results').hidden,false);assert.equal(f.state('bee-progress').asked,1);
+});
+test('V3 discard and mobile journey/mock routes preserve old records, menu closes on programmatic handoff',async()=>{
+ const f=await fixture();f.click('bee-menu-toggle');f.go('journey');assert.equal(f.by('bee-menu-toggle').getAttribute('aria-expanded'),'false');
+ f.click('bee-menu-toggle');f.click('j-mock');assert.equal(f.by('bee-menu-label').textContent,'mock');assert.equal(f.by('bee-menu-toggle').getAttribute('aria-expanded'),'false');
+ f.click('mock-start');f.by('mock-options').children[0].click();f.click('mock-discard');assert.equal(f.run('BeeJourney.mockSnapshot()'),null);assert.equal(f.state('bee-progress'),null);
+ f.advance(1200001);assert.equal(f.state('bee-progress'),null);f.resize(false);f.go('overview');assert.equal(f.by('journey-panel').hasAttribute('data-workspace-hidden'),true);assert.equal(f.by('mock-panel').hasAttribute('data-workspace-hidden'),true);
 });

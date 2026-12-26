@@ -1,0 +1,233 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "v300-gap-01",
+      "subject": "Science",
+      "topic": "Computer Science",
+      "question": "A wildlife camera program labels photographs as deer or fox without a person sorting each photograph. Which field best describes this kind of recognition?",
+      "options": [
+        "Optics",
+        "Artificial intelligence",
+        "Geology",
+        "Thermodynamics"
+      ],
+      "answer": 1,
+      "explanation": "Image recognition is an AI application: software identifies patterns to classify inputs.",
+      "source_id": "S1",
+      "source_url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf#page=2",
+      "page": 2,
+      "locator": "Computer Science 2",
+      "usage": "Original BeeProject application exercise; study guide concept reference only"
+    },
+    {
+      "id": "v300-gap-02",
+      "subject": "Science",
+      "topic": "Computer Science",
+      "question": "A tiny raster icon uses a grid that is 8 units wide and 6 units high. How many pixels make up the grid?",
+      "options": [
+        "14",
+        "24",
+        "48",
+        "86"
+      ],
+      "answer": 2,
+      "explanation": "A rectangular grid contains 8 × 6 = 48 individual pixels.",
+      "source_id": "S1",
+      "source_url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf#page=2",
+      "page": 2,
+      "locator": "Computer Science 1",
+      "usage": "Original BeeProject application exercise; study guide concept reference only"
+    },
+    {
+      "id": "v300-gap-03",
+      "subject": "Science",
+      "topic": "Computer Science",
+      "question": "A programmer wants to find the greatest value in a list. Which approach is a repeatable algorithm that works for any nonempty numeric list?",
+      "options": [
+        "Keep the first value and ignore all others",
+        "Choose a value at random",
+        "Count the number of values without comparing them",
+        "Track the greatest value seen while checking each item"
+      ],
+      "answer": 3,
+      "explanation": "Compare each successive item with the current greatest value and update it when necessary.",
+      "source_id": "S1",
+      "source_url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf#page=2",
+      "page": 2,
+      "locator": "Math 1",
+      "usage": "Original BeeProject application exercise; study guide concept reference only"
+    },
+    {
+      "id": "v300-gap-04",
+      "subject": "Science",
+      "topic": "Mathematics",
+      "question": "A triangular model has sides measuring 5 cm, 5 cm and 8 cm. Which type of triangle is it?",
+      "options": [
+        "Isosceles",
+        "Scalene",
+        "Equilateral",
+        "A rectangle"
+      ],
+      "answer": 0,
+      "explanation": "Two equal sides make the triangle isosceles; these side lengths satisfy the triangle inequality.",
+      "source_id": "S1",
+      "source_url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf#page=2",
+      "page": 2,
+      "locator": "Math 2",
+      "usage": "Original BeeProject application exercise; study guide concept reference only"
+    },
+    {
+      "id": "v300-gap-05",
+      "subject": "Science",
+      "topic": "Mathematics",
+      "question": "A wheel has a 10 cm diameter. Which expression gives its exact circumference in centimetres?",
+      "options": [
+        "5π",
+        "10π",
+        "25π",
+        "100π"
+      ],
+      "answer": 1,
+      "explanation": "Circumference equals diameter multiplied by π, giving 10π cm.",
+      "source_id": "S1",
+      "source_url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf#page=2",
+      "page": 2,
+      "locator": "Math 3",
+      "usage": "Original BeeProject application exercise; study guide concept reference only"
+    },
+    {
+      "id": "v300-gap-06",
+      "subject": "Science",
+      "topic": "Mathematics",
+      "question": "A square mosaic has 81 equal tiles and the same number of tiles in every row and column. How many tiles are in one row?",
+      "options": [
+        "8",
+        "7",
+        "10",
+        "9"
+      ],
+      "answer": 3,
+      "explanation": "There are 9 tiles per row because 9 × 9 = 81.",
+      "source_id": "S1",
+      "source_url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-International-Fall-Science-Bee-Study-Guide-Asia.pdf#page=2",
+      "page": 2,
+      "locator": "Terms for Further Study 6 (square root)",
+      "usage": "Original BeeProject application exercise; study guide concept reference only"
+    },
+    {
+      "id": "v300-gap-07",
+      "subject": "Geography",
+      "topic": "Nations & Borders",
+      "question": "A mapmaker traces a river along much of the boundary between China and North Korea. Which river should be labeled?",
+      "options": [
+        "Mekong",
+        "Yalu",
+        "Ganges",
+        "Indus"
+      ],
+      "answer": 1,
+      "explanation": "The Yalu is a major segment of the China–North Korea border.",
+      "source_id": "G1",
+      "source_url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-Fall-Geography-Bee-Study-Guide-Asia.pdf#page=1",
+      "page": 1,
+      "locator": "Asian Geography 9",
+      "usage": "Original BeeProject application exercise; study guide concept reference only"
+    },
+    {
+      "id": "v300-gap-08",
+      "subject": "Geography",
+      "topic": "Nations & Borders",
+      "question": "Which Central American country has land boundaries with both El Salvador and Nicaragua?",
+      "options": [
+        "Panama",
+        "Costa Rica",
+        "Honduras",
+        "Belize"
+      ],
+      "answer": 2,
+      "explanation": "Honduras lies between those two countries and also adjoins Guatemala.",
+      "source_id": "G1",
+      "source_url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-Fall-Geography-Bee-Study-Guide-Asia.pdf#page=2",
+      "page": 2,
+      "locator": "Latin American and Caribbean Geography 1",
+      "usage": "Original BeeProject application exercise; study guide concept reference only"
+    },
+    {
+      "id": "v300-gap-09",
+      "subject": "Geography",
+      "topic": "Political Geography",
+      "question": "A learner marks Indonesia and Malaysia as jurisdictions with territory on Borneo. Which third sovereign state also occupies part of this island?",
+      "options": [
+        "Singapore",
+        "Timor-Leste",
+        "Cambodia",
+        "Brunei"
+      ],
+      "answer": 3,
+      "explanation": "Brunei occupies part of northern Borneo alongside Malaysian and Indonesian territory.",
+      "source_id": "G1",
+      "source_url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-Fall-Geography-Bee-Study-Guide-Asia.pdf#page=1",
+      "page": 1,
+      "locator": "Asian Geography 5",
+      "usage": "Original BeeProject application exercise; study guide concept reference only"
+    },
+    {
+      "id": "v300-gap-10",
+      "subject": "Geography",
+      "topic": "Political Geography",
+      "question": "Which named Canadian province contains an Atlantic island called Newfoundland and a mainland region called Labrador?",
+      "options": [
+        "Newfoundland and Labrador",
+        "Nova Scotia",
+        "British Columbia",
+        "Ontario"
+      ],
+      "answer": 0,
+      "explanation": "The province combines the island and the mainland region in its name.",
+      "source_id": "G1",
+      "source_url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-Fall-Geography-Bee-Study-Guide-Asia.pdf#page=2",
+      "page": 2,
+      "locator": "U.S. & Canadian Geography 5",
+      "usage": "Original BeeProject application exercise; study guide concept reference only"
+    },
+    {
+      "id": "v300-gap-11",
+      "subject": "Geography",
+      "topic": "Cultural Geography",
+      "question": "A museum field trip visits the Colosseum and the Trevi Fountain. Which city is the destination?",
+      "options": [
+        "Athens",
+        "Rome",
+        "Paris",
+        "Vienna"
+      ],
+      "answer": 1,
+      "explanation": "Both landmarks are in Rome.",
+      "source_id": "G1",
+      "source_url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-Fall-Geography-Bee-Study-Guide-Asia.pdf#page=1",
+      "page": 1,
+      "locator": "European Geography 3",
+      "usage": "Original BeeProject application exercise; study guide concept reference only"
+    },
+    {
+      "id": "v300-gap-12",
+      "subject": "Geography",
+      "topic": "Cultural Geography",
+      "question": "A cultural geography lesson compares Jewish, Christian and Muslim sacred places in one historic city. Which city is an especially relevant example?",
+      "options": [
+        "Oslo",
+        "Bangkok",
+        "Jerusalem",
+        "Manila"
+      ],
+      "answer": 2,
+      "explanation": "Jerusalem holds religious importance in Judaism, Christianity and Islam; this question makes no claim about sovereignty.",
+      "source_id": "G1",
+      "source_url": "https://iacompetitionsasia.com/wp-content/uploads/2026/09/2026-27-Fall-Geography-Bee-Study-Guide-Asia.pdf#page=1",
+      "page": 1,
+      "locator": "Asian Geography 4",
+      "usage": "Original BeeProject application exercise; study guide concept reference only"
+    }
+  ]
+}

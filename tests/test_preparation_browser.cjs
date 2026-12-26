@@ -11,7 +11,7 @@ const root=path.join(__dirname,'..');
   const menu=page.locator('#bee-menu-toggle'),nav=page.locator('#bee-workspace-nav');
   const go=async name=>{if(await menu.isVisible()&&await menu.getAttribute('aria-expanded')!=='true')await menu.click();await nav.locator('[data-work="'+name+'"]').click();assert.equal(await nav.locator('[aria-current=page]').getAttribute('data-work'),name);};
   await page.goto('http://127.0.0.1:'+server.address().port+'/');await page.waitForFunction(()=>ALL.length===360);
-  assert.equal(await page.locator('.bee-release').textContent(),'V2.9.0');
+  assert.equal(await page.locator('.bee-release').textContent(),'V3.0.0');
   await go('preparation');assert.equal(await page.locator('#prep-stats strong').first().textContent(),'0 / 180');
   await page.locator('#prep-start').click();const right=await page.evaluate(()=>S.qs[0].ans);await page.locator('#options [data-i="'+right+'"]').click();await go('preparation');assert.equal(await page.locator('#prep-stats strong').first().textContent(),'1 / 180');
   for(const width of [1280,768,390,320]){

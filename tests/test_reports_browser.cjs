@@ -13,7 +13,7 @@ const root=path.join(__dirname,'..');
   const nav=async name=>{const toggle=page.locator('#bee-menu-toggle');if(await toggle.isVisible()&&await toggle.getAttribute('aria-expanded')!=='true')await toggle.click();await page.locator('[data-work="'+name+'"]').click();};
   const attempts=()=>page.locator('#pr-stats .pr-stat').first().locator('strong').textContent();
   await page.goto('http://127.0.0.1:'+server.address().port+'/');await page.waitForFunction(()=>ALL.length===360);
-  assert.equal(await page.locator('.bee-release').textContent(),'V2.9.0');await nav('reports');assert.equal(await attempts(),'0');
+  assert.equal(await page.locator('.bee-release').textContent(),'V3.0.0');await nav('reports');assert.equal(await attempts(),'0');
   await nav('study');await page.evaluate(()=>ACT.mode({cat:'Science',mode:'standard'}));
   const right=await page.evaluate(()=>S.qs[0].ans);await page.locator('#options [data-i="'+right+'"]').click();
   await nav('reports');assert.equal(await attempts(),'1');await page.selectOption('#pr-subject','Geography');assert.equal(await attempts(),'0');await page.selectOption('#pr-subject','Science');

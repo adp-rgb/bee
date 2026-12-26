@@ -1,0 +1,11 @@
+# V3.0.0 Integrated Competition Learning Platform — release candidate
+
+Date: 27 December 2026 (JST). Baseline: owner-accepted V2.9.0 (10/10 owner acceptance checks). V3.0.0 awaits owner acceptance.
+
+## What changed
+- Learning journey: one place to inspect scope- and subject-specific evidence, prioritize wrong/previously missed/due items before recall and unseen items, start a 5/10-question set, or hand off to the existing revision, planner, reports, competition preparation and competition arena. Supporting topic counts are actual bank counts, not official weights. Division formats remain separate and small pools yield fewer questions.
+- Mock exam: general bank only, 50 distinct valid MCQ prompts balanced across available topics, randomized choices, 20-minute elapsed deadline, jump/next/previous/clear, submit, results and source links where registered. Independent +1/0 scoring for correct/incorrect or blank; no qualifying threshold or official claim. Answered questions are recorded once into the accepted progress/revision/report system at grading; blanks are not attempts. Unfinished mocks continue counting time while navigating, but refresh discards unfinished session. Discard does not write attempts.
+- Twelve independently worded supplementary general application drills cover five sparse Science/Geography topics. Separate session-only results: no impact on prior bank size, division metrics or historical IDs. Original general bank 360 + division bank 80 + 12 supplementary = 452 entries (not 452 distinct prompts; prior bank includes repeated prompts). Existing topic catalog 360 records unchanged.
+- Added two navigation routes and five additional official index links. Retained the three original links and all prior study tools. Region scope and source limitations are stated.
+- No new storage keys, no model calls, no new API or service. Candidate manual read-only workflow extends offline regression command; nothing changed on GitHub.
+- Rollback: keep the accepted V2.9.0 ZIP untouched. If testing candidate locally, save/export needed student data first. Existing storage keys are compatible; properly graded new attempts remain normal student history. No reset is required.

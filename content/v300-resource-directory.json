@@ -1,0 +1,36 @@
+{
+  "checked": "2026-12-27",
+  "policy": "links only; no licenses inferred; Asia primary, other regions supplementary",
+  "items": [
+    {
+      "scope": "Asia · primary",
+      "title": "Asia rules and general resources",
+      "url": "https://iacompetitionsasia.com/resources/",
+      "description": "Bee rules, score sheet, fact lists and championship playoff rules."
+    },
+    {
+      "scope": "USA · supplementary",
+      "title": "Current US Science & Geography study guides",
+      "url": "https://iacompetitions.com/study-guides/",
+      "description": "2026–27 Red, White and Blue Sets; not Asia-specific coverage."
+    },
+    {
+      "scope": "USA · supplementary",
+      "title": "Historical US study guides",
+      "url": "https://iacompetitions.com/study-guides-from-past-years/",
+      "description": "Older sets are useful for general study, not current tournament predictions."
+    },
+    {
+      "scope": "Europe · supplementary",
+      "title": "European study guides and practice resources",
+      "url": "https://www.ihbbeurope.com/resources/",
+      "description": "Science and Geography guides, capital lists, rules and historical samples."
+    },
+    {
+      "scope": "World · supplementary",
+      "title": "International Geography Championships resources",
+      "url": "https://geochampionships.com/resources/",
+      "description": "Published 2026 exam and buzzer materials; distinct event formats."
+    }
+  ]
+}

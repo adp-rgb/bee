@@ -25,5 +25,7 @@ class Integrity(unittest.TestCase):
   s=(ROOT/'index.html').read_text().split('<script>')[0]
   ids=re.findall(r'\bid="([^"]+)"',s)
   self.assertEqual(len(ids),len(set(ids)))
-  self.assertIn('V2.9.0</span>',s);self.assertEqual(re.findall(r'href="(https?://[^"]+)"',s),M['external_links'])
+  self.assertIn('V3.0.0</span>',s);directory=re.search(r'<section id="v300-resource-directory"[\s\S]*?</section>',s)[0]
+  self.assertEqual(re.findall(r'href="(https?://[^"]+)"',s.replace(directory,'')),M['external_links'])
+  self.assertEqual(re.findall(r'href="(https?://[^"]+)"',directory),[x['url'] for x in json.loads((ROOT/'content/v300-resource-directory.json').read_text())['items']])
 if __name__=='__main__': unittest.main()
