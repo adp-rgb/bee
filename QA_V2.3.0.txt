@@ -1,0 +1,173 @@
+BEE PREP V2.3.0 — ADAPTIVE LEARNING & TOPIC MASTERY
+Detailed release QA report | 19 December 2026 (JST)
+Status: local implementation complete; automated tests passed; owner browser acceptance pending.
+
+1. BASELINE AND CHANGE CONTROL
+Exact user-approved archive: Bee_Prep_V2.2.1_Quality_Coverage.zip
+SHA-256: 5bea630b6e40081b5e3362047059d754fb9396cd55894b25a7b43eb63f570a85
+Prior owner acceptance: all 13 reported V2.2.1 tests passed.
+This release changes only index.html among baseline files. It adds this report,
+RELEASE_V2.3.0.md and reproducible tests plus baseline manifest and test log.
+No GitHub commit, push, deployment, paid API, external database, or real student
+storage mutation was performed. All test records were isolated fixtures.
+
+2. IMPLEMENTATION
+- Sidebar: Topic mastery (one new workspace; original pages, visual tokens,
+  layout, question engines, navigation and options remain in place).
+- Dashboard: bank, subject and topic status filters, coverage, review-topic
+  count, mastered count, new attempts, per-format division coverage, topic
+  detail cards, recommendation and topic practice actions.
+- Engine: localStorage key bee-adaptive-v1, schema version 1, separate permanent
+  main:<ID> and division:<ID> keys. Each stores total completed attempts and
+  bounded five-result history (outcome, mode, time). No names or answer text.
+- General bank: existing normalized topics are used, 150 records per subject.
+  It is not divided into age bands because baseline 300 records have no level.
+- Division bank: filter by the actual four division labels and subject, both
+  practice formats tracked separately and together. Analytics cannot mix IDs
+  across divisions. Recommendation uses the selected division's real bank.
+- Record hooks run once for terminal quiz and division outcomes; flashcards
+  use self-assessment, tossup only records terminal outcomes, skips recorded
+  separately and count as non-correct evidence.
+- Topic score = mean of per-question fractions correct over available recent
+  results (at most five per question), rounded to integer percentage. Every
+  covered question ID counts equally. No data means no score, not zero.
+  Under 3 distinct IDs: Limited evidence / Review suggested if latest miss.
+  With >=3 IDs: Weak below 60%; Mastered >=80%, >=50% coverage and no latest
+  missed IDs; otherwise Developing. This is a transparent practice indicator,
+  not an IAC performance prediction or validated psychometric assessment.
+- Recommendation prioritizes weak topics, latest misses, due reviews/legacy
+  missed hashes, unattempted material, then maintenance. Within a topic, missed
+  and due questions come first. General sessions honor existing question-count
+  setting, deduplicate by the established question hash, and reuse normal
+  scoring. Division recommendations use the first ranked question's format
+  and reuse the prior qualifying/buzzer engine with the selected topic.
+- The original progress keys bee-progress, bee-division-practice-v1 and
+  bee-selected-division are preserved. The division mastery's first view
+  may use the latest legacy answer snapshot (not historical attempt counts);
+  real new attempts replace that snapshot for that ID. General old aggregate
+  data cannot be reliably converted into per-ID outcomes; legacy missed hashes
+  guide recommendations without fabricating mastery or attempt counts.
+- Reset progress explicitly resets general legacy and general mastery only;
+  division records remain, consistent with existing reset scope. Settings
+  confirmation text now clarifies this. No automatic resets or migrations.
+- If storage is denied, unreadable, newer-schema or full, the new engine
+  retains session evidence and warns on the mastery page. Malformed previously
+  stored mastery bytes are not overwritten. Existing scoring continues.
+- New UI uses native labels/selects/buttons, named progress bars for question
+  coverage, focus-visible outlines, status text (not color alone), responsive
+  layouts, and branded accent-color with fallback. Existing CDN dependencies
+  are unchanged; no new runtime requests or packages.
+
+3. QUESTION DATABASE INTEGRITY
+PASS: quizzes.json and topics.json byte-identical to baseline, SHA-256 pinned.
+PASS: 300 main records; exact permanent IDs 1 through 300; 150 Science,
+      150 Geography; 30 records in each of five modes per subject.
+PASS: 48 division records byte-identical embedded JSON; 48 unique IDs,
+      4 divisions x 2 subjects x 2 formats x 3 records = 48.
+PASS: 20 baseline files other than index.html byte-identical, including
+      agent.py, build_topics.py, validators, all three .github workflows,
+      stylesheets, rules, resource files and prior QA.
+PASS: original three resource hrefs remain exactly unchanged.
+PASS: no duplicate HTML element IDs in the static page.
+Existing 22 repeated main question texts deliberately retained, not deleted,
+renumbered or regenerated. Duplicate items may provide overlapping knowledge
+evidence; the model tracks IDs, not independently verified concepts. Existing
+general quiz mode and topic deduplication are unchanged. No content re-audit.
+
+4. ACTUAL EXECUTED REGRESSION TESTS (30 named tests)
+Full raw results: tests/test-results.txt.
+A. 15 JavaScript engine tests — PASS 15/15
+   Cold start; bounded history & reload; single-question repeat protection;
+   weak-to-mastered recovery; coverage/latest-miss threshold; recommendation
+   ranking; old missed-hash guidance; legacy snapshot replacement; namespace
+   isolation; scoped reset; inaccessible storage; malformed/newer schema;
+   quota failure; invalid input and empty bank; sequential multi-instance writes.
+B. 5 JavaScript DOM-fixture integration tests — PASS 5/5
+   Actual inline scripts were executed in Node VM with a deterministic DOM,
+   event, storage and fetch fixture using the actual 300-question dataset.
+   - Science & Geography standard, high-frequency, good-to-know, flashcards,
+     tossup and topic practice scored; old aggregate progress retained/updated.
+   - Tossup penalized terminal outcome tracked once; repeated answer ignored.
+   - Qualifying scoring, typed buzzer answers, skip, missed/due revision and
+     preservation of old division and general storage exercised.
+   - Adaptive division/general recommendation actually opens existing
+     practice engine; topic/subject/division isolation verified; reload
+     persisted mastery; original question selection scoped correctly.
+   - Original navigation, selected item, Study Hub/Topic Explorer, Settings,
+     and explicitly confirmed general-only reset exercised.
+   Note: fixture simulates DOM interfaces, not CSS rendering or browser event
+   propagation, layout, native accessibility, speech synthesis or network.
+C. 6 original Python bank tests — PASS 6/6
+   Coverage, invalid record rejection, duplicate ID rejection, new record
+   sources, stable IDs, topic data. validate_bank.py also executed successfully.
+D. 3 Python immutable-artifact tests — PASS 3/3
+   SHA-256 for untouched baseline files; exact division payload and matrix;
+   static unique DOM IDs, current version indicator & resource URLs.
+E. 1 offline Python AI pipeline test — PASS 1/1
+   Executed unchanged agent.run() on a disposable copy, full-bank quota path
+   using explicit SDK/request stubs and disabled retrieval/scraping. Asserted
+   no model call, exact record equality including permanent IDs, successful
+   bank validation and topic rebuild (150 + 150), refusal of destructive
+   --fresh regeneration. The full bank needs no generation. Workflow YAML
+   and agent code unchanged. No real Gemini API, retrieval, live scraping,
+   GitHub Actions, or external service call tested.
+Additional checks: Python source compilation PASS. JavaScript parsed and
+executed as part of VM tests. ZIP integrity verified at packaging.
+
+5. LIMITATIONS / OPEN ACCEPTANCE GATES
+- Actual headless Chromium launch attempted but system executable points to a
+  missing binary. No real-browser, pixel/screenshot comparison, physical iOS
+  Safari, screen-reader, Lighthouse, speech or live link/AI service validation.
+  These are NOT represented as passed. User's V2.2.1 live workflow approval
+  is prior evidence; current agent files verified byte-for-byte.
+- Division banks have only 6 records per subject per division (3 per format).
+  For topics with fewer than 3 distinct IDs, high-confidence mastery cannot
+  be earned with this dataset; intentionally conservative. No new questions.
+- New evidence stays on the same site origin/browser/device. It is not synced
+  across devices or private windows. In-memory evidence during storage
+  failure is not durable; corrupt data recovery requires a separate decision.
+- Sequential updates across tabs are tested in the new engine, but simultaneous
+  writes are not transactional. Existing legacy division session snapshots may
+  be stale across tabs; recommend one active practice tab. No new sync layer.
+- No predictive/adaptive difficulty calibration; recommendation is deterministic
+  practice prioritization. Thresholds (60/80%, 3 IDs, 50% coverage) were chosen
+  by implementation, not prescribed by the owner or IAC. Owner may adjust later.
+- Web app retains existing Tailwind CDN behavior and its connectivity needs.
+  No new library or paid dependency.
+
+6. OWNER MANUAL ACCEPTANCE CHECKLIST (PENDING)
+Use a safe local copy first, backed up existing site files. Preserve local
+storage; do not clear browser site data. Open on desktop and mobile.
+[ ] V2.3.0 visible; Overview same except new sidebar Topic mastery.
+[ ] Qualifying and buzzer: correct/incorrect/skip, results, source links.
+[ ] Science & Geography: existing mode availability, scores and flashcards.
+[ ] Study Hub / Topic Explorer / revision missed and due / Settings work.
+[ ] Official IAC resource links open normally.
+[ ] Open Topic mastery, each subject and each division. Verify 6 records per
+    division/subject and 150 per general subject, 3 per division format.
+[ ] With new data, intentionally miss an answer; review suggestion appears;
+    start recommendation and verify it opens matching subject/topic/format.
+[ ] Complete correct answers; coverage and mastery update. With three
+    distinct questions in a sufficiently large topic, verify thresholds.
+[ ] Switch to another division and subject: no leaked results. Return.
+[ ] Refresh same browser origin: new and previous progress retained.
+[ ] Check mobile layout, keyboard focus, buttons and screen reader if possible.
+[ ] If independently desired and free quota is available, owner may run
+    existing AI Agent workflow after accepting local release (not part of
+    this no-deploy task).
+Use the original V2.2.1 backup to roll back by replacing index.html only.
+No storage key was renamed; rollback leaves new mastery data unused.
+
+7. REPRODUCIBILITY
+From bee-main:
+  node --test tests/*.cjs
+  python -m unittest -v test_bank
+  python validate_bank.py
+  python tests/test_integrity.py -v
+  python tests/test_pipeline_offline.py -v
+  python -m py_compile *.py tests/*.py
+Node 24.24.0 and Python 3.12.16 used. Offline pipeline test needs pydantic
+(installed in the test environment) but does not need Gemini SDK or requests.
+For browser acceptance, serve from a local static HTTP server with index.html
+and quizzes.json together (Python example: python -m http.server 8000).
+Release decision: ready for owner local acceptance; not a production sign-off.
