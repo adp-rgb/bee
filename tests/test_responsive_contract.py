@@ -16,11 +16,11 @@ class ResponsiveContract(unittest.TestCase):
   self.assertEqual(matches[0]['aria-expanded'],'false')
   self.assertEqual(matches[0]['type'],'button')
   self.assertEqual(len([1 for t,a in tags if t=='nav' and a.get('id')=='bee-workspace-nav']),1)
- def test_all_12_routes_use_unique_existing_targets(self):
+ def test_all_13_routes_use_unique_existing_targets(self):
   tags=Tags().tags
   links=[a for t,a in tags if 'data-work' in a]
-  self.assertEqual(set(a['data-work'] for a in links),{'overview','qualifying','buzzer','competition','study','topics','daily-revision','revision','mastery','reports','planner','resources'})
-  self.assertEqual(len(links),12)
+  self.assertEqual(set(a['data-work'] for a in links),{'overview','qualifying','buzzer','competition','study','topics','daily-revision','revision','mastery','reports','planner','preparation','resources'})
+  self.assertEqual(len(links),13)
   ids=[a['id'] for t,a in tags if 'id' in a]
   for a in links:self.assertIn(a['href'][1:],ids)
   self.assertEqual(len(ids),len(set(ids)))

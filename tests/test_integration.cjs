@@ -38,6 +38,7 @@ async function fixture(seed={}){
   opts('rv-scope',['main','Elementary','Middle School','Junior Varsity','Varsity']);opts('rv-subject',['Science','Geography']);opts('rv-target',['5','10','20'],'10');opts('rv-mode',['daily','due','missed']);
   opts('pr-subject',['all','Science','Geography']);opts('pr-scope',['all','main','Elementary','Middle School','Junior Varsity','Varsity']);opts('pr-days',['1','7','30'],'7');
   opts('sp-scope',['main','Elementary','Middle School','Junior Varsity','Varsity']);opts('sp-subject',['both','Science','Geography']);opts('sp-minutes',['10','20','30','45','60'],'20');
+  opts('prep-scope',['main','Elementary','Middle School','Junior Varsity','Varsity']);opts('prep-subject',['Science','Geography']);opts('prep-stage',['coverage','weak','recall']);opts('prep-format',['auto','qualifying_exam','buzzer']);
   for(const id of ['comp-play','comp-results','comp-response','comp-feedback'])by(id).hidden=true;
   by('division-bank').textContent=JSON.stringify(bank);by('mastery-panel').setAttribute('data-workspace-hidden','');
   for(const id of ['quiz','results','view-study','settings'])by(id).classList.add('hidden');
@@ -337,4 +338,40 @@ test('V2.8.1 division solo uses reviewed shared aliases while exact MCQ selectio
  const f=await fixture();const q=bank.questions.find(x=>x.answer==='Bosporus'&&x.format==='buzzer');
  f.go('buzzer');f.run(`BeeAdaptiveDivision.start('${q.division}','${q.subject}','','buzzer',['${q.id}'])`);
  f.click('division-buzz');f.by('division-answer').value='Bosphorus Strait';f.click('division-submit-answer');assert.match(f.by('division-feedback').textContent,/Correct/);assert.equal(f.state('bee-revision-v1').records['division:'+q.id].last,'correct');
+});
+
+test('V2.9 preparation read-only bank/topic coverage and exact general challenge updates existing evidence',async()=>{
+ const seed={'bee-progress':'{"asked":5,"correct":3,"missed":[]}'},f=await fixture(seed);
+ const before=Object.fromEntries(f.values);f.go('preparation');
+ assert.equal(f.run('BeePreparation.snapshot().available'),180);
+ assert.equal(f.run('BeePreparation.snapshot().referenced'),30);
+ assert.equal(f.run('BeePreparation.snapshot().readiness'),null);
+ assert.deepEqual(Object.fromEntries(f.values),before);
+ const ids=JSON.parse(f.run('JSON.stringify(BeePreparation.planned().map(q=>q.id))'));
+ assert.equal(ids.length,5);
+ f.click('prep-start');assert.equal(f.layout.dataset.page,'study');
+ assert.deepEqual(JSON.parse(f.run('JSON.stringify(S.qs.map(q=>q.id))')),ids);
+ f.run('pick(S.qs[0].ans);next();pick(S.qs[1].opts.findIndex((_,i)=>i!==S.qs[1].ans));closeQuiz()');
+ f.go('preparation');assert.equal(f.run('BeePreparation.snapshot().seen'),2);
+ assert.equal(f.run('BeePreparation.snapshot().accuracy'),50);
+ f.select('prep-stage','weak');assert.equal(f.run('BeePreparation.planned().length'),1);
+ assert.equal(f.run('BeePreparation.planned()[0].id'),ids[1]);
+ f.select('prep-stage','recall');assert.equal(f.run('BeePreparation.planned()[0].id'),ids[0]);
+ f.select('prep-subject','Geography');assert.equal(f.run('BeePreparation.snapshot().seen'),0);
+});
+test('V2.9 division challenge exact format and arena handoff',async()=>{
+ const f=await fixture();f.go('preparation');f.select('prep-scope','Varsity');f.select('prep-subject','Geography');f.select('prep-format','buzzer');
+ assert.equal(f.run('BeePreparation.snapshot().available'),10);assert.equal(f.run('BeePreparation.snapshot().referenced'),4);
+ const planned=JSON.parse(f.run('JSON.stringify(BeePreparation.planned().map(q=>q.id))'));
+ assert.equal(planned.length,5);f.click('prep-start');assert.equal(f.layout.dataset.page,'buzzer');
+ assert.equal(f.by('division-division').value,'Varsity');assert.equal(f.by('division-subject').value,'Geography');
+ f.click('division-skip');assert.equal(f.state('bee-adaptive-v1').records['division:'+planned[0]].recent[0].outcome,'skipped');
+ f.go('preparation');f.select('prep-stage','weak');assert.equal(f.run('BeePreparation.planned()[0].id'),planned[0]);
+ f.click('prep-arena');assert.equal(f.layout.dataset.page,'competition');assert.equal(f.by('comp-scope').value,'Varsity');assert.equal(f.by('comp-subject').value,'Geography');
+});
+test('V2.9 preparation mobile menu and desktop transition, source filters and no-set state',async()=>{
+ const f=await fixture();f.click('bee-menu-toggle');f.go('preparation');assert.equal(f.by('bee-menu-toggle').getAttribute('aria-expanded'),'false');
+ assert.equal(f.by('bee-menu-label').textContent,'preparation');assert.equal(f.by('preparation-panel').hasAttribute('data-workspace-hidden'),false);
+ f.select('prep-stage','weak');assert.equal(f.by('prep-start').disabled,true);
+ f.resize(false);assert.equal(f.by('bee-menu-toggle').getAttribute('aria-expanded'),'false');f.go('overview');assert.equal(f.by('preparation-panel').hasAttribute('data-workspace-hidden'),true);
 });

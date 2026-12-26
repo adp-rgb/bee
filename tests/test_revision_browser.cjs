@@ -11,7 +11,7 @@ const root=path.join(__dirname,'..');
   await page.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort());
   const nav=async name=>{const toggle=page.locator('#bee-menu-toggle');if(await toggle.isVisible()&&await toggle.getAttribute('aria-expanded')!=='true')await toggle.click();await page.locator('[data-work="'+name+'"]').click();};
   await page.goto('http://127.0.0.1:'+server.address().port+'/');await page.waitForFunction(()=>ALL.length===360);
-  assert.equal(await page.locator('.bee-release').textContent(),'V2.8.1');await nav('daily-revision');
+  assert.equal(await page.locator('.bee-release').textContent(),'V2.9.0');await nav('daily-revision');
   assert.equal(await page.locator('#rv-progress-label').textContent(),'0 / 10');
   assert.equal(await page.evaluate(()=>localStorage.getItem('bee-revision-v1')),null);
   await page.selectOption('#rv-target','5');await page.locator('#rv-start').click();

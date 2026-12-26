@@ -25,5 +25,5 @@ class Integrity(unittest.TestCase):
   s=(ROOT/'index.html').read_text().split('<script>')[0]
   ids=re.findall(r'\bid="([^"]+)"',s)
   self.assertEqual(len(ids),len(set(ids)))
-  self.assertIn('V2.8.1</span>',s);self.assertEqual(re.findall(r'href="(https?://[^"]+)"',s),M['external_links'])
+  self.assertIn('V2.9.0</span>',s);self.assertEqual(re.findall(r'href="(https?://[^"]+)"',s),M['external_links'])
 if __name__=='__main__': unittest.main()
